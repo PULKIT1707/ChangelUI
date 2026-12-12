@@ -21,5 +21,7 @@ export function pageviewProps(route: Route): PageviewProps {
       return { ...base, category: "templates", component: route.slug };
     case "picks":
       return { ...base, category: "picks", component: null };
+    case "playground":
+      return { ...base, category: "charts", component: null };
   }
 }

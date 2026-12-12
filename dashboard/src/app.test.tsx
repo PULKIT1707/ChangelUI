@@ -45,8 +45,8 @@ describe("App shell", () => {
     const nav = screen.getByRole("navigation", { name: "Main" });
     const links = within(nav).getAllByRole("link");
     const categories = new Set(registryMeta.map((meta) => meta.category)).size;
-    // Getting started (7 links), the chart chooser, one item-count link per category, then every item.
-    expect(links).toHaveLength(7 + 1 + categories + registryMeta.length);
+    // Getting started (7 links), the chart chooser and playground, one item-count link per category, then every item.
+    expect(links).toHaveLength(7 + 2 + categories + registryMeta.length);
     expect(links.slice(0, 7).map((l) => l.querySelector(".truncate")?.textContent)).toEqual([
       "Introduction",
       "Developer's Pick",

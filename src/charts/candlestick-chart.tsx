@@ -6,7 +6,9 @@
 // follows the pointer, a last-price line, and zoom + pan (Ctrl/Cmd+wheel, drag, +/- keys, a
 // navigator minimap). The visible window and the price axis glide on a spring, so a new candle
 // slides in and the last candle's close tweens live. Dense windows aggregate candles into true
-// OHLC buckets instead of dropping them.
+// OHLC buckets instead of dropping them. Inside a <ChartSyncGroup> the crosshair follows the other
+// charts by time, and with syncZoom the visible window is shared as a time span, so an indicator
+// pane under the candles stays lined up.
 import { motion, type Transition } from "motion/react";
 import * as React from "react";
 import { cn } from "../lib/cn";
@@ -20,6 +22,7 @@ import { ChartFigure, ChartTable, useChartUid } from "./core/frame";
 import { areaPath, linePath } from "./core/path";
 import { bisectLeft } from "./core/spatial";
 import { bollinger, ema, sma } from "./core/stats";
+import { useChartSyncGroup, useSyncedDomain, useSyncedHoverX, type Span } from "./core/sync";
 import { nice, ticks as niceTicks, timeTicks } from "./core/ticks";
 import { chartMotion, useChartAnimation, type ChartAnimation } from "./core/use-chart-motion";
 import { useChartSize } from "./core/use-chart-size";
@@ -96,6 +99,26 @@ interface Bucket {
 }
 
 const toTime = (v: number | Date | string) => (typeof v === "string" ? Date.parse(v.length === 10 ? `${v}T00:00:00Z` : v) : +v);
+
+/** Time at a fractional candle index: linear between candles, extrapolated past the ends. */
+function timeAt(t: Float64Array, f: number): number {
+  const n = t.length;
+  if (n < 2) return n ? (t[0] as number) : 0;
+  const i = Math.max(0, Math.min(n - 2, Math.floor(f)));
+  const a = t[i] as number;
+  const b = t[i + 1] as number;
+  return a + (f - i) * (b - a);
+}
+
+/** The inverse of timeAt: a fractional candle index for a time. */
+function indexAtTime(t: Float64Array, time: number): number {
+  const n = t.length;
+  if (n < 2) return 0;
+  const j = Math.max(1, Math.min(n - 1, bisectLeft(t, time)));
+  const a = t[j - 1] as number;
+  const b = t[j] as number;
+  return j - 1 + (time - a) / (b - a || 1);
+}
 
 function CandlestickChartInner<T>(props: CandlestickChartProps<T>, ref: React.ForwardedRef<HTMLElement>) {
   const {
@@ -319,7 +342,43 @@ function CandlestickChartInner<T>(props: CandlestickChartProps<T>, ref: React.Fo
     };
   };
   const activeIndex = focus ?? hover?.i ?? null;
-  const legendIndex = activeIndex ?? (n ? n - 1 : null);
+
+  // ChartSyncGroup: publish the hovered candle's time, and show the group's crosshair when idle.
+  const sync = useChartSyncGroup();
+  const syncedX = useSyncedHoverX(uid);
+  const syncedIndex = syncedX === null || !n ? null : Math.max(0, Math.min(n - 1, Math.round(indexAtTime(cols.t, syncedX))));
+  const crossIndex = activeIndex ?? syncedIndex;
+  React.useEffect(() => {
+    if (!sync) return;
+    if (activeIndex !== null && activeIndex < n) sync.store.setHover(cols.t[activeIndex] as number, uid);
+    else if (sync.store.getState().source === uid) sync.store.setHover(null, uid);
+  }, [sync, activeIndex, n, cols, uid]);
+
+  // syncZoom: share the visible window as a time span. The plot edges sit half a candle outside the
+  // first and last candle centers, so the span covers exactly what is drawn.
+  const syncedDomain = useSyncedDomain();
+  const sentDomain = React.useRef<Span | null>(null);
+  const clampRef = useLatestRef(clampWin);
+  React.useEffect(() => {
+    if (!sync?.syncZoom || !n) return;
+    const domain: Span = [timeAt(cols.t, win[0] - 0.5), timeAt(cols.t, win[1] - 0.5)];
+    sentDomain.current = domain;
+    sync.store.setDomain(domain);
+  }, [sync, win, n, cols]);
+  React.useEffect(() => {
+    if (!sync?.syncZoom || !n) return;
+    const sent = sentDomain.current;
+    if (syncedDomain === sent || (syncedDomain && sent && syncedDomain[0] === sent[0] && syncedDomain[1] === sent[1])) return;
+    if (syncedDomain === null) {
+      // A chart that has not zoomed reports its full extent as null: answer with our window so the panes agree.
+      if (sent) sync.store.setDomain(sent);
+      return;
+    }
+    const next = clampRef.current(indexAtTime(cols.t, syncedDomain[0]) + 0.5, indexAtTime(cols.t, syncedDomain[1]) + 0.5);
+    setWin((cur) => (Math.abs(cur[0] - next[0]) < 1e-6 && Math.abs(cur[1] - next[1]) < 1e-6 ? cur : next));
+  }, [sync, syncedDomain, n, cols, clampRef]);
+
+  const legendIndex = crossIndex ?? (n ? n - 1 : null);
   const legendInfo = legendIndex !== null && legendIndex < n ? info(legendIndex) : null;
   const infoRef = useLatestRef(info);
   const lastActive = React.useRef<number | null>(null);
@@ -490,6 +549,8 @@ function CandlestickChartInner<T>(props: CandlestickChartProps<T>, ref: React.Fo
 
   const last = n ? info(n - 1) : null;
   const lastUp = last ? last.close >= last.open : true;
+  // Text on the last-price pill: the tone's own foreground (the palette colors keep the background).
+  const pillText = colorblind ? "var(--pui-background)" : lastUp ? "var(--pui-success-foreground)" : "var(--pui-danger-foreground)";
   const nameText = chartLabel ?? (typeof title === "string" ? title : "Candlestick chart");
   const first = n ? info(0) : null;
   let hi = -Infinity;
@@ -586,7 +647,7 @@ function CandlestickChartInner<T>(props: CandlestickChartProps<T>, ref: React.Fo
           {priceTicks.map((t) => (
             <g key={t}>
               <line x1={m.left} x2={m.left + plotW} y1={yOf(t)} y2={yOf(t)} stroke="var(--pui-chart-grid)" strokeDasharray="3 4" />
-              <text x={m.left + plotW + 8} y={yOf(t)} dy="0.35em" fontSize={10} fill="var(--pui-chart-axis)" className="tabular-nums">
+              <text x={m.left + plotW + 8} y={yOf(t)} dy="0.35em" fontSize={10} fill="var(--pui-muted-foreground)" className="tabular-nums">
                 {fmt(t)}
               </text>
             </g>
@@ -594,7 +655,7 @@ function CandlestickChartInner<T>(props: CandlestickChartProps<T>, ref: React.Fo
           {xTicks.map((t) => (
             <g key={t.i}>
               <line x1={xOf(t.i)} x2={xOf(t.i)} y1={priceTop} y2={m.top + height} stroke="var(--pui-chart-grid)" strokeDasharray="3 4" />
-              <text x={xOf(t.i)} y={m.top + height + 15} textAnchor="middle" fontSize={10} fill="var(--pui-chart-axis)">
+              <text x={xOf(t.i)} y={m.top + height + 15} textAnchor="middle" fontSize={10} fill="var(--pui-muted-foreground)">
                 {t.label}
               </text>
             </g>
@@ -626,7 +687,7 @@ function CandlestickChartInner<T>(props: CandlestickChartProps<T>, ref: React.Fo
                       animate={{ y: yv, height: Math.max(0.5, volTop + volH - yv) }}
                       transition={anim.reducedMotion ? instant : { ...chartMotion.size, delay: entranceDelay(k, buckets.length) }}
                       fill={isUp ? up : down}
-                      opacity={activeIndex !== null && (activeIndex < b.i0 || activeIndex > b.i1) ? 0.22 : 0.4}
+                      opacity={crossIndex !== null && (crossIndex < b.i0 || crossIndex > b.i1) ? 0.22 : 0.4}
                     />
                   );
                 })
@@ -649,7 +710,7 @@ function CandlestickChartInner<T>(props: CandlestickChartProps<T>, ref: React.Fo
                 const cx = xOf(b.c);
                 const top = yOf(Math.max(b.o, b.cl));
                 const bot = yOf(Math.min(b.o, b.cl));
-                const dim = activeIndex !== null && (activeIndex < b.i0 || activeIndex > b.i1);
+                const dim = crossIndex !== null && (crossIndex < b.i0 || crossIndex > b.i1);
                 const delay = entranceDelay(k, buckets.length);
                 const motionT = anim.reducedMotion ? instant : { ...chartMotion.update, delay };
                 return (
@@ -704,16 +765,16 @@ function CandlestickChartInner<T>(props: CandlestickChartProps<T>, ref: React.Fo
               <motion.line initial={false} animate={{ y1: yOf(last.close), y2: yOf(last.close) }} transition={anim.updates ? chartMotion.update : instant} x1={m.left} x2={m.left + plotW} stroke={lastUp ? up : down} strokeDasharray="2 3" strokeWidth={1} />
               <motion.g initial={false} animate={{ y: pillY(last.close) }} transition={anim.updates ? chartMotion.update : instant}>
                 <rect x={m.left + plotW + 2} y={-9} width={axisW - 4} height={18} rx={4} fill={lastUp ? up : down} />
-                <text x={m.left + plotW + 8} y={0} dy="0.35em" fontSize={10} fontWeight={700} fill="var(--pui-background)" className="tabular-nums">
+                <text x={m.left + plotW + 8} y={0} dy="0.35em" fontSize={10} fontWeight={700} fill={pillText} className="tabular-nums">
                   {fmt(last.close)}
                 </text>
               </motion.g>
             </g>
           ) : null}
           {/* Crosshair */}
-          {activeIndex !== null && activeIndex < n ? (
+          {crossIndex !== null && crossIndex < n ? (
             <g pointerEvents="none">
-              <line x1={xOf(activeIndex)} x2={xOf(activeIndex)} y1={priceTop} y2={m.top + height} stroke="var(--pui-chart-crosshair)" strokeDasharray="4 3" />
+              <line x1={xOf(crossIndex)} x2={xOf(crossIndex)} y1={priceTop} y2={m.top + height} stroke="var(--pui-chart-crosshair)" strokeDasharray="4 3" />
               {pointerPrice !== null && hover && hover.y >= priceTop && hover.y <= priceBottom ? (
                 <>
                   <line x1={m.left} x2={m.left + plotW} y1={hover.y} y2={hover.y} stroke="var(--pui-chart-crosshair)" strokeDasharray="4 3" />
@@ -723,12 +784,12 @@ function CandlestickChartInner<T>(props: CandlestickChartProps<T>, ref: React.Fo
                   </text>
                 </>
               ) : (
-                <circle cx={xOf(activeIndex)} cy={yOf(cols.c[activeIndex] as number)} r={4} fill="var(--pui-background)" stroke="var(--pui-foreground)" strokeWidth={2} />
+                <circle cx={xOf(crossIndex)} cy={yOf(cols.c[crossIndex] as number)} r={4} fill="var(--pui-background)" stroke="var(--pui-foreground)" strokeWidth={2} />
               )}
               {(() => {
-                const label = formatDate(cols.t[activeIndex] as number, dateFormat, locale, timeZone);
+                const label = formatDate(cols.t[crossIndex] as number, dateFormat, locale, timeZone);
                 const wLabel = label.length * 6 + 14;
-                const lx = Math.max(m.left, Math.min(m.left + plotW - wLabel, xOf(activeIndex) - wLabel / 2));
+                const lx = Math.max(m.left, Math.min(m.left + plotW - wLabel, xOf(crossIndex) - wLabel / 2));
                 return (
                   <>
                     <rect x={lx} y={m.top + height + 3} width={wLabel} height={17} rx={4} fill="var(--pui-foreground)" />

@@ -51,6 +51,11 @@ describe("parseHash", () => {
     expect(parseHash("#/components/button?tab=%E0%A4%A")).toMatchObject({ kind: "item", tab: "preview" });
   });
 
+  it("parses the chart playground", () => {
+    expect(parseHash("#/charts/playground")).toMatchObject({ kind: "playground" });
+    expect(routeKey(parseHash("#/charts/playground"))).toBe("charts/playground");
+    expect(routeTitle(parseHash("#/charts/playground"))).toBe("Chart playground");
+  });
   it("rejects other shapes", () => {
     expect(parseHash("#content")).toMatchObject({ kind: "notFound" });
     expect(parseHash("#/components")).toMatchObject({ kind: "notFound" });

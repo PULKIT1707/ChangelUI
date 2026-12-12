@@ -78,6 +78,14 @@ export interface ChartZoomConfig {
   minSpan: number;
 }
 
+/**
+ * Entrance gate of a client-only mount: "wait" (not measured yet, or hidden), "parked" (far from
+ * the viewport, final marks shown), "play" (entrance running or done) or "still" (no entrance).
+ */
+type EntrancePhase = "wait" | "parked" | "play" | "still";
+/** How far beyond the viewport (fraction of its height) a chart starts its entrance. */
+const ENTRANCE_MARGIN = 0.15;
+
 const ChartContext = React.createContext<ChartContextValue | null>(null);
 const LayerContext = React.createContext<ChartLayerName | null>(null);
 
@@ -404,23 +412,68 @@ function ChartInner<T>(props: ChartProps<T>, ref: React.ForwardedRef<HTMLElement
     }),
     [model, store, entrance, updates, reducedMotion, uid, tooltip, locale, data, tweens, extent, activeDomain, setXDomain, zoom, panOffset, tableVisible, tableId],
   );
+  // The same value without the entrance, read by the marks layer while it is parked.
+  const stillCtx = React.useMemo<ChartContextValue>(
+    () => ({
+      model,
+      store,
+      animation: { entrance: false, updates, reducedMotion },
+      uid,
+      tooltip,
+      locale,
+      data,
+      tweens,
+      overlayRef,
+      extent,
+      xDomain: activeDomain,
+      setXDomain,
+      zoom,
+      registerZoom,
+      setInteracting,
+      panOffset,
+      tableVisible,
+      setTableVisible,
+      tableId,
+    }),
+    [model, store, updates, reducedMotion, uid, tooltip, locale, data, tweens, extent, activeDomain, setXDomain, zoom, panOffset, tableVisible, tableId],
+  );
 
-  // Client-only mounts play the entrance when the chart first scrolls into view (the marks layer
-  // mounts then), not off-screen. Server and hydrated renders never wait: their HTML is the chart.
-  const [seen, setSeen] = React.useState(!entrance);
-  React.useEffect(() => {
-    if (seen) return;
+  // Client-only mounts play the entrance as the chart comes into view, not off-screen. Charts that
+  // start far from the viewport render their final marks at once ("parked"), so print, full-page
+  // captures and a chart peeking in at the bottom edge never show empty axes, and replay the
+  // entrance as they scroll in. One that is already mostly on screen when first noticed (a jump
+  // link) stays still instead of flashing from drawn to empty. Hidden charts (no layout yet) wait
+  // for the observer. Server and hydrated renders never wait: their HTML is the chart.
+  const [phase, setPhase] = React.useState<EntrancePhase>(entrance ? "wait" : "still");
+  const placed = React.useRef(false);
+  useIsomorphicLayoutEffect(() => {
+    if (phase !== "wait" || placed.current) return;
+    placed.current = true;
     const el = containerRef.current;
-    if (!el || typeof IntersectionObserver === "undefined") {
-      const id = requestAnimationFrame(() => setSeen(true));
-      return () => cancelAnimationFrame(id);
-    }
-    const io = new IntersectionObserver((entries) => {
-      if (entries.some((e) => e.isIntersecting)) setSeen(true);
-    }, { rootMargin: "0px 0px -8% 0px" });
+    if (!el || typeof IntersectionObserver === "undefined") return setPhase("play");
+    const r = el.getBoundingClientRect();
+    if (r.width === 0 && r.height === 0) return;
+    const vh = window.innerHeight;
+    const vw = document.documentElement.clientWidth || window.innerWidth;
+    const near = r.bottom > -vh * ENTRANCE_MARGIN && r.top < vh * (1 + ENTRANCE_MARGIN) && r.right > 0 && r.left < vw;
+    setPhase(near ? "play" : "parked");
+  }, [phase]);
+  React.useEffect(() => {
+    if (phase !== "wait" && phase !== "parked") return;
+    const el = containerRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        const entry = entries.find((e) => e.isIntersecting);
+        if (!entry) return;
+        setPhase((p) => (p === "wait" ? "play" : p === "parked" ? (entry.intersectionRatio < 0.35 ? "play" : "still") : p));
+      },
+      { rootMargin: `${ENTRANCE_MARGIN * 100}% 0px` },
+    );
     io.observe(el);
     return () => io.disconnect();
-  }, [seen]);
+  }, [phase]);
+  const marksCtx = phase === "play" ? ctx : stillCtx;
   // A pan that ended past an edge springs back.
   React.useEffect(() => () => panOffset.stop(), [panOffset]);
 
@@ -659,7 +712,13 @@ function ChartInner<T>(props: ChartProps<T>, ref: React.ForwardedRef<HTMLElement
             <g transform={`translate(${m.left},${m.top})`}>
               {layer("back")}
               <g clipPath={`url(#${uid}-clip)`}>
-                <motion.g style={{ x: panOffset }}>{seen ? layer("marks") : null}</motion.g>
+                <motion.g style={{ x: panOffset }}>
+                  {phase === "wait" ? null : (
+                    <ChartContext.Provider value={marksCtx}>
+                      <React.Fragment key={phase === "play" ? "play" : "still"}>{layer("marks")}</React.Fragment>
+                    </ChartContext.Provider>
+                  )}
+                </motion.g>
               </g>
               {layer("front")}
             </g>

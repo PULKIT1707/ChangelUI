@@ -29,6 +29,8 @@ export type Route =
   | { kind: "template"; slug: string; tab: Tab; filter: Filter }
   /** `#/picks?filter=<category>`: the Developer's Pick showcase; filter is clamped to PICK_FILTERS. */
   | { kind: "picks"; tab: Tab; filter: Filter }
+  /** `#/charts/playground`: try any chart with your own JSON or CSV, then copy the snippet. */
+  | { kind: "playground"; tab: Tab; filter: Filter }
   | { kind: "notFound"; tab: Tab; filter: Filter };
 
 export const DOC_PAGES: readonly { slug: DocSlug; title: string }[] = [
@@ -91,6 +93,7 @@ export function parseHash(hash: string): Route {
     if (segments.length === 2 && templateMeta.some((meta) => meta.slug === slug)) return { kind: "template", slug, tab, filter };
     return { kind: "notFound", tab, filter };
   }
+  if (segments.length === 2 && segments[0] === "charts" && segments[1] === PLAYGROUND_SLUG) return { kind: "playground", tab, filter };
   if (segments.length === 1) {
     const [category = ""] = segments;
     if (!isCategory(category)) return { kind: "notFound", tab, filter };
@@ -128,6 +131,14 @@ export function chartsHref(intent: ChartIntent | null = null): string {
   return intent === null ? "#/charts" : `#/charts?intent=${intent}`;
 }
 
+/** Reserved second segment under #/charts (no chart may use this slug). */
+export const PLAYGROUND_SLUG = "playground";
+
+/** `#/charts/playground`. */
+export function playgroundHref(): string {
+  return `#/charts/${PLAYGROUND_SLUG}`;
+}
+
 /** `#/picks`, optionally narrowed to one category. */
 export function picksHref(filter: Filter = "all"): string {
   return filter === "all" ? "#/picks" : `#/picks?filter=${filter}`;
@@ -151,6 +162,7 @@ export function routeKey(route: Route): string {
   if (route.kind === "category") return `category/${route.category}`;
   if (route.kind === "templates") return "templates";
   if (route.kind === "picks") return "picks";
+  if (route.kind === "playground") return "charts/playground";
   if (route.kind === "template") return `templates/${route.slug}`;
   if (route.kind === "item" || route.kind === "docs") return `${route.category}/${route.slug}`;
   return route.kind;
@@ -170,6 +182,8 @@ export function routeTitle(route: Route): string {
       return "Templates";
     case "picks":
       return PICKS_TITLE;
+    case "playground":
+      return "Chart playground";
     case "template":
       return templateMeta.find((meta) => meta.slug === route.slug)?.title ?? route.slug;
     case "notFound":

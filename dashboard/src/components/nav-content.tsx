@@ -8,7 +8,7 @@ import { CATEGORY_LABELS } from "../lib/nav";
 import { PICKS_TITLE } from "../lib/picks";
 import { groupByTag } from "../lib/tags";
 import { registryMeta } from "../registry/meta";
-import { categoryHref, docHref, homeHref, itemHref, picksHref, templatesHref, type Route } from "../router";
+import { categoryHref, docHref, homeHref, itemHref, picksHref, playgroundHref, templatesHref, type Route } from "../router";
 import { SparkleIcon } from "./sparkle-icon";
 
 interface NavLink {
@@ -90,6 +90,13 @@ function categoryGroup(category: Category): NavGroup | null {
                 label: "Chart chooser",
                 haystack: "chart chooser gallery which chart intent overview",
               },
+              {
+                key: "charts/playground",
+                href: playgroundHref(),
+                label: "Playground",
+                haystack: "chart playground data json csv paste editor randomize stream live snippet try",
+                isNew: true,
+              },
             ],
           },
         ]
@@ -112,6 +119,7 @@ function activeKey(route: Route): string | null {
   if (route.kind === "category") return `category/${route.category}`;
   if (route.kind === "templates" || route.kind === "template") return "templates";
   if (route.kind === "picks") return "picks";
+  if (route.kind === "playground") return "charts/playground";
   return null;
 }
 
@@ -121,6 +129,7 @@ function activeGroup(route: Route): string | null {
     return START.key;
   }
   if (route.kind === "item" || route.kind === "category") return route.category;
+  if (route.kind === "playground") return "charts";
   return null;
 }
 

@@ -25,6 +25,7 @@ const pageLoaders = {
   privacy: () => import("./pages/privacy"),
   templates: () => import("./pages/templates"),
   picks: () => import("./pages/picks"),
+  playground: () => import("./pages/chart-playground"),
 };
 
 const Home = lazy(() => pageLoaders.home().then((m) => ({ default: m.Home })));
@@ -38,6 +39,7 @@ const Privacy = lazy(() => pageLoaders.privacy().then((m) => ({ default: m.Priva
 const TemplatesPage = lazy(() => pageLoaders.templates().then((m) => ({ default: m.TemplatesPage })));
 const PicksPage = lazy(() => pageLoaders.picks().then((m) => ({ default: m.PicksPage })));
 const TemplatePage = lazy(() => pageLoaders.templates().then((m) => ({ default: m.TemplatePage })));
+const ChartPlayground = lazy(() => pageLoaders.playground().then((m) => ({ default: m.ChartPlayground })));
 
 function prefetchPages(): () => void {
   const run = () => {
@@ -91,6 +93,8 @@ function Page({ route }: { route: Route }) {
     }
     case "picks":
       return <PicksPage filter={route.filter} />;
+    case "playground":
+      return <ChartPlayground />;
     case "notFound":
       return <NotFound />;
   }

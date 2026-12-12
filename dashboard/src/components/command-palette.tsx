@@ -19,7 +19,7 @@ import { creativeItems, PICKS_TITLE } from "../lib/picks";
 import { addRecent, readRecent } from "../lib/recent";
 import { registryMeta } from "../registry/meta";
 import { templateMeta } from "../registry/templates";
-import { categoryHref, docHref, homeHref, itemHref, navigate, picksHref, templateHref, templatesHref } from "../router";
+import { categoryHref, docHref, homeHref, itemHref, navigate, picksHref, playgroundHref, templateHref, templatesHref } from "../router";
 
 type GroupName = "Recent" | "Pages" | "Templates" | "Components" | "Text" | "Effects" | "Backgrounds" | "Charts" | "Hooks" | "Actions";
 
@@ -138,6 +138,7 @@ function PaletteBody({ inputRef, close, toggleTheme, copyInstall }: PaletteBodyP
     page("theming", "Theming", "Tokens, dark mode and nested themes", docHref("theming")),
     page("privacy", "Privacy", "What analytics collects and your choices", docHref("privacy")),
     page("templates", "Templates", `${templateMeta.length} copy-only page sections`, templatesHref()),
+    page("playground", "Chart playground", "Paste JSON or CSV, pick a chart, copy the code", playgroundHref(), ["charts", "data", "csv", "json", "stream", "randomize"]),
     ...templateMeta.map(
       (meta): Command => ({
         key: `template-${meta.slug}`,

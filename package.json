@@ -2,11 +2,6 @@
   "name": "changelui",
   "version": "1.0.0",
   "description": "ChangelUI: small, import-friendly React components and effects (TypeScript, Tailwind CSS, Motion)",
-  "homepage": "https://changelui.com",
-  "bugs": {
-    "email": "changelui.support@gmail.com"
-  },
-  "author": "Pulkit Srivastava <changelui.support@gmail.com> (https://changelui.com)",
   "type": "module",
   "license": "MIT",
   "sideEffects": [
@@ -41,6 +36,26 @@
         "default": "./dist/accordion.cjs"
       }
     },
+    "./achievement-badge": {
+      "import": {
+        "types": "./dist/achievement-badge.d.ts",
+        "default": "./dist/achievement-badge.js"
+      },
+      "require": {
+        "types": "./dist/achievement-badge.d.cts",
+        "default": "./dist/achievement-badge.cjs"
+      }
+    },
+    "./action-sheet": {
+      "import": {
+        "types": "./dist/action-sheet.d.ts",
+        "default": "./dist/action-sheet.js"
+      },
+      "require": {
+        "types": "./dist/action-sheet.d.cts",
+        "default": "./dist/action-sheet.cjs"
+      }
+    },
     "./activity-feed": {
       "import": {
         "types": "./dist/activity-feed.d.ts",
@@ -49,6 +64,16 @@
       "require": {
         "types": "./dist/activity-feed.d.cts",
         "default": "./dist/activity-feed.cjs"
+      }
+    },
+    "./add-to-calendar": {
+      "import": {
+        "types": "./dist/add-to-calendar.d.ts",
+        "default": "./dist/add-to-calendar.js"
+      },
+      "require": {
+        "types": "./dist/add-to-calendar.d.cts",
+        "default": "./dist/add-to-calendar.cjs"
       }
     },
     "./address-input": {
@@ -81,6 +106,86 @@
         "default": "./dist/alert.cjs"
       }
     },
+    "./allocation-bar": {
+      "import": {
+        "types": "./dist/allocation-bar.d.ts",
+        "default": "./dist/allocation-bar.js"
+      },
+      "require": {
+        "types": "./dist/allocation-bar.d.cts",
+        "default": "./dist/allocation-bar.cjs"
+      }
+    },
+    "./amount-picker": {
+      "import": {
+        "types": "./dist/amount-picker.d.ts",
+        "default": "./dist/amount-picker.js"
+      },
+      "require": {
+        "types": "./dist/amount-picker.d.cts",
+        "default": "./dist/amount-picker.cjs"
+      }
+    },
+    "./announcement-bar": {
+      "import": {
+        "types": "./dist/announcement-bar.d.ts",
+        "default": "./dist/announcement-bar.js"
+      },
+      "require": {
+        "types": "./dist/announcement-bar.d.cts",
+        "default": "./dist/announcement-bar.cjs"
+      }
+    },
+    "./api-key-manager": {
+      "import": {
+        "types": "./dist/api-key-manager.d.ts",
+        "default": "./dist/api-key-manager.js"
+      },
+      "require": {
+        "types": "./dist/api-key-manager.d.cts",
+        "default": "./dist/api-key-manager.cjs"
+      }
+    },
+    "./approval-chain": {
+      "import": {
+        "types": "./dist/approval-chain.d.ts",
+        "default": "./dist/approval-chain.js"
+      },
+      "require": {
+        "types": "./dist/approval-chain.d.cts",
+        "default": "./dist/approval-chain.cjs"
+      }
+    },
+    "./assignee-picker": {
+      "import": {
+        "types": "./dist/assignee-picker.d.ts",
+        "default": "./dist/assignee-picker.js"
+      },
+      "require": {
+        "types": "./dist/assignee-picker.d.cts",
+        "default": "./dist/assignee-picker.cjs"
+      }
+    },
+    "./attachment-list": {
+      "import": {
+        "types": "./dist/attachment-list.d.ts",
+        "default": "./dist/attachment-list.js"
+      },
+      "require": {
+        "types": "./dist/attachment-list.d.cts",
+        "default": "./dist/attachment-list.cjs"
+      }
+    },
+    "./availability-editor": {
+      "import": {
+        "types": "./dist/availability-editor.d.ts",
+        "default": "./dist/availability-editor.js"
+      },
+      "require": {
+        "types": "./dist/availability-editor.d.cts",
+        "default": "./dist/availability-editor.cjs"
+      }
+    },
     "./avatar": {
       "import": {
         "types": "./dist/avatar.d.ts",
@@ -91,6 +196,26 @@
         "default": "./dist/avatar.cjs"
       }
     },
+    "./avatar-upload": {
+      "import": {
+        "types": "./dist/avatar-upload.d.ts",
+        "default": "./dist/avatar-upload.js"
+      },
+      "require": {
+        "types": "./dist/avatar-upload.d.cts",
+        "default": "./dist/avatar-upload.cjs"
+      }
+    },
+    "./back-to-top": {
+      "import": {
+        "types": "./dist/back-to-top.d.ts",
+        "default": "./dist/back-to-top.js"
+      },
+      "require": {
+        "types": "./dist/back-to-top.d.cts",
+        "default": "./dist/back-to-top.cjs"
+      }
+    },
     "./badge": {
       "import": {
         "types": "./dist/badge.d.ts",
@@ -99,6 +224,56 @@
       "require": {
         "types": "./dist/badge.d.cts",
         "default": "./dist/badge.cjs"
+      }
+    },
+    "./badge-group": {
+      "import": {
+        "types": "./dist/badge-group.d.ts",
+        "default": "./dist/badge-group.js"
+      },
+      "require": {
+        "types": "./dist/badge-group.d.cts",
+        "default": "./dist/badge-group.cjs"
+      }
+    },
+    "./bento-grid": {
+      "import": {
+        "types": "./dist/bento-grid.d.ts",
+        "default": "./dist/bento-grid.js"
+      },
+      "require": {
+        "types": "./dist/bento-grid.d.cts",
+        "default": "./dist/bento-grid.cjs"
+      }
+    },
+    "./boarding-pass": {
+      "import": {
+        "types": "./dist/boarding-pass.d.ts",
+        "default": "./dist/boarding-pass.js"
+      },
+      "require": {
+        "types": "./dist/boarding-pass.d.cts",
+        "default": "./dist/boarding-pass.cjs"
+      }
+    },
+    "./bottom-nav": {
+      "import": {
+        "types": "./dist/bottom-nav.d.ts",
+        "default": "./dist/bottom-nav.js"
+      },
+      "require": {
+        "types": "./dist/bottom-nav.d.cts",
+        "default": "./dist/bottom-nav.cjs"
+      }
+    },
+    "./bottom-sheet": {
+      "import": {
+        "types": "./dist/bottom-sheet.d.ts",
+        "default": "./dist/bottom-sheet.js"
+      },
+      "require": {
+        "types": "./dist/bottom-sheet.d.cts",
+        "default": "./dist/bottom-sheet.cjs"
       }
     },
     "./breadcrumb": {
@@ -121,6 +296,16 @@
         "default": "./dist/bulk-action-bar.cjs"
       }
     },
+    "./bulk-edit-form": {
+      "import": {
+        "types": "./dist/bulk-edit-form.d.ts",
+        "default": "./dist/bulk-edit-form.js"
+      },
+      "require": {
+        "types": "./dist/bulk-edit-form.d.cts",
+        "default": "./dist/bulk-edit-form.cjs"
+      }
+    },
     "./button": {
       "import": {
         "types": "./dist/button.d.ts",
@@ -129,6 +314,16 @@
       "require": {
         "types": "./dist/button.d.cts",
         "default": "./dist/button.cjs"
+      }
+    },
+    "./byte-size-input": {
+      "import": {
+        "types": "./dist/byte-size-input.d.ts",
+        "default": "./dist/byte-size-input.js"
+      },
+      "require": {
+        "types": "./dist/byte-size-input.d.cts",
+        "default": "./dist/byte-size-input.cjs"
       }
     },
     "./calendar": {
@@ -151,6 +346,16 @@
         "default": "./dist/card.cjs"
       }
     },
+    "./card-nav": {
+      "import": {
+        "types": "./dist/card-nav.d.ts",
+        "default": "./dist/card-nav.js"
+      },
+      "require": {
+        "types": "./dist/card-nav.d.cts",
+        "default": "./dist/card-nav.cjs"
+      }
+    },
     "./card-stack": {
       "import": {
         "types": "./dist/card-stack.d.ts",
@@ -169,6 +374,36 @@
       "require": {
         "types": "./dist/carousel.d.cts",
         "default": "./dist/carousel.cjs"
+      }
+    },
+    "./cart-stepper": {
+      "import": {
+        "types": "./dist/cart-stepper.d.ts",
+        "default": "./dist/cart-stepper.js"
+      },
+      "require": {
+        "types": "./dist/cart-stepper.d.cts",
+        "default": "./dist/cart-stepper.cjs"
+      }
+    },
+    "./cascader": {
+      "import": {
+        "types": "./dist/cascader.d.ts",
+        "default": "./dist/cascader.js"
+      },
+      "require": {
+        "types": "./dist/cascader.d.cts",
+        "default": "./dist/cascader.cjs"
+      }
+    },
+    "./char-counter": {
+      "import": {
+        "types": "./dist/char-counter.d.ts",
+        "default": "./dist/char-counter.js"
+      },
+      "require": {
+        "types": "./dist/char-counter.d.cts",
+        "default": "./dist/char-counter.cjs"
       }
     },
     "./chat-message": {
@@ -201,6 +436,16 @@
         "default": "./dist/checkbox.cjs"
       }
     },
+    "./checkpoint": {
+      "import": {
+        "types": "./dist/checkpoint.d.ts",
+        "default": "./dist/checkpoint.js"
+      },
+      "require": {
+        "types": "./dist/checkpoint.d.cts",
+        "default": "./dist/checkpoint.cjs"
+      }
+    },
     "./chip": {
       "import": {
         "types": "./dist/chip.d.ts",
@@ -211,6 +456,16 @@
         "default": "./dist/chip.cjs"
       }
     },
+    "./choice-cards": {
+      "import": {
+        "types": "./dist/choice-cards.d.ts",
+        "default": "./dist/choice-cards.js"
+      },
+      "require": {
+        "types": "./dist/choice-cards.d.cts",
+        "default": "./dist/choice-cards.cjs"
+      }
+    },
     "./clarifying-questions": {
       "import": {
         "types": "./dist/clarifying-questions.d.ts",
@@ -219,6 +474,16 @@
       "require": {
         "types": "./dist/clarifying-questions.d.cts",
         "default": "./dist/clarifying-questions.cjs"
+      }
+    },
+    "./clay-button": {
+      "import": {
+        "types": "./dist/clay-button.d.ts",
+        "default": "./dist/clay-button.js"
+      },
+      "require": {
+        "types": "./dist/clay-button.d.cts",
+        "default": "./dist/clay-button.cjs"
       }
     },
     "./code-block-tabs": {
@@ -241,6 +506,16 @@
         "default": "./dist/collapsible.cjs"
       }
     },
+    "./collapsing-header": {
+      "import": {
+        "types": "./dist/collapsing-header.d.ts",
+        "default": "./dist/collapsing-header.js"
+      },
+      "require": {
+        "types": "./dist/collapsing-header.d.cts",
+        "default": "./dist/collapsing-header.cjs"
+      }
+    },
     "./color-picker": {
       "import": {
         "types": "./dist/color-picker.d.ts",
@@ -249,6 +524,16 @@
       "require": {
         "types": "./dist/color-picker.d.cts",
         "default": "./dist/color-picker.cjs"
+      }
+    },
+    "./column-manager": {
+      "import": {
+        "types": "./dist/column-manager.d.ts",
+        "default": "./dist/column-manager.js"
+      },
+      "require": {
+        "types": "./dist/column-manager.d.cts",
+        "default": "./dist/column-manager.cjs"
       }
     },
     "./combobox": {
@@ -271,6 +556,16 @@
         "default": "./dist/command-menu.cjs"
       }
     },
+    "./command-output": {
+      "import": {
+        "types": "./dist/command-output.d.ts",
+        "default": "./dist/command-output.js"
+      },
+      "require": {
+        "types": "./dist/command-output.d.cts",
+        "default": "./dist/command-output.cjs"
+      }
+    },
     "./comments-thread": {
       "import": {
         "types": "./dist/comments-thread.d.ts",
@@ -279,6 +574,26 @@
       "require": {
         "types": "./dist/comments-thread.d.cts",
         "default": "./dist/comments-thread.cjs"
+      }
+    },
+    "./conflict-resolver": {
+      "import": {
+        "types": "./dist/conflict-resolver.d.ts",
+        "default": "./dist/conflict-resolver.js"
+      },
+      "require": {
+        "types": "./dist/conflict-resolver.d.cts",
+        "default": "./dist/conflict-resolver.cjs"
+      }
+    },
+    "./connection-status": {
+      "import": {
+        "types": "./dist/connection-status.d.ts",
+        "default": "./dist/connection-status.js"
+      },
+      "require": {
+        "types": "./dist/connection-status.d.cts",
+        "default": "./dist/connection-status.cjs"
       }
     },
     "./consent-banner": {
@@ -311,6 +626,16 @@
         "default": "./dist/context-meter.cjs"
       }
     },
+    "./conversation-list": {
+      "import": {
+        "types": "./dist/conversation-list.d.ts",
+        "default": "./dist/conversation-list.js"
+      },
+      "require": {
+        "types": "./dist/conversation-list.d.cts",
+        "default": "./dist/conversation-list.cjs"
+      }
+    },
     "./copy-button": {
       "import": {
         "types": "./dist/copy-button.d.ts",
@@ -321,6 +646,36 @@
         "default": "./dist/copy-button.cjs"
       }
     },
+    "./count-badge": {
+      "import": {
+        "types": "./dist/count-badge.d.ts",
+        "default": "./dist/count-badge.js"
+      },
+      "require": {
+        "types": "./dist/count-badge.d.cts",
+        "default": "./dist/count-badge.cjs"
+      }
+    },
+    "./countdown": {
+      "import": {
+        "types": "./dist/countdown.d.ts",
+        "default": "./dist/countdown.js"
+      },
+      "require": {
+        "types": "./dist/countdown.d.cts",
+        "default": "./dist/countdown.cjs"
+      }
+    },
+    "./coupon-ticket": {
+      "import": {
+        "types": "./dist/coupon-ticket.d.ts",
+        "default": "./dist/coupon-ticket.js"
+      },
+      "require": {
+        "types": "./dist/coupon-ticket.d.cts",
+        "default": "./dist/coupon-ticket.cjs"
+      }
+    },
     "./cron-editor": {
       "import": {
         "types": "./dist/cron-editor.d.ts",
@@ -329,6 +684,16 @@
       "require": {
         "types": "./dist/cron-editor.d.cts",
         "default": "./dist/cron-editor.cjs"
+      }
+    },
+    "./csv-mapper": {
+      "import": {
+        "types": "./dist/csv-mapper.d.ts",
+        "default": "./dist/csv-mapper.js"
+      },
+      "require": {
+        "types": "./dist/csv-mapper.d.cts",
+        "default": "./dist/csv-mapper.cjs"
       }
     },
     "./currency-input": {
@@ -349,6 +714,56 @@
       "require": {
         "types": "./dist/date-picker.d.cts",
         "default": "./dist/date-picker.cjs"
+      }
+    },
+    "./date-stepper": {
+      "import": {
+        "types": "./dist/date-stepper.d.ts",
+        "default": "./dist/date-stepper.js"
+      },
+      "require": {
+        "types": "./dist/date-stepper.d.cts",
+        "default": "./dist/date-stepper.cjs"
+      }
+    },
+    "./date-tile": {
+      "import": {
+        "types": "./dist/date-tile.d.ts",
+        "default": "./dist/date-tile.js"
+      },
+      "require": {
+        "types": "./dist/date-tile.d.cts",
+        "default": "./dist/date-tile.cjs"
+      }
+    },
+    "./delivery-estimate": {
+      "import": {
+        "types": "./dist/delivery-estimate.d.ts",
+        "default": "./dist/delivery-estimate.js"
+      },
+      "require": {
+        "types": "./dist/delivery-estimate.d.cts",
+        "default": "./dist/delivery-estimate.cjs"
+      }
+    },
+    "./density-toggle": {
+      "import": {
+        "types": "./dist/density-toggle.d.ts",
+        "default": "./dist/density-toggle.js"
+      },
+      "require": {
+        "types": "./dist/density-toggle.d.cts",
+        "default": "./dist/density-toggle.cjs"
+      }
+    },
+    "./description-list": {
+      "import": {
+        "types": "./dist/description-list.d.ts",
+        "default": "./dist/description-list.js"
+      },
+      "require": {
+        "types": "./dist/description-list.d.cts",
+        "default": "./dist/description-list.cjs"
       }
     },
     "./device-frame": {
@@ -411,6 +826,16 @@
         "default": "./dist/dropdown-menu.cjs"
       }
     },
+    "./duration-input": {
+      "import": {
+        "types": "./dist/duration-input.d.ts",
+        "default": "./dist/duration-input.js"
+      },
+      "require": {
+        "types": "./dist/duration-input.d.cts",
+        "default": "./dist/duration-input.cjs"
+      }
+    },
     "./dynamic-island": {
       "import": {
         "types": "./dist/dynamic-island.d.ts",
@@ -419,6 +844,46 @@
       "require": {
         "types": "./dist/dynamic-island.d.cts",
         "default": "./dist/dynamic-island.cjs"
+      }
+    },
+    "./edit-lock": {
+      "import": {
+        "types": "./dist/edit-lock.d.ts",
+        "default": "./dist/edit-lock.js"
+      },
+      "require": {
+        "types": "./dist/edit-lock.d.cts",
+        "default": "./dist/edit-lock.cjs"
+      }
+    },
+    "./editor-tabs": {
+      "import": {
+        "types": "./dist/editor-tabs.d.ts",
+        "default": "./dist/editor-tabs.js"
+      },
+      "require": {
+        "types": "./dist/editor-tabs.d.cts",
+        "default": "./dist/editor-tabs.cjs"
+      }
+    },
+    "./elastic-slider": {
+      "import": {
+        "types": "./dist/elastic-slider.d.ts",
+        "default": "./dist/elastic-slider.js"
+      },
+      "require": {
+        "types": "./dist/elastic-slider.d.cts",
+        "default": "./dist/elastic-slider.cjs"
+      }
+    },
+    "./emoji-picker": {
+      "import": {
+        "types": "./dist/emoji-picker.d.ts",
+        "default": "./dist/emoji-picker.js"
+      },
+      "require": {
+        "types": "./dist/emoji-picker.d.cts",
+        "default": "./dist/emoji-picker.cjs"
       }
     },
     "./empty-state": {
@@ -431,6 +896,36 @@
         "default": "./dist/empty-state.cjs"
       }
     },
+    "./equalizer-bars": {
+      "import": {
+        "types": "./dist/equalizer-bars.d.ts",
+        "default": "./dist/equalizer-bars.js"
+      },
+      "require": {
+        "types": "./dist/equalizer-bars.d.cts",
+        "default": "./dist/equalizer-bars.cjs"
+      }
+    },
+    "./error-summary": {
+      "import": {
+        "types": "./dist/error-summary.d.ts",
+        "default": "./dist/error-summary.js"
+      },
+      "require": {
+        "types": "./dist/error-summary.d.cts",
+        "default": "./dist/error-summary.cjs"
+      }
+    },
+    "./event-calendar": {
+      "import": {
+        "types": "./dist/event-calendar.d.ts",
+        "default": "./dist/event-calendar.js"
+      },
+      "require": {
+        "types": "./dist/event-calendar.d.cts",
+        "default": "./dist/event-calendar.cjs"
+      }
+    },
     "./expandable-search": {
       "import": {
         "types": "./dist/expandable-search.d.ts",
@@ -439,6 +934,36 @@
       "require": {
         "types": "./dist/expandable-search.d.cts",
         "default": "./dist/expandable-search.cjs"
+      }
+    },
+    "./export-dialog": {
+      "import": {
+        "types": "./dist/export-dialog.d.ts",
+        "default": "./dist/export-dialog.js"
+      },
+      "require": {
+        "types": "./dist/export-dialog.d.cts",
+        "default": "./dist/export-dialog.cjs"
+      }
+    },
+    "./extended-fab": {
+      "import": {
+        "types": "./dist/extended-fab.d.ts",
+        "default": "./dist/extended-fab.js"
+      },
+      "require": {
+        "types": "./dist/extended-fab.d.cts",
+        "default": "./dist/extended-fab.cjs"
+      }
+    },
+    "./feature-flags": {
+      "import": {
+        "types": "./dist/feature-flags.d.ts",
+        "default": "./dist/feature-flags.js"
+      },
+      "require": {
+        "types": "./dist/feature-flags.d.cts",
+        "default": "./dist/feature-flags.cjs"
       }
     },
     "./feedback-widget": {
@@ -461,6 +986,16 @@
         "default": "./dist/file-dropzone.cjs"
       }
     },
+    "./file-type-icon": {
+      "import": {
+        "types": "./dist/file-type-icon.d.ts",
+        "default": "./dist/file-type-icon.js"
+      },
+      "require": {
+        "types": "./dist/file-type-icon.d.cts",
+        "default": "./dist/file-type-icon.cjs"
+      }
+    },
     "./filter-bar": {
       "import": {
         "types": "./dist/filter-bar.d.ts",
@@ -471,6 +1006,16 @@
         "default": "./dist/filter-bar.cjs"
       }
     },
+    "./floating-label-input": {
+      "import": {
+        "types": "./dist/floating-label-input.d.ts",
+        "default": "./dist/floating-label-input.js"
+      },
+      "require": {
+        "types": "./dist/floating-label-input.d.cts",
+        "default": "./dist/floating-label-input.cjs"
+      }
+    },
     "./form-field": {
       "import": {
         "types": "./dist/form-field.d.ts",
@@ -479,6 +1024,46 @@
       "require": {
         "types": "./dist/form-field.d.cts",
         "default": "./dist/form-field.cjs"
+      }
+    },
+    "./form-progress": {
+      "import": {
+        "types": "./dist/form-progress.d.ts",
+        "default": "./dist/form-progress.js"
+      },
+      "require": {
+        "types": "./dist/form-progress.d.cts",
+        "default": "./dist/form-progress.cjs"
+      }
+    },
+    "./glow-input": {
+      "import": {
+        "types": "./dist/glow-input.d.ts",
+        "default": "./dist/glow-input.js"
+      },
+      "require": {
+        "types": "./dist/glow-input.d.cts",
+        "default": "./dist/glow-input.cjs"
+      }
+    },
+    "./gradient-avatar": {
+      "import": {
+        "types": "./dist/gradient-avatar.d.ts",
+        "default": "./dist/gradient-avatar.js"
+      },
+      "require": {
+        "types": "./dist/gradient-avatar.d.cts",
+        "default": "./dist/gradient-avatar.cjs"
+      }
+    },
+    "./hero-video-dialog": {
+      "import": {
+        "types": "./dist/hero-video-dialog.d.ts",
+        "default": "./dist/hero-video-dialog.js"
+      },
+      "require": {
+        "types": "./dist/hero-video-dialog.d.cts",
+        "default": "./dist/hero-video-dialog.cjs"
       }
     },
     "./histogram-range": {
@@ -499,6 +1084,16 @@
       "require": {
         "types": "./dist/hold-to-confirm.d.cts",
         "default": "./dist/hold-to-confirm.cjs"
+      }
+    },
+    "./hotkey-recorder": {
+      "import": {
+        "types": "./dist/hotkey-recorder.d.ts",
+        "default": "./dist/hotkey-recorder.js"
+      },
+      "require": {
+        "types": "./dist/hotkey-recorder.d.cts",
+        "default": "./dist/hotkey-recorder.cjs"
       }
     },
     "./hover-card": {
@@ -541,6 +1136,26 @@
         "default": "./dist/image-cropper.cjs"
       }
     },
+    "./index-scrubber": {
+      "import": {
+        "types": "./dist/index-scrubber.d.ts",
+        "default": "./dist/index-scrubber.js"
+      },
+      "require": {
+        "types": "./dist/index-scrubber.d.cts",
+        "default": "./dist/index-scrubber.cjs"
+      }
+    },
+    "./infinite-list": {
+      "import": {
+        "types": "./dist/infinite-list.d.ts",
+        "default": "./dist/infinite-list.js"
+      },
+      "require": {
+        "types": "./dist/infinite-list.d.cts",
+        "default": "./dist/infinite-list.cjs"
+      }
+    },
     "./inline-citation": {
       "import": {
         "types": "./dist/inline-citation.d.ts",
@@ -549,6 +1164,16 @@
       "require": {
         "types": "./dist/inline-citation.d.cts",
         "default": "./dist/inline-citation.cjs"
+      }
+    },
+    "./inline-confirm": {
+      "import": {
+        "types": "./dist/inline-confirm.d.ts",
+        "default": "./dist/inline-confirm.js"
+      },
+      "require": {
+        "types": "./dist/inline-confirm.d.cts",
+        "default": "./dist/inline-confirm.cjs"
       }
     },
     "./inline-edit": {
@@ -581,6 +1206,66 @@
         "default": "./dist/input-group.cjs"
       }
     },
+    "./integration-card": {
+      "import": {
+        "types": "./dist/integration-card.d.ts",
+        "default": "./dist/integration-card.js"
+      },
+      "require": {
+        "types": "./dist/integration-card.d.cts",
+        "default": "./dist/integration-card.cjs"
+      }
+    },
+    "./interest-picker": {
+      "import": {
+        "types": "./dist/interest-picker.d.ts",
+        "default": "./dist/interest-picker.js"
+      },
+      "require": {
+        "types": "./dist/interest-picker.d.cts",
+        "default": "./dist/interest-picker.cjs"
+      }
+    },
+    "./intro-carousel": {
+      "import": {
+        "types": "./dist/intro-carousel.d.ts",
+        "default": "./dist/intro-carousel.js"
+      },
+      "require": {
+        "types": "./dist/intro-carousel.d.cts",
+        "default": "./dist/intro-carousel.cjs"
+      }
+    },
+    "./invite-members": {
+      "import": {
+        "types": "./dist/invite-members.d.ts",
+        "default": "./dist/invite-members.js"
+      },
+      "require": {
+        "types": "./dist/invite-members.d.cts",
+        "default": "./dist/invite-members.cjs"
+      }
+    },
+    "./invoice-list": {
+      "import": {
+        "types": "./dist/invoice-list.d.ts",
+        "default": "./dist/invoice-list.js"
+      },
+      "require": {
+        "types": "./dist/invoice-list.d.cts",
+        "default": "./dist/invoice-list.cjs"
+      }
+    },
+    "./ip-allowlist": {
+      "import": {
+        "types": "./dist/ip-allowlist.d.ts",
+        "default": "./dist/ip-allowlist.js"
+      },
+      "require": {
+        "types": "./dist/ip-allowlist.d.cts",
+        "default": "./dist/ip-allowlist.cjs"
+      }
+    },
     "./json-viewer": {
       "import": {
         "types": "./dist/json-viewer.d.ts",
@@ -611,6 +1296,36 @@
         "default": "./dist/kbd.cjs"
       }
     },
+    "./key-value-editor": {
+      "import": {
+        "types": "./dist/key-value-editor.d.ts",
+        "default": "./dist/key-value-editor.js"
+      },
+      "require": {
+        "types": "./dist/key-value-editor.d.cts",
+        "default": "./dist/key-value-editor.cjs"
+      }
+    },
+    "./keycap-button": {
+      "import": {
+        "types": "./dist/keycap-button.d.ts",
+        "default": "./dist/keycap-button.js"
+      },
+      "require": {
+        "types": "./dist/keycap-button.d.cts",
+        "default": "./dist/keycap-button.cjs"
+      }
+    },
+    "./label-picker": {
+      "import": {
+        "types": "./dist/label-picker.d.ts",
+        "default": "./dist/label-picker.js"
+      },
+      "require": {
+        "types": "./dist/label-picker.d.cts",
+        "default": "./dist/label-picker.cjs"
+      }
+    },
     "./lightbox": {
       "import": {
         "types": "./dist/lightbox.d.ts",
@@ -619,6 +1334,46 @@
       "require": {
         "types": "./dist/lightbox.d.cts",
         "default": "./dist/lightbox.cjs"
+      }
+    },
+    "./likert-scale": {
+      "import": {
+        "types": "./dist/likert-scale.d.ts",
+        "default": "./dist/likert-scale.js"
+      },
+      "require": {
+        "types": "./dist/likert-scale.d.cts",
+        "default": "./dist/likert-scale.cjs"
+      }
+    },
+    "./line-items-editor": {
+      "import": {
+        "types": "./dist/line-items-editor.d.ts",
+        "default": "./dist/line-items-editor.js"
+      },
+      "require": {
+        "types": "./dist/line-items-editor.d.cts",
+        "default": "./dist/line-items-editor.cjs"
+      }
+    },
+    "./link-preview": {
+      "import": {
+        "types": "./dist/link-preview.d.ts",
+        "default": "./dist/link-preview.js"
+      },
+      "require": {
+        "types": "./dist/link-preview.d.cts",
+        "default": "./dist/link-preview.cjs"
+      }
+    },
+    "./locale-picker": {
+      "import": {
+        "types": "./dist/locale-picker.d.ts",
+        "default": "./dist/locale-picker.js"
+      },
+      "require": {
+        "types": "./dist/locale-picker.d.cts",
+        "default": "./dist/locale-picker.cjs"
       }
     },
     "./log-viewer": {
@@ -641,6 +1396,76 @@
         "default": "./dist/markdown-editor.cjs"
       }
     },
+    "./masonry-grid": {
+      "import": {
+        "types": "./dist/masonry-grid.d.ts",
+        "default": "./dist/masonry-grid.js"
+      },
+      "require": {
+        "types": "./dist/masonry-grid.d.cts",
+        "default": "./dist/masonry-grid.cjs"
+      }
+    },
+    "./match-highlight": {
+      "import": {
+        "types": "./dist/match-highlight.d.ts",
+        "default": "./dist/match-highlight.js"
+      },
+      "require": {
+        "types": "./dist/match-highlight.d.cts",
+        "default": "./dist/match-highlight.cjs"
+      }
+    },
+    "./meeting-card": {
+      "import": {
+        "types": "./dist/meeting-card.d.ts",
+        "default": "./dist/meeting-card.js"
+      },
+      "require": {
+        "types": "./dist/meeting-card.d.cts",
+        "default": "./dist/meeting-card.cjs"
+      }
+    },
+    "./mention-input": {
+      "import": {
+        "types": "./dist/mention-input.d.ts",
+        "default": "./dist/mention-input.js"
+      },
+      "require": {
+        "types": "./dist/mention-input.d.cts",
+        "default": "./dist/mention-input.cjs"
+      }
+    },
+    "./menu-toggle": {
+      "import": {
+        "types": "./dist/menu-toggle.d.ts",
+        "default": "./dist/menu-toggle.js"
+      },
+      "require": {
+        "types": "./dist/menu-toggle.d.cts",
+        "default": "./dist/menu-toggle.cjs"
+      }
+    },
+    "./menubar": {
+      "import": {
+        "types": "./dist/menubar.d.ts",
+        "default": "./dist/menubar.js"
+      },
+      "require": {
+        "types": "./dist/menubar.d.cts",
+        "default": "./dist/menubar.cjs"
+      }
+    },
+    "./message-list": {
+      "import": {
+        "types": "./dist/message-list.d.ts",
+        "default": "./dist/message-list.js"
+      },
+      "require": {
+        "types": "./dist/message-list.d.cts",
+        "default": "./dist/message-list.cjs"
+      }
+    },
     "./model-selector": {
       "import": {
         "types": "./dist/model-selector.d.ts",
@@ -649,6 +1474,26 @@
       "require": {
         "types": "./dist/model-selector.d.cts",
         "default": "./dist/model-selector.cjs"
+      }
+    },
+    "./month-picker": {
+      "import": {
+        "types": "./dist/month-picker.d.ts",
+        "default": "./dist/month-picker.js"
+      },
+      "require": {
+        "types": "./dist/month-picker.d.cts",
+        "default": "./dist/month-picker.cjs"
+      }
+    },
+    "./mood-slider": {
+      "import": {
+        "types": "./dist/mood-slider.d.ts",
+        "default": "./dist/mood-slider.js"
+      },
+      "require": {
+        "types": "./dist/mood-slider.d.cts",
+        "default": "./dist/mood-slider.cjs"
       }
     },
     "./morphing-dialog": {
@@ -671,6 +1516,16 @@
         "default": "./dist/multi-select.cjs"
       }
     },
+    "./natural-date-input": {
+      "import": {
+        "types": "./dist/natural-date-input.d.ts",
+        "default": "./dist/natural-date-input.js"
+      },
+      "require": {
+        "types": "./dist/natural-date-input.d.cts",
+        "default": "./dist/natural-date-input.cjs"
+      }
+    },
     "./navigation-menu": {
       "import": {
         "types": "./dist/navigation-menu.d.ts",
@@ -681,6 +1536,16 @@
         "default": "./dist/navigation-menu.cjs"
       }
     },
+    "./navigation-rail": {
+      "import": {
+        "types": "./dist/navigation-rail.d.ts",
+        "default": "./dist/navigation-rail.js"
+      },
+      "require": {
+        "types": "./dist/navigation-rail.d.cts",
+        "default": "./dist/navigation-rail.cjs"
+      }
+    },
     "./notification-center": {
       "import": {
         "types": "./dist/notification-center.d.ts",
@@ -689,6 +1554,16 @@
       "require": {
         "types": "./dist/notification-center.d.cts",
         "default": "./dist/notification-center.cjs"
+      }
+    },
+    "./nps-survey": {
+      "import": {
+        "types": "./dist/nps-survey.d.ts",
+        "default": "./dist/nps-survey.js"
+      },
+      "require": {
+        "types": "./dist/nps-survey.d.cts",
+        "default": "./dist/nps-survey.cjs"
       }
     },
     "./number-input": {
@@ -711,6 +1586,36 @@
         "default": "./dist/onboarding-checklist.cjs"
       }
     },
+    "./optimistic-list": {
+      "import": {
+        "types": "./dist/optimistic-list.d.ts",
+        "default": "./dist/optimistic-list.js"
+      },
+      "require": {
+        "types": "./dist/optimistic-list.d.cts",
+        "default": "./dist/optimistic-list.cjs"
+      }
+    },
+    "./order-summary": {
+      "import": {
+        "types": "./dist/order-summary.d.ts",
+        "default": "./dist/order-summary.js"
+      },
+      "require": {
+        "types": "./dist/order-summary.d.cts",
+        "default": "./dist/order-summary.cjs"
+      }
+    },
+    "./order-tracker": {
+      "import": {
+        "types": "./dist/order-tracker.d.ts",
+        "default": "./dist/order-tracker.js"
+      },
+      "require": {
+        "types": "./dist/order-tracker.d.cts",
+        "default": "./dist/order-tracker.cjs"
+      }
+    },
     "./otp-input": {
       "import": {
         "types": "./dist/otp-input.d.ts",
@@ -719,6 +1624,36 @@
       "require": {
         "types": "./dist/otp-input.d.cts",
         "default": "./dist/otp-input.cjs"
+      }
+    },
+    "./overflow-toolbar": {
+      "import": {
+        "types": "./dist/overflow-toolbar.d.ts",
+        "default": "./dist/overflow-toolbar.js"
+      },
+      "require": {
+        "types": "./dist/overflow-toolbar.d.cts",
+        "default": "./dist/overflow-toolbar.cjs"
+      }
+    },
+    "./page-dots": {
+      "import": {
+        "types": "./dist/page-dots.d.ts",
+        "default": "./dist/page-dots.js"
+      },
+      "require": {
+        "types": "./dist/page-dots.d.cts",
+        "default": "./dist/page-dots.cjs"
+      }
+    },
+    "./page-header": {
+      "import": {
+        "types": "./dist/page-header.d.ts",
+        "default": "./dist/page-header.js"
+      },
+      "require": {
+        "types": "./dist/page-header.d.cts",
+        "default": "./dist/page-header.cjs"
       }
     },
     "./pagination": {
@@ -731,6 +1666,26 @@
         "default": "./dist/pagination.cjs"
       }
     },
+    "./pan-zoom": {
+      "import": {
+        "types": "./dist/pan-zoom.d.ts",
+        "default": "./dist/pan-zoom.js"
+      },
+      "require": {
+        "types": "./dist/pan-zoom.d.cts",
+        "default": "./dist/pan-zoom.cjs"
+      }
+    },
+    "./password-generator": {
+      "import": {
+        "types": "./dist/password-generator.d.ts",
+        "default": "./dist/password-generator.js"
+      },
+      "require": {
+        "types": "./dist/password-generator.d.cts",
+        "default": "./dist/password-generator.cjs"
+      }
+    },
     "./password-input": {
       "import": {
         "types": "./dist/password-input.d.ts",
@@ -739,6 +1694,36 @@
       "require": {
         "types": "./dist/password-input.d.cts",
         "default": "./dist/password-input.cjs"
+      }
+    },
+    "./path-input": {
+      "import": {
+        "types": "./dist/path-input.d.ts",
+        "default": "./dist/path-input.js"
+      },
+      "require": {
+        "types": "./dist/path-input.d.cts",
+        "default": "./dist/path-input.cjs"
+      }
+    },
+    "./payment-card-input": {
+      "import": {
+        "types": "./dist/payment-card-input.d.ts",
+        "default": "./dist/payment-card-input.js"
+      },
+      "require": {
+        "types": "./dist/payment-card-input.d.cts",
+        "default": "./dist/payment-card-input.cjs"
+      }
+    },
+    "./payment-method-picker": {
+      "import": {
+        "types": "./dist/payment-method-picker.d.ts",
+        "default": "./dist/payment-method-picker.js"
+      },
+      "require": {
+        "types": "./dist/payment-method-picker.d.cts",
+        "default": "./dist/payment-method-picker.cjs"
       }
     },
     "./permission-matrix": {
@@ -761,6 +1746,36 @@
         "default": "./dist/phone-input.cjs"
       }
     },
+    "./pill-nav": {
+      "import": {
+        "types": "./dist/pill-nav.d.ts",
+        "default": "./dist/pill-nav.js"
+      },
+      "require": {
+        "types": "./dist/pill-nav.d.cts",
+        "default": "./dist/pill-nav.cjs"
+      }
+    },
+    "./pin-pad": {
+      "import": {
+        "types": "./dist/pin-pad.d.ts",
+        "default": "./dist/pin-pad.js"
+      },
+      "require": {
+        "types": "./dist/pin-pad.d.cts",
+        "default": "./dist/pin-pad.cjs"
+      }
+    },
+    "./poll": {
+      "import": {
+        "types": "./dist/poll.d.ts",
+        "default": "./dist/poll.js"
+      },
+      "require": {
+        "types": "./dist/poll.d.cts",
+        "default": "./dist/poll.cjs"
+      }
+    },
     "./popover": {
       "import": {
         "types": "./dist/popover.d.ts",
@@ -769,6 +1784,16 @@
       "require": {
         "types": "./dist/popover.d.cts",
         "default": "./dist/popover.cjs"
+      }
+    },
+    "./price-tag": {
+      "import": {
+        "types": "./dist/price-tag.d.ts",
+        "default": "./dist/price-tag.js"
+      },
+      "require": {
+        "types": "./dist/price-tag.d.cts",
+        "default": "./dist/price-tag.cjs"
       }
     },
     "./pricing-estimator": {
@@ -781,6 +1806,26 @@
         "default": "./dist/pricing-estimator.cjs"
       }
     },
+    "./prize-wheel": {
+      "import": {
+        "types": "./dist/prize-wheel.d.ts",
+        "default": "./dist/prize-wheel.js"
+      },
+      "require": {
+        "types": "./dist/prize-wheel.d.cts",
+        "default": "./dist/prize-wheel.cjs"
+      }
+    },
+    "./profile-card": {
+      "import": {
+        "types": "./dist/profile-card.d.ts",
+        "default": "./dist/profile-card.js"
+      },
+      "require": {
+        "types": "./dist/profile-card.d.cts",
+        "default": "./dist/profile-card.cjs"
+      }
+    },
     "./progress": {
       "import": {
         "types": "./dist/progress.d.ts",
@@ -789,6 +1834,26 @@
       "require": {
         "types": "./dist/progress.d.cts",
         "default": "./dist/progress.cjs"
+      }
+    },
+    "./progress-circle": {
+      "import": {
+        "types": "./dist/progress-circle.d.ts",
+        "default": "./dist/progress-circle.js"
+      },
+      "require": {
+        "types": "./dist/progress-circle.d.cts",
+        "default": "./dist/progress-circle.cjs"
+      }
+    },
+    "./progressive-image": {
+      "import": {
+        "types": "./dist/progressive-image.d.ts",
+        "default": "./dist/progressive-image.js"
+      },
+      "require": {
+        "types": "./dist/progressive-image.d.cts",
+        "default": "./dist/progressive-image.cjs"
       }
     },
     "./prompt-input": {
@@ -809,6 +1874,36 @@
       "require": {
         "types": "./dist/prompt-queue.d.cts",
         "default": "./dist/prompt-queue.cjs"
+      }
+    },
+    "./prompt-suggestions": {
+      "import": {
+        "types": "./dist/prompt-suggestions.d.ts",
+        "default": "./dist/prompt-suggestions.js"
+      },
+      "require": {
+        "types": "./dist/prompt-suggestions.d.cts",
+        "default": "./dist/prompt-suggestions.cjs"
+      }
+    },
+    "./pull-to-refresh": {
+      "import": {
+        "types": "./dist/pull-to-refresh.d.ts",
+        "default": "./dist/pull-to-refresh.js"
+      },
+      "require": {
+        "types": "./dist/pull-to-refresh.d.cts",
+        "default": "./dist/pull-to-refresh.cjs"
+      }
+    },
+    "./query-builder": {
+      "import": {
+        "types": "./dist/query-builder.d.ts",
+        "default": "./dist/query-builder.js"
+      },
+      "require": {
+        "types": "./dist/query-builder.d.cts",
+        "default": "./dist/query-builder.cjs"
       }
     },
     "./radio-group": {
@@ -841,6 +1936,26 @@
         "default": "./dist/reaction-button.cjs"
       }
     },
+    "./read-along": {
+      "import": {
+        "types": "./dist/read-along.d.ts",
+        "default": "./dist/read-along.js"
+      },
+      "require": {
+        "types": "./dist/read-along.d.cts",
+        "default": "./dist/read-along.cjs"
+      }
+    },
+    "./read-more": {
+      "import": {
+        "types": "./dist/read-more.d.ts",
+        "default": "./dist/read-more.js"
+      },
+      "require": {
+        "types": "./dist/read-more.d.cts",
+        "default": "./dist/read-more.cjs"
+      }
+    },
     "./reasoning": {
       "import": {
         "types": "./dist/reasoning.d.ts",
@@ -851,6 +1966,66 @@
         "default": "./dist/reasoning.cjs"
       }
     },
+    "./recent-searches": {
+      "import": {
+        "types": "./dist/recent-searches.d.ts",
+        "default": "./dist/recent-searches.js"
+      },
+      "require": {
+        "types": "./dist/recent-searches.d.cts",
+        "default": "./dist/recent-searches.cjs"
+      }
+    },
+    "./recovery-codes": {
+      "import": {
+        "types": "./dist/recovery-codes.d.ts",
+        "default": "./dist/recovery-codes.js"
+      },
+      "require": {
+        "types": "./dist/recovery-codes.d.cts",
+        "default": "./dist/recovery-codes.cjs"
+      }
+    },
+    "./refresh-indicator": {
+      "import": {
+        "types": "./dist/refresh-indicator.d.ts",
+        "default": "./dist/refresh-indicator.js"
+      },
+      "require": {
+        "types": "./dist/refresh-indicator.d.cts",
+        "default": "./dist/refresh-indicator.cjs"
+      }
+    },
+    "./relative-time": {
+      "import": {
+        "types": "./dist/relative-time.d.ts",
+        "default": "./dist/relative-time.js"
+      },
+      "require": {
+        "types": "./dist/relative-time.d.cts",
+        "default": "./dist/relative-time.cjs"
+      }
+    },
+    "./rename-dialog": {
+      "import": {
+        "types": "./dist/rename-dialog.d.ts",
+        "default": "./dist/rename-dialog.js"
+      },
+      "require": {
+        "types": "./dist/rename-dialog.d.cts",
+        "default": "./dist/rename-dialog.cjs"
+      }
+    },
+    "./resend-code": {
+      "import": {
+        "types": "./dist/resend-code.d.ts",
+        "default": "./dist/resend-code.js"
+      },
+      "require": {
+        "types": "./dist/resend-code.d.cts",
+        "default": "./dist/resend-code.cjs"
+      }
+    },
     "./resizable-panels": {
       "import": {
         "types": "./dist/resizable-panels.d.ts",
@@ -859,6 +2034,36 @@
       "require": {
         "types": "./dist/resizable-panels.d.cts",
         "default": "./dist/resizable-panels.cjs"
+      }
+    },
+    "./retro-window": {
+      "import": {
+        "types": "./dist/retro-window.d.ts",
+        "default": "./dist/retro-window.js"
+      },
+      "require": {
+        "types": "./dist/retro-window.d.cts",
+        "default": "./dist/retro-window.cjs"
+      }
+    },
+    "./retry-notice": {
+      "import": {
+        "types": "./dist/retry-notice.d.ts",
+        "default": "./dist/retry-notice.js"
+      },
+      "require": {
+        "types": "./dist/retry-notice.d.cts",
+        "default": "./dist/retry-notice.cjs"
+      }
+    },
+    "./return-request": {
+      "import": {
+        "types": "./dist/return-request.d.ts",
+        "default": "./dist/return-request.js"
+      },
+      "require": {
+        "types": "./dist/return-request.d.cts",
+        "default": "./dist/return-request.cjs"
       }
     },
     "./review-summary": {
@@ -881,6 +2086,46 @@
         "default": "./dist/ripple-button.cjs"
       }
     },
+    "./rotary-knob": {
+      "import": {
+        "types": "./dist/rotary-knob.d.ts",
+        "default": "./dist/rotary-knob.js"
+      },
+      "require": {
+        "types": "./dist/rotary-knob.d.cts",
+        "default": "./dist/rotary-knob.cjs"
+      }
+    },
+    "./save-status": {
+      "import": {
+        "types": "./dist/save-status.d.ts",
+        "default": "./dist/save-status.js"
+      },
+      "require": {
+        "types": "./dist/save-status.d.cts",
+        "default": "./dist/save-status.cjs"
+      }
+    },
+    "./saved-views": {
+      "import": {
+        "types": "./dist/saved-views.d.ts",
+        "default": "./dist/saved-views.js"
+      },
+      "require": {
+        "types": "./dist/saved-views.d.cts",
+        "default": "./dist/saved-views.cjs"
+      }
+    },
+    "./scope-switcher": {
+      "import": {
+        "types": "./dist/scope-switcher.d.ts",
+        "default": "./dist/scope-switcher.js"
+      },
+      "require": {
+        "types": "./dist/scope-switcher.d.cts",
+        "default": "./dist/scope-switcher.cjs"
+      }
+    },
     "./scroll-area": {
       "import": {
         "types": "./dist/scroll-area.d.ts",
@@ -891,6 +2136,16 @@
         "default": "./dist/scroll-area.cjs"
       }
     },
+    "./scroll-fade": {
+      "import": {
+        "types": "./dist/scroll-fade.d.ts",
+        "default": "./dist/scroll-fade.js"
+      },
+      "require": {
+        "types": "./dist/scroll-fade.d.cts",
+        "default": "./dist/scroll-fade.cjs"
+      }
+    },
     "./scrub-input": {
       "import": {
         "types": "./dist/scrub-input.d.ts",
@@ -899,6 +2154,26 @@
       "require": {
         "types": "./dist/scrub-input.d.cts",
         "default": "./dist/scrub-input.cjs"
+      }
+    },
+    "./seat-picker": {
+      "import": {
+        "types": "./dist/seat-picker.d.ts",
+        "default": "./dist/seat-picker.js"
+      },
+      "require": {
+        "types": "./dist/seat-picker.d.cts",
+        "default": "./dist/seat-picker.cjs"
+      }
+    },
+    "./secret-field": {
+      "import": {
+        "types": "./dist/secret-field.d.ts",
+        "default": "./dist/secret-field.js"
+      },
+      "require": {
+        "types": "./dist/secret-field.d.cts",
+        "default": "./dist/secret-field.cjs"
       }
     },
     "./segmented-control": {
@@ -921,6 +2196,16 @@
         "default": "./dist/select.cjs"
       }
     },
+    "./selection-toolbar": {
+      "import": {
+        "types": "./dist/selection-toolbar.d.ts",
+        "default": "./dist/selection-toolbar.js"
+      },
+      "require": {
+        "types": "./dist/selection-toolbar.d.cts",
+        "default": "./dist/selection-toolbar.cjs"
+      }
+    },
     "./separator": {
       "import": {
         "types": "./dist/separator.d.ts",
@@ -929,6 +2214,36 @@
       "require": {
         "types": "./dist/separator.d.cts",
         "default": "./dist/separator.cjs"
+      }
+    },
+    "./session-timeout": {
+      "import": {
+        "types": "./dist/session-timeout.d.ts",
+        "default": "./dist/session-timeout.js"
+      },
+      "require": {
+        "types": "./dist/session-timeout.d.cts",
+        "default": "./dist/session-timeout.cjs"
+      }
+    },
+    "./settings-list": {
+      "import": {
+        "types": "./dist/settings-list.d.ts",
+        "default": "./dist/settings-list.js"
+      },
+      "require": {
+        "types": "./dist/settings-list.d.cts",
+        "default": "./dist/settings-list.cjs"
+      }
+    },
+    "./share-access": {
+      "import": {
+        "types": "./dist/share-access.d.ts",
+        "default": "./dist/share-access.js"
+      },
+      "require": {
+        "types": "./dist/share-access.d.cts",
+        "default": "./dist/share-access.cjs"
       }
     },
     "./share-button": {
@@ -991,6 +2306,16 @@
         "default": "./dist/skeleton.cjs"
       }
     },
+    "./sketch-loader": {
+      "import": {
+        "types": "./dist/sketch-loader.d.ts",
+        "default": "./dist/sketch-loader.js"
+      },
+      "require": {
+        "types": "./dist/sketch-loader.d.cts",
+        "default": "./dist/sketch-loader.cjs"
+      }
+    },
     "./slide-to-confirm": {
       "import": {
         "types": "./dist/slide-to-confirm.d.ts",
@@ -1021,6 +2346,66 @@
         "default": "./dist/slot-picker.cjs"
       }
     },
+    "./slug-input": {
+      "import": {
+        "types": "./dist/slug-input.d.ts",
+        "default": "./dist/slug-input.js"
+      },
+      "require": {
+        "types": "./dist/slug-input.d.cts",
+        "default": "./dist/slug-input.cjs"
+      }
+    },
+    "./snooze-picker": {
+      "import": {
+        "types": "./dist/snooze-picker.d.ts",
+        "default": "./dist/snooze-picker.js"
+      },
+      "require": {
+        "types": "./dist/snooze-picker.d.cts",
+        "default": "./dist/snooze-picker.cjs"
+      }
+    },
+    "./social-post": {
+      "import": {
+        "types": "./dist/social-post.d.ts",
+        "default": "./dist/social-post.js"
+      },
+      "require": {
+        "types": "./dist/social-post.d.cts",
+        "default": "./dist/social-post.cjs"
+      }
+    },
+    "./social-proof": {
+      "import": {
+        "types": "./dist/social-proof.d.ts",
+        "default": "./dist/social-proof.js"
+      },
+      "require": {
+        "types": "./dist/social-proof.d.cts",
+        "default": "./dist/social-proof.cjs"
+      }
+    },
+    "./social-sign-in": {
+      "import": {
+        "types": "./dist/social-sign-in.d.ts",
+        "default": "./dist/social-sign-in.js"
+      },
+      "require": {
+        "types": "./dist/social-sign-in.d.cts",
+        "default": "./dist/social-sign-in.cjs"
+      }
+    },
+    "./sort-builder": {
+      "import": {
+        "types": "./dist/sort-builder.d.ts",
+        "default": "./dist/sort-builder.js"
+      },
+      "require": {
+        "types": "./dist/sort-builder.d.cts",
+        "default": "./dist/sort-builder.cjs"
+      }
+    },
     "./sortable-list": {
       "import": {
         "types": "./dist/sortable-list.d.ts",
@@ -1031,6 +2416,16 @@
         "default": "./dist/sortable-list.cjs"
       }
     },
+    "./speed-dial": {
+      "import": {
+        "types": "./dist/speed-dial.d.ts",
+        "default": "./dist/speed-dial.js"
+      },
+      "require": {
+        "types": "./dist/speed-dial.d.cts",
+        "default": "./dist/speed-dial.cjs"
+      }
+    },
     "./spinner": {
       "import": {
         "types": "./dist/spinner.d.ts",
@@ -1039,6 +2434,16 @@
       "require": {
         "types": "./dist/spinner.d.cts",
         "default": "./dist/spinner.cjs"
+      }
+    },
+    "./split-button": {
+      "import": {
+        "types": "./dist/split-button.d.ts",
+        "default": "./dist/split-button.js"
+      },
+      "require": {
+        "types": "./dist/split-button.d.cts",
+        "default": "./dist/split-button.cjs"
       }
     },
     "./spotlight-tour": {
@@ -1061,6 +2466,16 @@
         "default": "./dist/stack-trace.cjs"
       }
     },
+    "./staggered-menu": {
+      "import": {
+        "types": "./dist/staggered-menu.d.ts",
+        "default": "./dist/staggered-menu.js"
+      },
+      "require": {
+        "types": "./dist/staggered-menu.d.cts",
+        "default": "./dist/staggered-menu.cjs"
+      }
+    },
     "./status-button": {
       "import": {
         "types": "./dist/status-button.d.ts",
@@ -1069,6 +2484,26 @@
       "require": {
         "types": "./dist/status-button.d.cts",
         "default": "./dist/status-button.cjs"
+      }
+    },
+    "./status-picker": {
+      "import": {
+        "types": "./dist/status-picker.d.ts",
+        "default": "./dist/status-picker.js"
+      },
+      "require": {
+        "types": "./dist/status-picker.d.cts",
+        "default": "./dist/status-picker.cjs"
+      }
+    },
+    "./step-up-auth": {
+      "import": {
+        "types": "./dist/step-up-auth.d.ts",
+        "default": "./dist/step-up-auth.js"
+      },
+      "require": {
+        "types": "./dist/step-up-auth.d.cts",
+        "default": "./dist/step-up-auth.cjs"
       }
     },
     "./stepper": {
@@ -1081,6 +2516,46 @@
         "default": "./dist/stepper.cjs"
       }
     },
+    "./sticky-cta": {
+      "import": {
+        "types": "./dist/sticky-cta.d.ts",
+        "default": "./dist/sticky-cta.js"
+      },
+      "require": {
+        "types": "./dist/sticky-cta.d.cts",
+        "default": "./dist/sticky-cta.cjs"
+      }
+    },
+    "./sticky-notes": {
+      "import": {
+        "types": "./dist/sticky-notes.d.ts",
+        "default": "./dist/sticky-notes.js"
+      },
+      "require": {
+        "types": "./dist/sticky-notes.d.cts",
+        "default": "./dist/sticky-notes.cjs"
+      }
+    },
+    "./stock-indicator": {
+      "import": {
+        "types": "./dist/stock-indicator.d.ts",
+        "default": "./dist/stock-indicator.js"
+      },
+      "require": {
+        "types": "./dist/stock-indicator.d.cts",
+        "default": "./dist/stock-indicator.cjs"
+      }
+    },
+    "./store-hours": {
+      "import": {
+        "types": "./dist/store-hours.d.ts",
+        "default": "./dist/store-hours.js"
+      },
+      "require": {
+        "types": "./dist/store-hours.d.cts",
+        "default": "./dist/store-hours.cjs"
+      }
+    },
     "./story-viewer": {
       "import": {
         "types": "./dist/story-viewer.d.ts",
@@ -1091,6 +2566,16 @@
         "default": "./dist/story-viewer.cjs"
       }
     },
+    "./streak-counter": {
+      "import": {
+        "types": "./dist/streak-counter.d.ts",
+        "default": "./dist/streak-counter.js"
+      },
+      "require": {
+        "types": "./dist/streak-counter.d.cts",
+        "default": "./dist/streak-counter.cjs"
+      }
+    },
     "./subagent-list": {
       "import": {
         "types": "./dist/subagent-list.d.ts",
@@ -1099,6 +2584,26 @@
       "require": {
         "types": "./dist/subagent-list.d.cts",
         "default": "./dist/subagent-list.cjs"
+      }
+    },
+    "./swatch-fan": {
+      "import": {
+        "types": "./dist/swatch-fan.d.ts",
+        "default": "./dist/swatch-fan.js"
+      },
+      "require": {
+        "types": "./dist/swatch-fan.d.cts",
+        "default": "./dist/swatch-fan.cjs"
+      }
+    },
+    "./swipe-actions": {
+      "import": {
+        "types": "./dist/swipe-actions.d.ts",
+        "default": "./dist/swipe-actions.js"
+      },
+      "require": {
+        "types": "./dist/swipe-actions.d.cts",
+        "default": "./dist/swipe-actions.cjs"
       }
     },
     "./switch": {
@@ -1121,6 +2626,16 @@
         "default": "./dist/table.cjs"
       }
     },
+    "./table-of-contents": {
+      "import": {
+        "types": "./dist/table-of-contents.d.ts",
+        "default": "./dist/table-of-contents.js"
+      },
+      "require": {
+        "types": "./dist/table-of-contents.d.cts",
+        "default": "./dist/table-of-contents.cjs"
+      }
+    },
     "./tabs": {
       "import": {
         "types": "./dist/tabs.d.ts",
@@ -1139,6 +2654,36 @@
       "require": {
         "types": "./dist/tag-input.d.cts",
         "default": "./dist/tag-input.cjs"
+      }
+    },
+    "./task-tray": {
+      "import": {
+        "types": "./dist/task-tray.d.ts",
+        "default": "./dist/task-tray.js"
+      },
+      "require": {
+        "types": "./dist/task-tray.d.cts",
+        "default": "./dist/task-tray.cjs"
+      }
+    },
+    "./team-clocks": {
+      "import": {
+        "types": "./dist/team-clocks.d.ts",
+        "default": "./dist/team-clocks.js"
+      },
+      "require": {
+        "types": "./dist/team-clocks.d.cts",
+        "default": "./dist/team-clocks.cjs"
+      }
+    },
+    "./terms-acceptance": {
+      "import": {
+        "types": "./dist/terms-acceptance.d.ts",
+        "default": "./dist/terms-acceptance.js"
+      },
+      "require": {
+        "types": "./dist/terms-acceptance.d.cts",
+        "default": "./dist/terms-acceptance.cjs"
       }
     },
     "./test-results": {
@@ -1181,6 +2726,36 @@
         "default": "./dist/theme-toggle.cjs"
       }
     },
+    "./time-input": {
+      "import": {
+        "types": "./dist/time-input.d.ts",
+        "default": "./dist/time-input.js"
+      },
+      "require": {
+        "types": "./dist/time-input.d.cts",
+        "default": "./dist/time-input.cjs"
+      }
+    },
+    "./time-range-picker": {
+      "import": {
+        "types": "./dist/time-range-picker.d.ts",
+        "default": "./dist/time-range-picker.js"
+      },
+      "require": {
+        "types": "./dist/time-range-picker.d.cts",
+        "default": "./dist/time-range-picker.cjs"
+      }
+    },
+    "./time-tracker": {
+      "import": {
+        "types": "./dist/time-tracker.d.ts",
+        "default": "./dist/time-tracker.js"
+      },
+      "require": {
+        "types": "./dist/time-tracker.d.cts",
+        "default": "./dist/time-tracker.cjs"
+      }
+    },
     "./timeline": {
       "import": {
         "types": "./dist/timeline.d.ts",
@@ -1221,6 +2796,36 @@
         "default": "./dist/toggle-group.cjs"
       }
     },
+    "./toggle-tile": {
+      "import": {
+        "types": "./dist/toggle-tile.d.ts",
+        "default": "./dist/toggle-tile.js"
+      },
+      "require": {
+        "types": "./dist/toggle-tile.d.cts",
+        "default": "./dist/toggle-tile.cjs"
+      }
+    },
+    "./toggletip": {
+      "import": {
+        "types": "./dist/toggletip.d.ts",
+        "default": "./dist/toggletip.js"
+      },
+      "require": {
+        "types": "./dist/toggletip.d.cts",
+        "default": "./dist/toggletip.cjs"
+      }
+    },
+    "./tool-approval": {
+      "import": {
+        "types": "./dist/tool-approval.d.ts",
+        "default": "./dist/tool-approval.js"
+      },
+      "require": {
+        "types": "./dist/tool-approval.d.cts",
+        "default": "./dist/tool-approval.cjs"
+      }
+    },
     "./tool-call-card": {
       "import": {
         "types": "./dist/tool-call-card.d.ts",
@@ -1241,6 +2846,36 @@
         "default": "./dist/tooltip.cjs"
       }
     },
+    "./trace-viewer": {
+      "import": {
+        "types": "./dist/trace-viewer.d.ts",
+        "default": "./dist/trace-viewer.js"
+      },
+      "require": {
+        "types": "./dist/trace-viewer.d.cts",
+        "default": "./dist/trace-viewer.cjs"
+      }
+    },
+    "./transfer-list": {
+      "import": {
+        "types": "./dist/transfer-list.d.ts",
+        "default": "./dist/transfer-list.js"
+      },
+      "require": {
+        "types": "./dist/transfer-list.d.cts",
+        "default": "./dist/transfer-list.cjs"
+      }
+    },
+    "./tree-select": {
+      "import": {
+        "types": "./dist/tree-select.d.ts",
+        "default": "./dist/tree-select.js"
+      },
+      "require": {
+        "types": "./dist/tree-select.d.cts",
+        "default": "./dist/tree-select.cjs"
+      }
+    },
     "./tree-view": {
       "import": {
         "types": "./dist/tree-view.d.ts",
@@ -1249,6 +2884,86 @@
       "require": {
         "types": "./dist/tree-view.d.cts",
         "default": "./dist/tree-view.cjs"
+      }
+    },
+    "./truncate-middle": {
+      "import": {
+        "types": "./dist/truncate-middle.d.ts",
+        "default": "./dist/truncate-middle.js"
+      },
+      "require": {
+        "types": "./dist/truncate-middle.d.cts",
+        "default": "./dist/truncate-middle.cjs"
+      }
+    },
+    "./type-to-confirm": {
+      "import": {
+        "types": "./dist/type-to-confirm.d.ts",
+        "default": "./dist/type-to-confirm.js"
+      },
+      "require": {
+        "types": "./dist/type-to-confirm.d.cts",
+        "default": "./dist/type-to-confirm.cjs"
+      }
+    },
+    "./typing-indicator": {
+      "import": {
+        "types": "./dist/typing-indicator.d.ts",
+        "default": "./dist/typing-indicator.js"
+      },
+      "require": {
+        "types": "./dist/typing-indicator.d.cts",
+        "default": "./dist/typing-indicator.cjs"
+      }
+    },
+    "./undo-toast": {
+      "import": {
+        "types": "./dist/undo-toast.d.ts",
+        "default": "./dist/undo-toast.js"
+      },
+      "require": {
+        "types": "./dist/undo-toast.d.cts",
+        "default": "./dist/undo-toast.cjs"
+      }
+    },
+    "./unit-input": {
+      "import": {
+        "types": "./dist/unit-input.d.ts",
+        "default": "./dist/unit-input.js"
+      },
+      "require": {
+        "types": "./dist/unit-input.d.cts",
+        "default": "./dist/unit-input.cjs"
+      }
+    },
+    "./unsaved-changes-bar": {
+      "import": {
+        "types": "./dist/unsaved-changes-bar.d.ts",
+        "default": "./dist/unsaved-changes-bar.js"
+      },
+      "require": {
+        "types": "./dist/unsaved-changes-bar.d.cts",
+        "default": "./dist/unsaved-changes-bar.cjs"
+      }
+    },
+    "./upgrade-card": {
+      "import": {
+        "types": "./dist/upgrade-card.d.ts",
+        "default": "./dist/upgrade-card.js"
+      },
+      "require": {
+        "types": "./dist/upgrade-card.d.cts",
+        "default": "./dist/upgrade-card.cjs"
+      }
+    },
+    "./upload-queue": {
+      "import": {
+        "types": "./dist/upload-queue.d.ts",
+        "default": "./dist/upload-queue.js"
+      },
+      "require": {
+        "types": "./dist/upload-queue.d.cts",
+        "default": "./dist/upload-queue.cjs"
       }
     },
     "./usage-meter": {
@@ -1281,6 +2996,46 @@
         "default": "./dist/variant-picker.cjs"
       }
     },
+    "./version-history": {
+      "import": {
+        "types": "./dist/version-history.d.ts",
+        "default": "./dist/version-history.js"
+      },
+      "require": {
+        "types": "./dist/version-history.d.cts",
+        "default": "./dist/version-history.cjs"
+      }
+    },
+    "./video-chapters": {
+      "import": {
+        "types": "./dist/video-chapters.d.ts",
+        "default": "./dist/video-chapters.js"
+      },
+      "require": {
+        "types": "./dist/video-chapters.d.cts",
+        "default": "./dist/video-chapters.cjs"
+      }
+    },
+    "./watermark": {
+      "import": {
+        "types": "./dist/watermark.d.ts",
+        "default": "./dist/watermark.js"
+      },
+      "require": {
+        "types": "./dist/watermark.d.cts",
+        "default": "./dist/watermark.cjs"
+      }
+    },
+    "./waveform-player": {
+      "import": {
+        "types": "./dist/waveform-player.d.ts",
+        "default": "./dist/waveform-player.js"
+      },
+      "require": {
+        "types": "./dist/waveform-player.d.cts",
+        "default": "./dist/waveform-player.cjs"
+      }
+    },
     "./week-scheduler": {
       "import": {
         "types": "./dist/week-scheduler.d.ts",
@@ -1289,6 +3044,26 @@
       "require": {
         "types": "./dist/week-scheduler.d.cts",
         "default": "./dist/week-scheduler.cjs"
+      }
+    },
+    "./weekday-picker": {
+      "import": {
+        "types": "./dist/weekday-picker.d.ts",
+        "default": "./dist/weekday-picker.js"
+      },
+      "require": {
+        "types": "./dist/weekday-picker.d.cts",
+        "default": "./dist/weekday-picker.cjs"
+      }
+    },
+    "./whats-new": {
+      "import": {
+        "types": "./dist/whats-new.d.ts",
+        "default": "./dist/whats-new.js"
+      },
+      "require": {
+        "types": "./dist/whats-new.d.cts",
+        "default": "./dist/whats-new.cjs"
       }
     },
     "./wheel-picker": {
@@ -1311,6 +3086,46 @@
         "default": "./dist/circular-text.cjs"
       }
     },
+    "./dot-matrix-text": {
+      "import": {
+        "types": "./dist/dot-matrix-text.d.ts",
+        "default": "./dist/dot-matrix-text.js"
+      },
+      "require": {
+        "types": "./dist/dot-matrix-text.d.cts",
+        "default": "./dist/dot-matrix-text.cjs"
+      }
+    },
+    "./echo-text": {
+      "import": {
+        "types": "./dist/echo-text.d.ts",
+        "default": "./dist/echo-text.js"
+      },
+      "require": {
+        "types": "./dist/echo-text.d.cts",
+        "default": "./dist/echo-text.cjs"
+      }
+    },
+    "./extrude-text": {
+      "import": {
+        "types": "./dist/extrude-text.d.ts",
+        "default": "./dist/extrude-text.js"
+      },
+      "require": {
+        "types": "./dist/extrude-text.d.cts",
+        "default": "./dist/extrude-text.cjs"
+      }
+    },
+    "./falling-text": {
+      "import": {
+        "types": "./dist/falling-text.d.ts",
+        "default": "./dist/falling-text.js"
+      },
+      "require": {
+        "types": "./dist/falling-text.d.cts",
+        "default": "./dist/falling-text.cjs"
+      }
+    },
     "./fancy-underline": {
       "import": {
         "types": "./dist/fancy-underline.d.ts",
@@ -1321,6 +3136,16 @@
         "default": "./dist/fancy-underline.cjs"
       }
     },
+    "./fill-text": {
+      "import": {
+        "types": "./dist/fill-text.d.ts",
+        "default": "./dist/fill-text.js"
+      },
+      "require": {
+        "types": "./dist/fill-text.d.cts",
+        "default": "./dist/fill-text.cjs"
+      }
+    },
     "./flip-counter": {
       "import": {
         "types": "./dist/flip-counter.d.ts",
@@ -1329,6 +3154,16 @@
       "require": {
         "types": "./dist/flip-counter.d.cts",
         "default": "./dist/flip-counter.cjs"
+      }
+    },
+    "./fuzzy-text": {
+      "import": {
+        "types": "./dist/fuzzy-text.d.ts",
+        "default": "./dist/fuzzy-text.js"
+      },
+      "require": {
+        "types": "./dist/fuzzy-text.d.cts",
+        "default": "./dist/fuzzy-text.cjs"
       }
     },
     "./glitch-text": {
@@ -1351,6 +3186,16 @@
         "default": "./dist/gradient-text.cjs"
       }
     },
+    "./hand-annotation": {
+      "import": {
+        "types": "./dist/hand-annotation.d.ts",
+        "default": "./dist/hand-annotation.js"
+      },
+      "require": {
+        "types": "./dist/hand-annotation.d.cts",
+        "default": "./dist/hand-annotation.cjs"
+      }
+    },
     "./highlighter": {
       "import": {
         "types": "./dist/highlighter.d.ts",
@@ -1359,6 +3204,36 @@
       "require": {
         "types": "./dist/highlighter.d.cts",
         "default": "./dist/highlighter.cjs"
+      }
+    },
+    "./ink-write-text": {
+      "import": {
+        "types": "./dist/ink-write-text.d.ts",
+        "default": "./dist/ink-write-text.js"
+      },
+      "require": {
+        "types": "./dist/ink-write-text.d.cts",
+        "default": "./dist/ink-write-text.cjs"
+      }
+    },
+    "./jelly-text": {
+      "import": {
+        "types": "./dist/jelly-text.d.ts",
+        "default": "./dist/jelly-text.js"
+      },
+      "require": {
+        "types": "./dist/jelly-text.d.cts",
+        "default": "./dist/jelly-text.cjs"
+      }
+    },
+    "./letter-swap": {
+      "import": {
+        "types": "./dist/letter-swap.d.ts",
+        "default": "./dist/letter-swap.js"
+      },
+      "require": {
+        "types": "./dist/letter-swap.d.cts",
+        "default": "./dist/letter-swap.cjs"
       }
     },
     "./morphing-text": {
@@ -1371,6 +3246,16 @@
         "default": "./dist/morphing-text.cjs"
       }
     },
+    "./neon-text": {
+      "import": {
+        "types": "./dist/neon-text.d.ts",
+        "default": "./dist/neon-text.js"
+      },
+      "require": {
+        "types": "./dist/neon-text.d.cts",
+        "default": "./dist/neon-text.cjs"
+      }
+    },
     "./number-ticker": {
       "import": {
         "types": "./dist/number-ticker.d.ts",
@@ -1379,6 +3264,26 @@
       "require": {
         "types": "./dist/number-ticker.d.cts",
         "default": "./dist/number-ticker.cjs"
+      }
+    },
+    "./outline-text": {
+      "import": {
+        "types": "./dist/outline-text.d.ts",
+        "default": "./dist/outline-text.js"
+      },
+      "require": {
+        "types": "./dist/outline-text.d.cts",
+        "default": "./dist/outline-text.cjs"
+      }
+    },
+    "./ransom-text": {
+      "import": {
+        "types": "./dist/ransom-text.d.ts",
+        "default": "./dist/ransom-text.js"
+      },
+      "require": {
+        "types": "./dist/ransom-text.d.cts",
+        "default": "./dist/ransom-text.cjs"
       }
     },
     "./rolling-number": {
@@ -1421,6 +3326,16 @@
         "default": "./dist/scroll-velocity-text.cjs"
       }
     },
+    "./sliced-text": {
+      "import": {
+        "types": "./dist/sliced-text.d.ts",
+        "default": "./dist/sliced-text.js"
+      },
+      "require": {
+        "types": "./dist/sliced-text.d.cts",
+        "default": "./dist/sliced-text.cjs"
+      }
+    },
     "./sparkles-text": {
       "import": {
         "types": "./dist/sparkles-text.d.ts",
@@ -1441,6 +3356,36 @@
         "default": "./dist/split-text.cjs"
       }
     },
+    "./spoiler-text": {
+      "import": {
+        "types": "./dist/spoiler-text.d.ts",
+        "default": "./dist/spoiler-text.js"
+      },
+      "require": {
+        "types": "./dist/spoiler-text.d.cts",
+        "default": "./dist/spoiler-text.cjs"
+      }
+    },
+    "./stretch-text": {
+      "import": {
+        "types": "./dist/stretch-text.d.ts",
+        "default": "./dist/stretch-text.js"
+      },
+      "require": {
+        "types": "./dist/stretch-text.d.cts",
+        "default": "./dist/stretch-text.cjs"
+      }
+    },
+    "./strike-swap": {
+      "import": {
+        "types": "./dist/strike-swap.d.ts",
+        "default": "./dist/strike-swap.js"
+      },
+      "require": {
+        "types": "./dist/strike-swap.d.cts",
+        "default": "./dist/strike-swap.cjs"
+      }
+    },
     "./terminal": {
       "import": {
         "types": "./dist/terminal.d.ts",
@@ -1449,6 +3394,26 @@
       "require": {
         "types": "./dist/terminal.d.cts",
         "default": "./dist/terminal.cjs"
+      }
+    },
+    "./text-mask": {
+      "import": {
+        "types": "./dist/text-mask.d.ts",
+        "default": "./dist/text-mask.js"
+      },
+      "require": {
+        "types": "./dist/text-mask.d.cts",
+        "default": "./dist/text-mask.cjs"
+      }
+    },
+    "./text-path": {
+      "import": {
+        "types": "./dist/text-path.d.ts",
+        "default": "./dist/text-path.js"
+      },
+      "require": {
+        "types": "./dist/text-path.d.cts",
+        "default": "./dist/text-path.cjs"
       }
     },
     "./text-reveal": {
@@ -1469,6 +3434,26 @@
       "require": {
         "types": "./dist/text-shimmer.d.cts",
         "default": "./dist/text-shimmer.cjs"
+      }
+    },
+    "./true-focus": {
+      "import": {
+        "types": "./dist/true-focus.d.ts",
+        "default": "./dist/true-focus.js"
+      },
+      "require": {
+        "types": "./dist/true-focus.d.cts",
+        "default": "./dist/true-focus.cjs"
+      }
+    },
+    "./type-specimen": {
+      "import": {
+        "types": "./dist/type-specimen.d.ts",
+        "default": "./dist/type-specimen.js"
+      },
+      "require": {
+        "types": "./dist/type-specimen.d.cts",
+        "default": "./dist/type-specimen.cjs"
       }
     },
     "./typing-text": {
@@ -1511,6 +3496,16 @@
         "default": "./dist/word-rotate.cjs"
       }
     },
+    "./ambient-glow": {
+      "import": {
+        "types": "./dist/ambient-glow.d.ts",
+        "default": "./dist/ambient-glow.js"
+      },
+      "require": {
+        "types": "./dist/ambient-glow.d.cts",
+        "default": "./dist/ambient-glow.cjs"
+      }
+    },
     "./animated-beam": {
       "import": {
         "types": "./dist/animated-beam.d.ts",
@@ -1531,6 +3526,36 @@
         "default": "./dist/animated-list.cjs"
       }
     },
+    "./approval-stamp": {
+      "import": {
+        "types": "./dist/approval-stamp.d.ts",
+        "default": "./dist/approval-stamp.js"
+      },
+      "require": {
+        "types": "./dist/approval-stamp.d.cts",
+        "default": "./dist/approval-stamp.cjs"
+      }
+    },
+    "./ascii-image": {
+      "import": {
+        "types": "./dist/ascii-image.d.ts",
+        "default": "./dist/ascii-image.js"
+      },
+      "require": {
+        "types": "./dist/ascii-image.d.cts",
+        "default": "./dist/ascii-image.cjs"
+      }
+    },
+    "./book-cover": {
+      "import": {
+        "types": "./dist/book-cover.d.ts",
+        "default": "./dist/book-cover.js"
+      },
+      "require": {
+        "types": "./dist/book-cover.d.cts",
+        "default": "./dist/book-cover.cjs"
+      }
+    },
     "./border-beam": {
       "import": {
         "types": "./dist/border-beam.d.ts",
@@ -1539,6 +3564,26 @@
       "require": {
         "types": "./dist/border-beam.d.cts",
         "default": "./dist/border-beam.cjs"
+      }
+    },
+    "./card-spread": {
+      "import": {
+        "types": "./dist/card-spread.d.ts",
+        "default": "./dist/card-spread.js"
+      },
+      "require": {
+        "types": "./dist/card-spread.d.cts",
+        "default": "./dist/card-spread.cjs"
+      }
+    },
+    "./chroma-grid": {
+      "import": {
+        "types": "./dist/chroma-grid.d.ts",
+        "default": "./dist/chroma-grid.js"
+      },
+      "require": {
+        "types": "./dist/chroma-grid.d.cts",
+        "default": "./dist/chroma-grid.cjs"
       }
     },
     "./click-spark": {
@@ -1551,6 +3596,16 @@
         "default": "./dist/click-spark.cjs"
       }
     },
+    "./comment-pins": {
+      "import": {
+        "types": "./dist/comment-pins.d.ts",
+        "default": "./dist/comment-pins.js"
+      },
+      "require": {
+        "types": "./dist/comment-pins.d.cts",
+        "default": "./dist/comment-pins.cjs"
+      }
+    },
     "./confetti": {
       "import": {
         "types": "./dist/confetti.d.ts",
@@ -1561,6 +3616,56 @@
         "default": "./dist/confetti.cjs"
       }
     },
+    "./cover-flow": {
+      "import": {
+        "types": "./dist/cover-flow.d.ts",
+        "default": "./dist/cover-flow.js"
+      },
+      "require": {
+        "types": "./dist/cover-flow.d.cts",
+        "default": "./dist/cover-flow.cjs"
+      }
+    },
+    "./crosshair": {
+      "import": {
+        "types": "./dist/crosshair.d.ts",
+        "default": "./dist/crosshair.js"
+      },
+      "require": {
+        "types": "./dist/crosshair.d.cts",
+        "default": "./dist/crosshair.cjs"
+      }
+    },
+    "./crt-screen": {
+      "import": {
+        "types": "./dist/crt-screen.d.ts",
+        "default": "./dist/crt-screen.js"
+      },
+      "require": {
+        "types": "./dist/crt-screen.d.cts",
+        "default": "./dist/crt-screen.cjs"
+      }
+    },
+    "./cube-carousel": {
+      "import": {
+        "types": "./dist/cube-carousel.d.ts",
+        "default": "./dist/cube-carousel.js"
+      },
+      "require": {
+        "types": "./dist/cube-carousel.d.cts",
+        "default": "./dist/cube-carousel.cjs"
+      }
+    },
+    "./cursor-label": {
+      "import": {
+        "types": "./dist/cursor-label.d.ts",
+        "default": "./dist/cursor-label.js"
+      },
+      "require": {
+        "types": "./dist/cursor-label.d.cts",
+        "default": "./dist/cursor-label.cjs"
+      }
+    },
     "./cursor-trail": {
       "import": {
         "types": "./dist/cursor-trail.d.ts",
@@ -1569,6 +3674,16 @@
       "require": {
         "types": "./dist/cursor-trail.d.cts",
         "default": "./dist/cursor-trail.cjs"
+      }
+    },
+    "./curtain-reveal": {
+      "import": {
+        "types": "./dist/curtain-reveal.d.ts",
+        "default": "./dist/curtain-reveal.js"
+      },
+      "require": {
+        "types": "./dist/curtain-reveal.d.cts",
+        "default": "./dist/curtain-reveal.cjs"
       }
     },
     "./direction-aware-card": {
@@ -1591,6 +3706,36 @@
         "default": "./dist/dot-globe.cjs"
       }
     },
+    "./elastic-divider": {
+      "import": {
+        "types": "./dist/elastic-divider.d.ts",
+        "default": "./dist/elastic-divider.js"
+      },
+      "require": {
+        "types": "./dist/elastic-divider.d.cts",
+        "default": "./dist/elastic-divider.cjs"
+      }
+    },
+    "./electric-border": {
+      "import": {
+        "types": "./dist/electric-border.d.ts",
+        "default": "./dist/electric-border.js"
+      },
+      "require": {
+        "types": "./dist/electric-border.d.cts",
+        "default": "./dist/electric-border.cjs"
+      }
+    },
+    "./envelope-reveal": {
+      "import": {
+        "types": "./dist/envelope-reveal.d.ts",
+        "default": "./dist/envelope-reveal.js"
+      },
+      "require": {
+        "types": "./dist/envelope-reveal.d.cts",
+        "default": "./dist/envelope-reveal.cjs"
+      }
+    },
     "./expanding-cards": {
       "import": {
         "types": "./dist/expanding-cards.d.ts",
@@ -1599,6 +3744,16 @@
       "require": {
         "types": "./dist/expanding-cards.d.cts",
         "default": "./dist/expanding-cards.cjs"
+      }
+    },
+    "./exploded-layers": {
+      "import": {
+        "types": "./dist/exploded-layers.d.ts",
+        "default": "./dist/exploded-layers.js"
+      },
+      "require": {
+        "types": "./dist/exploded-layers.d.cts",
+        "default": "./dist/exploded-layers.cjs"
       }
     },
     "./flip-card": {
@@ -1611,6 +3766,86 @@
         "default": "./dist/flip-card.cjs"
       }
     },
+    "./flipbook": {
+      "import": {
+        "types": "./dist/flipbook.d.ts",
+        "default": "./dist/flipbook.js"
+      },
+      "require": {
+        "types": "./dist/flipbook.d.cts",
+        "default": "./dist/flipbook.cjs"
+      }
+    },
+    "./floating-reactions": {
+      "import": {
+        "types": "./dist/floating-reactions.d.ts",
+        "default": "./dist/floating-reactions.js"
+      },
+      "require": {
+        "types": "./dist/floating-reactions.d.cts",
+        "default": "./dist/floating-reactions.cjs"
+      }
+    },
+    "./flowing-menu": {
+      "import": {
+        "types": "./dist/flowing-menu.d.ts",
+        "default": "./dist/flowing-menu.js"
+      },
+      "require": {
+        "types": "./dist/flowing-menu.d.cts",
+        "default": "./dist/flowing-menu.cjs"
+      }
+    },
+    "./fly-to-cart": {
+      "import": {
+        "types": "./dist/fly-to-cart.d.ts",
+        "default": "./dist/fly-to-cart.js"
+      },
+      "require": {
+        "types": "./dist/fly-to-cart.d.cts",
+        "default": "./dist/fly-to-cart.cjs"
+      }
+    },
+    "./focus-cards": {
+      "import": {
+        "types": "./dist/focus-cards.d.ts",
+        "default": "./dist/focus-cards.js"
+      },
+      "require": {
+        "types": "./dist/focus-cards.d.cts",
+        "default": "./dist/focus-cards.cjs"
+      }
+    },
+    "./folder-preview": {
+      "import": {
+        "types": "./dist/folder-preview.d.ts",
+        "default": "./dist/folder-preview.js"
+      },
+      "require": {
+        "types": "./dist/folder-preview.d.cts",
+        "default": "./dist/folder-preview.cjs"
+      }
+    },
+    "./glare-hover": {
+      "import": {
+        "types": "./dist/glare-hover.d.ts",
+        "default": "./dist/glare-hover.js"
+      },
+      "require": {
+        "types": "./dist/glare-hover.d.cts",
+        "default": "./dist/glare-hover.cjs"
+      }
+    },
+    "./glass-icons": {
+      "import": {
+        "types": "./dist/glass-icons.d.ts",
+        "default": "./dist/glass-icons.js"
+      },
+      "require": {
+        "types": "./dist/glass-icons.d.cts",
+        "default": "./dist/glass-icons.cjs"
+      }
+    },
     "./gooey-button": {
       "import": {
         "types": "./dist/gooey-button.d.ts",
@@ -1619,6 +3854,16 @@
       "require": {
         "types": "./dist/gooey-button.d.cts",
         "default": "./dist/gooey-button.cjs"
+      }
+    },
+    "./gradual-blur": {
+      "import": {
+        "types": "./dist/gradual-blur.d.ts",
+        "default": "./dist/gradual-blur.js"
+      },
+      "require": {
+        "types": "./dist/gradual-blur.d.cts",
+        "default": "./dist/gradual-blur.cjs"
       }
     },
     "./holo-card": {
@@ -1671,6 +3916,26 @@
         "default": "./dist/image-trail.cjs"
       }
     },
+    "./instant-photo": {
+      "import": {
+        "types": "./dist/instant-photo.d.ts",
+        "default": "./dist/instant-photo.js"
+      },
+      "require": {
+        "types": "./dist/instant-photo.d.cts",
+        "default": "./dist/instant-photo.cjs"
+      }
+    },
+    "./lanyard-badge": {
+      "import": {
+        "types": "./dist/lanyard-badge.d.ts",
+        "default": "./dist/lanyard-badge.js"
+      },
+      "require": {
+        "types": "./dist/lanyard-badge.d.cts",
+        "default": "./dist/lanyard-badge.cjs"
+      }
+    },
     "./lens": {
       "import": {
         "types": "./dist/lens.d.ts",
@@ -1679,6 +3944,26 @@
       "require": {
         "types": "./dist/lens.d.cts",
         "default": "./dist/lens.cjs"
+      }
+    },
+    "./liquid-glass": {
+      "import": {
+        "types": "./dist/liquid-glass.d.ts",
+        "default": "./dist/liquid-glass.js"
+      },
+      "require": {
+        "types": "./dist/liquid-glass.d.cts",
+        "default": "./dist/liquid-glass.cjs"
+      }
+    },
+    "./logo-swap": {
+      "import": {
+        "types": "./dist/logo-swap.d.ts",
+        "default": "./dist/logo-swap.js"
+      },
+      "require": {
+        "types": "./dist/logo-swap.d.cts",
+        "default": "./dist/logo-swap.cjs"
       }
     },
     "./magnetic": {
@@ -1721,6 +4006,16 @@
         "default": "./dist/page-transition.cjs"
       }
     },
+    "./paper-fold": {
+      "import": {
+        "types": "./dist/paper-fold.d.ts",
+        "default": "./dist/paper-fold.js"
+      },
+      "require": {
+        "types": "./dist/paper-fold.d.cts",
+        "default": "./dist/paper-fold.cjs"
+      }
+    },
     "./parallax": {
       "import": {
         "types": "./dist/parallax.d.ts",
@@ -1751,6 +4046,16 @@
         "default": "./dist/perspective-wall.cjs"
       }
     },
+    "./photo-pile": {
+      "import": {
+        "types": "./dist/photo-pile.d.ts",
+        "default": "./dist/photo-pile.js"
+      },
+      "require": {
+        "types": "./dist/photo-pile.d.cts",
+        "default": "./dist/photo-pile.cjs"
+      }
+    },
     "./pixel-reveal": {
       "import": {
         "types": "./dist/pixel-reveal.d.ts",
@@ -1759,6 +4064,16 @@
       "require": {
         "types": "./dist/pixel-reveal.d.cts",
         "default": "./dist/pixel-reveal.cjs"
+      }
+    },
+    "./pixel-trail": {
+      "import": {
+        "types": "./dist/pixel-trail.d.ts",
+        "default": "./dist/pixel-trail.js"
+      },
+      "require": {
+        "types": "./dist/pixel-trail.d.cts",
+        "default": "./dist/pixel-trail.cjs"
       }
     },
     "./presence-cursors": {
@@ -1791,6 +4106,16 @@
         "default": "./dist/reading-rail.cjs"
       }
     },
+    "./receipt-printer": {
+      "import": {
+        "types": "./dist/receipt-printer.d.ts",
+        "default": "./dist/receipt-printer.js"
+      },
+      "require": {
+        "types": "./dist/receipt-printer.d.cts",
+        "default": "./dist/receipt-printer.cjs"
+      }
+    },
     "./reveal": {
       "import": {
         "types": "./dist/reveal.d.ts",
@@ -1799,6 +4124,16 @@
       "require": {
         "types": "./dist/reveal.d.cts",
         "default": "./dist/reveal.cjs"
+      }
+    },
+    "./ring-carousel": {
+      "import": {
+        "types": "./dist/ring-carousel.d.ts",
+        "default": "./dist/ring-carousel.js"
+      },
+      "require": {
+        "types": "./dist/ring-carousel.d.cts",
+        "default": "./dist/ring-carousel.cjs"
       }
     },
     "./scratch-reveal": {
@@ -1831,6 +4166,16 @@
         "default": "./dist/scroll-stack.cjs"
       }
     },
+    "./selection-frame": {
+      "import": {
+        "types": "./dist/selection-frame.d.ts",
+        "default": "./dist/selection-frame.js"
+      },
+      "require": {
+        "types": "./dist/selection-frame.d.cts",
+        "default": "./dist/selection-frame.cjs"
+      }
+    },
     "./shine-border": {
       "import": {
         "types": "./dist/shine-border.d.ts",
@@ -1839,6 +4184,16 @@
       "require": {
         "types": "./dist/shine-border.d.cts",
         "default": "./dist/shine-border.cjs"
+      }
+    },
+    "./shuffle-grid": {
+      "import": {
+        "types": "./dist/shuffle-grid.d.ts",
+        "default": "./dist/shuffle-grid.js"
+      },
+      "require": {
+        "types": "./dist/shuffle-grid.d.cts",
+        "default": "./dist/shuffle-grid.cjs"
       }
     },
     "./smooth-cursor": {
@@ -1891,6 +4246,36 @@
         "default": "./dist/sticky-reveal.cjs"
       }
     },
+    "./success-check": {
+      "import": {
+        "types": "./dist/success-check.d.ts",
+        "default": "./dist/success-check.js"
+      },
+      "require": {
+        "types": "./dist/success-check.d.cts",
+        "default": "./dist/success-check.cjs"
+      }
+    },
+    "./target-cursor": {
+      "import": {
+        "types": "./dist/target-cursor.d.ts",
+        "default": "./dist/target-cursor.js"
+      },
+      "require": {
+        "types": "./dist/target-cursor.d.cts",
+        "default": "./dist/target-cursor.cjs"
+      }
+    },
+    "./testimonial-stack": {
+      "import": {
+        "types": "./dist/testimonial-stack.d.ts",
+        "default": "./dist/testimonial-stack.js"
+      },
+      "require": {
+        "types": "./dist/testimonial-stack.d.cts",
+        "default": "./dist/testimonial-stack.cjs"
+      }
+    },
     "./tilt-card": {
       "import": {
         "types": "./dist/tilt-card.d.ts",
@@ -1899,6 +4284,26 @@
       "require": {
         "types": "./dist/tilt-card.d.cts",
         "default": "./dist/tilt-card.cjs"
+      }
+    },
+    "./tilt-marquee": {
+      "import": {
+        "types": "./dist/tilt-marquee.d.ts",
+        "default": "./dist/tilt-marquee.js"
+      },
+      "require": {
+        "types": "./dist/tilt-marquee.d.cts",
+        "default": "./dist/tilt-marquee.cjs"
+      }
+    },
+    "./vinyl-player": {
+      "import": {
+        "types": "./dist/vinyl-player.d.ts",
+        "default": "./dist/vinyl-player.js"
+      },
+      "require": {
+        "types": "./dist/vinyl-player.d.cts",
+        "default": "./dist/vinyl-player.cjs"
       }
     },
     "./voice-orb": {
@@ -1941,6 +4346,46 @@
         "default": "./dist/beams.cjs"
       }
     },
+    "./bokeh": {
+      "import": {
+        "types": "./dist/bokeh.d.ts",
+        "default": "./dist/bokeh.js"
+      },
+      "require": {
+        "types": "./dist/bokeh.d.cts",
+        "default": "./dist/bokeh.cjs"
+      }
+    },
+    "./candy-stripes": {
+      "import": {
+        "types": "./dist/candy-stripes.d.ts",
+        "default": "./dist/candy-stripes.js"
+      },
+      "require": {
+        "types": "./dist/candy-stripes.d.cts",
+        "default": "./dist/candy-stripes.cjs"
+      }
+    },
+    "./cloud-drift": {
+      "import": {
+        "types": "./dist/cloud-drift.d.ts",
+        "default": "./dist/cloud-drift.js"
+      },
+      "require": {
+        "types": "./dist/cloud-drift.d.cts",
+        "default": "./dist/cloud-drift.cjs"
+      }
+    },
+    "./dither-background": {
+      "import": {
+        "types": "./dist/dither-background.d.ts",
+        "default": "./dist/dither-background.js"
+      },
+      "require": {
+        "types": "./dist/dither-background.d.cts",
+        "default": "./dist/dither-background.cjs"
+      }
+    },
     "./dot-field": {
       "import": {
         "types": "./dist/dot-field.d.ts",
@@ -1981,6 +4426,36 @@
         "default": "./dist/flow-field.cjs"
       }
     },
+    "./fluted-glass": {
+      "import": {
+        "types": "./dist/fluted-glass.d.ts",
+        "default": "./dist/fluted-glass.js"
+      },
+      "require": {
+        "types": "./dist/fluted-glass.d.cts",
+        "default": "./dist/fluted-glass.cjs"
+      }
+    },
+    "./gingham-pattern": {
+      "import": {
+        "types": "./dist/gingham-pattern.d.ts",
+        "default": "./dist/gingham-pattern.js"
+      },
+      "require": {
+        "types": "./dist/gingham-pattern.d.cts",
+        "default": "./dist/gingham-pattern.cjs"
+      }
+    },
+    "./gradient-blinds": {
+      "import": {
+        "types": "./dist/gradient-blinds.d.ts",
+        "default": "./dist/gradient-blinds.js"
+      },
+      "require": {
+        "types": "./dist/gradient-blinds.d.cts",
+        "default": "./dist/gradient-blinds.cjs"
+      }
+    },
     "./gradient-mesh": {
       "import": {
         "types": "./dist/gradient-mesh.d.ts",
@@ -2011,6 +4486,26 @@
         "default": "./dist/halftone.cjs"
       }
     },
+    "./hex-grid": {
+      "import": {
+        "types": "./dist/hex-grid.d.ts",
+        "default": "./dist/hex-grid.js"
+      },
+      "require": {
+        "types": "./dist/hex-grid.d.cts",
+        "default": "./dist/hex-grid.cjs"
+      }
+    },
+    "./isometric-grid": {
+      "import": {
+        "types": "./dist/isometric-grid.d.ts",
+        "default": "./dist/isometric-grid.js"
+      },
+      "require": {
+        "types": "./dist/isometric-grid.d.cts",
+        "default": "./dist/isometric-grid.cjs"
+      }
+    },
     "./lava-lamp": {
       "import": {
         "types": "./dist/lava-lamp.d.ts",
@@ -2019,6 +4514,16 @@
       "require": {
         "types": "./dist/lava-lamp.d.cts",
         "default": "./dist/lava-lamp.cjs"
+      }
+    },
+    "./letter-glitch": {
+      "import": {
+        "types": "./dist/letter-glitch.d.ts",
+        "default": "./dist/letter-glitch.js"
+      },
+      "require": {
+        "types": "./dist/letter-glitch.d.cts",
+        "default": "./dist/letter-glitch.cjs"
       }
     },
     "./light-rays": {
@@ -2031,6 +4536,16 @@
         "default": "./dist/light-rays.cjs"
       }
     },
+    "./magnet-lines": {
+      "import": {
+        "types": "./dist/magnet-lines.d.ts",
+        "default": "./dist/magnet-lines.js"
+      },
+      "require": {
+        "types": "./dist/magnet-lines.d.cts",
+        "default": "./dist/magnet-lines.cjs"
+      }
+    },
     "./matrix-rain": {
       "import": {
         "types": "./dist/matrix-rain.d.ts",
@@ -2039,6 +4554,16 @@
       "require": {
         "types": "./dist/matrix-rain.d.cts",
         "default": "./dist/matrix-rain.cjs"
+      }
+    },
+    "./memphis-pattern": {
+      "import": {
+        "types": "./dist/memphis-pattern.d.ts",
+        "default": "./dist/memphis-pattern.js"
+      },
+      "require": {
+        "types": "./dist/memphis-pattern.d.cts",
+        "default": "./dist/memphis-pattern.cjs"
       }
     },
     "./meteors": {
@@ -2071,6 +4596,16 @@
         "default": "./dist/particles.cjs"
       }
     },
+    "./plasma-background": {
+      "import": {
+        "types": "./dist/plasma-background.d.ts",
+        "default": "./dist/plasma-background.js"
+      },
+      "require": {
+        "types": "./dist/plasma-background.d.cts",
+        "default": "./dist/plasma-background.cjs"
+      }
+    },
     "./retro-grid": {
       "import": {
         "types": "./dist/retro-grid.d.ts",
@@ -2079,6 +4614,16 @@
       "require": {
         "types": "./dist/retro-grid.d.cts",
         "default": "./dist/retro-grid.cjs"
+      }
+    },
+    "./retro-sunburst": {
+      "import": {
+        "types": "./dist/retro-sunburst.d.ts",
+        "default": "./dist/retro-sunburst.js"
+      },
+      "require": {
+        "types": "./dist/retro-sunburst.d.cts",
+        "default": "./dist/retro-sunburst.cjs"
       }
     },
     "./ripple": {
@@ -2091,6 +4636,26 @@
         "default": "./dist/ripple.cjs"
       }
     },
+    "./shape-divider": {
+      "import": {
+        "types": "./dist/shape-divider.d.ts",
+        "default": "./dist/shape-divider.js"
+      },
+      "require": {
+        "types": "./dist/shape-divider.d.cts",
+        "default": "./dist/shape-divider.cjs"
+      }
+    },
+    "./silk-threads": {
+      "import": {
+        "types": "./dist/silk-threads.d.ts",
+        "default": "./dist/silk-threads.js"
+      },
+      "require": {
+        "types": "./dist/silk-threads.d.cts",
+        "default": "./dist/silk-threads.cjs"
+      }
+    },
     "./starfield": {
       "import": {
         "types": "./dist/starfield.d.ts",
@@ -2099,6 +4664,16 @@
       "require": {
         "types": "./dist/starfield.d.cts",
         "default": "./dist/starfield.cjs"
+      }
+    },
+    "./terrazzo-pattern": {
+      "import": {
+        "types": "./dist/terrazzo-pattern.d.ts",
+        "default": "./dist/terrazzo-pattern.js"
+      },
+      "require": {
+        "types": "./dist/terrazzo-pattern.d.cts",
+        "default": "./dist/terrazzo-pattern.cjs"
       }
     },
     "./topography": {
@@ -2209,6 +4784,16 @@
       "require": {
         "types": "./dist/bump-chart.d.cts",
         "default": "./dist/bump-chart.cjs"
+      }
+    },
+    "./butterfly-chart": {
+      "import": {
+        "types": "./dist/butterfly-chart.d.ts",
+        "default": "./dist/butterfly-chart.js"
+      },
+      "require": {
+        "types": "./dist/butterfly-chart.d.cts",
+        "default": "./dist/butterfly-chart.cjs"
       }
     },
     "./calendar-heatmap": {
@@ -2401,6 +4986,26 @@
         "default": "./dist/live-chart.cjs"
       }
     },
+    "./lollipop-chart": {
+      "import": {
+        "types": "./dist/lollipop-chart.d.ts",
+        "default": "./dist/lollipop-chart.js"
+      },
+      "require": {
+        "types": "./dist/lollipop-chart.d.cts",
+        "default": "./dist/lollipop-chart.cjs"
+      }
+    },
+    "./marimekko-chart": {
+      "import": {
+        "types": "./dist/marimekko-chart.d.ts",
+        "default": "./dist/marimekko-chart.js"
+      },
+      "require": {
+        "types": "./dist/marimekko-chart.d.cts",
+        "default": "./dist/marimekko-chart.cjs"
+      }
+    },
     "./morph-chart": {
       "import": {
         "types": "./dist/morph-chart.d.ts",
@@ -2431,6 +5036,16 @@
         "default": "./dist/parallel-coordinates.cjs"
       }
     },
+    "./pictogram-chart": {
+      "import": {
+        "types": "./dist/pictogram-chart.d.ts",
+        "default": "./dist/pictogram-chart.js"
+      },
+      "require": {
+        "types": "./dist/pictogram-chart.d.cts",
+        "default": "./dist/pictogram-chart.cjs"
+      }
+    },
     "./pie-chart": {
       "import": {
         "types": "./dist/pie-chart.d.ts",
@@ -2439,6 +5054,16 @@
       "require": {
         "types": "./dist/pie-chart.d.cts",
         "default": "./dist/pie-chart.cjs"
+      }
+    },
+    "./quadrant-chart": {
+      "import": {
+        "types": "./dist/quadrant-chart.d.ts",
+        "default": "./dist/quadrant-chart.js"
+      },
+      "require": {
+        "types": "./dist/quadrant-chart.d.cts",
+        "default": "./dist/quadrant-chart.cjs"
       }
     },
     "./radar-chart": {
@@ -2479,6 +5104,16 @@
       "require": {
         "types": "./dist/ridgeline-chart.d.cts",
         "default": "./dist/ridgeline-chart.cjs"
+      }
+    },
+    "./rose-chart": {
+      "import": {
+        "types": "./dist/rose-chart.d.ts",
+        "default": "./dist/rose-chart.js"
+      },
+      "require": {
+        "types": "./dist/rose-chart.d.cts",
+        "default": "./dist/rose-chart.cjs"
       }
     },
     "./sankey-chart": {
@@ -2539,6 +5174,16 @@
       "require": {
         "types": "./dist/sparkline.d.cts",
         "default": "./dist/sparkline.cjs"
+      }
+    },
+    "./spiral-chart": {
+      "import": {
+        "types": "./dist/spiral-chart.d.ts",
+        "default": "./dist/spiral-chart.js"
+      },
+      "require": {
+        "types": "./dist/spiral-chart.d.cts",
+        "default": "./dist/spiral-chart.cjs"
       }
     },
     "./stat-card": {
@@ -2619,6 +5264,16 @@
       "require": {
         "types": "./dist/what-if-chart.d.cts",
         "default": "./dist/what-if-chart.cjs"
+      }
+    },
+    "./word-cloud": {
+      "import": {
+        "types": "./dist/word-cloud.d.ts",
+        "default": "./dist/word-cloud.js"
+      },
+      "require": {
+        "types": "./dist/word-cloud.d.cts",
+        "default": "./dist/word-cloud.cjs"
       }
     },
     "./you-draw-it": {
@@ -2864,5 +5519,10 @@
     "typescript-eslint": "8.71.2",
     "vite": "8.3.4",
     "vitest": "5.0.5"
-  }
+  },
+  "homepage": "https://changelui.com",
+  "bugs": {
+    "email": "changelui.support@gmail.com"
+  },
+  "author": "Pulkit Srivastava <changelui.support@gmail.com> (https://changelui.com)"
 }

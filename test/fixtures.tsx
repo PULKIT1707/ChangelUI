@@ -13,17 +13,38 @@ import {
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
+  AchievementBadge,
+  ActionSheet,
   ActivityFeed,
+  AddToCalendar,
   AddressInput,
   AgentPlan,
   Alert,
+  AllocationBar,
+  AmountPicker,
+  AnnouncementBar,
+  ApiKeyManager,
+  ApprovalChain,
+  AssigneePicker,
+  AttachmentList,
+  AvailabilityEditor,
   Avatar,
   AvatarGroup,
+  AvatarUpload,
+  BackToTop,
   Badge,
+  BadgeGroup,
+  BentoCard,
+  BentoGrid,
+  BoardingPass,
+  BottomNav,
+  BottomSheet,
   Breadcrumb,
   BreadcrumbItem,
   BulkActionBar,
+  BulkEditForm,
   Button,
+  ByteSizeInput,
   Calendar,
   Card,
   CardContent,
@@ -31,6 +52,7 @@ import {
   CardFooter,
   CardHeader,
   CardTitle,
+  CardNav,
   CardStack,
   Carousel,
   CarouselContent,
@@ -38,18 +60,29 @@ import {
   CarouselItem,
   CarouselNext,
   CarouselPrevious,
+  CartStepper,
+  Cascader,
+  CharCounter,
   ChatMessage,
   ChatScroller,
   Checkbox,
+  Checkpoint,
   Chip,
+  PriceTag,
   PricingEstimator,
+  PrizeWheel,
+  ProfileCard,
   CircularProgress,
+  ChoiceCards,
   ClarifyingQuestions,
+  ClayButton,
   CodeBlockTabs,
   Collapsible,
   CollapsibleContent,
   CollapsibleTrigger,
+  CollapsingHeader,
   ColorPicker,
+  ColumnManager,
   Combobox,
   Command,
   CommandEmpty,
@@ -60,17 +93,30 @@ import {
   CommandMenu,
   CommandPage,
   CommandSeparator,
+  CommandOutput,
   CommentsThread,
+  ConflictResolver,
+  ConnectionStatus,
   ConsentBanner,
   ContextMenu,
   ContextMenuContent,
   ContextMenuItem,
   ContextMenuTrigger,
   ContextMeter,
+  ConversationList,
   CopyButton,
+  CountBadge,
+  Countdown,
+  CouponTicket,
   CronEditor,
+  CsvMapper,
   CurrencyInput,
   DatePicker,
+  DateStepper,
+  DateTile,
+  DeliveryEstimate,
+  DensityToggle,
+  DescriptionList,
   DeviceFrame,
   Dialog,
   DialogClose,
@@ -105,23 +151,44 @@ import {
   DropdownMenuSubContent,
   DropdownMenuSubTrigger,
   DropdownMenuTrigger,
+  DurationInput,
   DynamicIsland,
   DynamicIslandView,
+  EditLock,
+  EditorTabs,
+  ElasticSlider,
+  EmojiPicker,
   EmptyState,
+  EqualizerBars,
+  ErrorSummary,
+  EventCalendar,
   ExpandableSearch,
+  ExportDialog,
+  ExtendedFab,
+  FeatureFlags,
   FeedbackWidget,
   FileDropzone,
+  FileTypeIcon,
   FilterBar,
+  FloatingLabelInput,
   FormField,
+  FormProgress,
+  GlowInput,
+  GradientAvatar,
+  HeroVideoDialog,
   HistogramRange,
   HoldToConfirm,
+  HotkeyRecorder,
   HoverCard,
   HoverCardContent,
   HoverCardTrigger,
   IconButton,
   ImageCompare,
   ImageCropper,
+  IndexScrubber,
+  InfiniteList,
   InlineCitation,
+  InlineConfirm,
   InlineEdit,
   Input,
   InputGroup,
@@ -130,14 +197,36 @@ import {
   InputGroupInput,
   InputGroupText,
   InputGroupTextarea,
+  IntegrationCard,
+  InterestPicker,
+  IntroCarousel,
+  InviteMembers,
+  InvoiceList,
+  IpAllowlist,
   JsonViewer,
   KanbanBoard,
   Kbd,
+  KeyValueEditor,
+  KeycapButton,
+  LabelPicker,
   Lightbox,
   LightboxTrigger,
+  LikertScale,
+  LineItemsEditor,
+  LinkPreview,
+  LocalePicker,
   LogViewer,
   MarkdownEditor,
+  MasonryGrid,
+  MatchHighlight,
+  MeetingCard,
+  MentionInput,
+  MenuToggle,
+  Menubar,
+  MessageList,
   ModelSelector,
+  MonthPicker,
+  MoodSlider,
   MorphingDialog,
   MorphingDialogClose,
   MorphingDialogContent,
@@ -147,38 +236,79 @@ import {
   MorphingDialogTitle,
   MorphingDialogTrigger,
   MultiSelect,
+  NaturalDateInput,
   NavigationMenu,
   NavigationMenuContent,
   NavigationMenuItem,
   NavigationMenuLink,
   NavigationMenuList,
   NavigationMenuTrigger,
+  NavigationRail,
   NotificationCenter,
   NotificationList,
+  NpsSurvey,
   NumberInput,
   OnboardingChecklist,
+  OptimisticList,
+  OrderSummary,
+  OrderTracker,
   OtpInput,
+  OverflowToolbar,
+  PageDots,
+  PageHeader,
   Pagination,
+  PanZoom,
+  PasswordGenerator,
   PasswordInput,
+  PathInput,
+  PaymentCardInput,
+  PaymentMethodPicker,
   PermissionMatrix,
   PhoneInput,
+  PillNav,
+  PinPad,
+  Poll,
   Popover,
   PopoverClose,
   PopoverContent,
   PopoverTrigger,
   Progress,
+  ProgressCircle,
+  ProgressiveImage,
   PromptInput,
   PromptQueue,
+  PromptSuggestions,
+  PullToRefresh,
+  PullToRefreshTrigger,
+  QueryBuilder,
   RadioGroup,
   RadioGroupItem,
   Rating,
   ReactionButton,
+  ReadAlong,
+  ReadMore,
   Reasoning,
+  RecentSearches,
+  RecoveryCodes,
+  RefreshIndicator,
+  RelativeTime,
+  RenameDialog,
+  ResendCode,
   ResizablePanels,
+  RetroWindow,
+  RetryNotice,
+  ReturnRequest,
   ReviewSummary,
   RippleButton,
+  RotaryKnob,
+  SaveStatus,
+  SavedViews,
+  ScopeSwitcher,
   ScrollArea,
+  ScrollFade,
   ScrubInput,
+  SeatPicker,
+  SecretField,
   SegmentedControl,
   SegmentedControlItem,
   Select,
@@ -188,7 +318,11 @@ import {
   SelectLabel,
   SelectSeparator,
   SelectTrigger,
+  SelectionToolbar,
   Separator,
+  SessionTimeout,
+  SettingsList,
+  ShareAccess,
   ShareButton,
   ShimmerButton,
   ShortcutSheet,
@@ -201,136 +335,265 @@ import {
   SidebarTrigger,
   SignaturePad,
   Skeleton,
+  SketchLoader,
   SlideToConfirm,
   RangeSlider,
   Slider,
   SlotPicker,
+  SlugInput,
+  SnoozePicker,
+  SocialPost,
+  SocialProof,
+  SocialSignIn,
+  SortBuilder,
   SortableHandle,
   SortableItem,
   SortableList,
   Sources,
+  SpeedDial,
   Spinner,
+  SplitButton,
   SpotlightTour,
   StackTrace,
+  StaggeredMenu,
   StatusButton,
+  StatusPicker,
+  StepUpAuth,
   Stepper,
+  StickyCta,
+  StickyNotes,
+  StockIndicator,
+  StoreHours,
   StoryViewer,
+  StreakCounter,
   SubagentList,
+  SwatchFan,
+  SwipeActions,
   Switch,
   Table,
+  TableOfContents,
   Tabs,
   TabsContent,
   TabsList,
   TabsTrigger,
   TagInput,
+  TaskTray,
+  TeamClocks,
+  TermsAcceptance,
   TestResults,
   Textarea,
   ThemeSwitcher,
   ThemeToggle,
+  TimeInput,
+  TimeRangePicker,
+  TimeTracker,
   Timeline,
   TimezonePicker,
   Toaster,
   Toggle,
   ToggleGroup,
   ToggleGroupItem,
+  ToggleTile,
+  Toggletip,
+  ToolApproval,
   ToolCallCard,
   Tooltip,
+  TraceViewer,
+  TransferList,
+  TreeSelect,
   TreeView,
+  TruncateMiddle,
+  TypeToConfirm,
+  TypingIndicator,
+  UndoToaster,
+  UnitInput,
+  UnsavedChangesBar,
+  UpgradeCard,
+  UploadQueue,
   UsageMeter,
   VanishInput,
   VariantPicker,
+  VersionHistory,
+  VideoChapters,
+  Watermark,
+  WaveformPlayer,
   WeekScheduler,
+  WeekdayPicker,
+  WhatsNew,
+  WhatsNewList,
   WheelPicker,
   CircularText,
+  DotMatrixText,
+  EchoText,
+  ExtrudeText,
+  FallingText,
   FancyUnderline,
+  FillText,
   FlipCounter,
+  FuzzyText,
   GlitchText,
   GradientText,
+  HandAnnotation,
   Highlighter,
+  InkWriteText,
+  JellyText,
+  LetterSwap,
   MorphingText,
+  NeonText,
   NumberTicker,
+  OutlineText,
+  RansomText,
   RollingNumber,
   ScrambleText,
   ScrollTextReveal,
   ScrollVelocityText,
+  SlicedText,
   SparklesText,
   SplitText,
+  SpoilerText,
+  StretchText,
+  StrikeSwap,
   Terminal,
   TerminalLine,
+  TextMask,
+  TextPath,
   TextReveal,
   TextShimmer,
+  TrueFocus,
+  TypeSpecimen,
   TypingText,
   VariableProximity,
   WavyText,
   WordRotate,
+  AmbientGlow,
   AnimatedBeam,
   AnimatedList,
+  ApprovalStamp,
+  AsciiImage,
+  BookCover,
   BorderBeam,
+  CardSpread,
+  ChromaGrid,
   ClickSpark,
+  CommentPins,
   Confetti,
+  CoverFlow,
+  Crosshair,
+  CrtScreen,
+  CubeCarousel,
+  CursorLabel,
   CursorTrail,
+  CurtainReveal,
   DirectionAwareCard,
   DotGlobe,
+  ElasticDivider,
+  ElectricBorder,
+  EnvelopeReveal,
   ExpandingCards,
+  ExplodedLayers,
   FlipCard,
+  Flipbook,
+  FloatingReactions,
+  FlowingMenu,
+  FlyTarget,
+  FlyToCart,
+  FocusCards,
+  FolderPreview,
+  GlareHover,
+  GlassIcons,
   GooeyButton,
+  GradualBlur,
   HoloCard,
   HorizontalScroll,
   HoverRevealList,
   ImageHotspots,
   ImageTrail,
+  InstantPhoto,
+  LanyardBadge,
   Lens,
+  LiquidGlass,
+  LogoSwap,
   Magnetic,
   Marquee,
   OrbitingCircles,
   PageTransition,
+  PaperFold,
   Parallax,
   ParallaxLayer,
   PathDraw,
   PerspectiveWall,
+  PhotoPile,
   PixelReveal,
+  PixelTrail,
   PresenceCursors,
   ProximityGlow,
   ReadingRail,
+  ReceiptPrinter,
   Reveal,
+  RingCarousel,
   ScratchReveal,
   ScrollProgress,
   ScrollStack,
   ScrollStackItem,
+  SelectionFrame,
   ShineBorder,
+  ShuffleGrid,
   SmoothCursor,
   SpotlightCard,
   Stagger,
   StaggerItem,
   StickerPeel,
   StickyReveal,
+  SuccessCheck,
+  TargetCursor,
+  TestimonialStack,
   TiltCard,
+  TiltMarquee,
+  VinylPlayer,
   VoiceOrb,
   ZoomParallax,
   AuroraBackground,
   Beams,
+  Bokeh,
+  CandyStripes,
+  CloudDrift,
+  DitherBackground,
   DotField,
   DotPattern,
   FlickeringGrid,
   FlowField,
+  FlutedGlass,
+  GinghamPattern,
+  GradientBlinds,
   GradientMesh,
   GridPattern,
   Halftone,
+  HexGrid,
+  IsometricGrid,
   LavaLamp,
+  LetterGlitch,
   LightRays,
+  MagnetLines,
   MatrixRain,
+  MemphisPattern,
   Meteors,
   NoiseOverlay,
   Particles,
+  PlasmaBackground,
   RetroGrid,
+  RetroSunburst,
   Ripple,
+  ShapeDivider,
+  SilkThreads,
   Starfield,
+  TerrazzoPattern,
   Topography,
   Waves,
   useClickOutside,
   useControllableState,
   useCopyToClipboard,
   useElementSize,
+  useFlyToCart,
   useFocusTrap,
   useMediaQuery,
   useMousePosition,
@@ -340,6 +603,7 @@ import {
   useScrollVelocity,
   useViewTransition,
   useToast,
+  useUndo,
   ActivityRings,
   AreaChart,
   BarChart,
@@ -349,6 +613,7 @@ import {
   BoxPlot,
   BulletChart,
   BumpChart,
+  ButterflyChart,
   CalendarHeatmap,
   CandlestickChart,
   Chart,
@@ -369,20 +634,26 @@ import {
   LineChart,
   LiquidGauge,
   LiveChart,
+  LollipopChart,
+  MarimekkoChart,
   MorphChart,
   NetworkGraph,
   ParallelCoordinates,
+  PictogramChart,
   PieChart,
+  QuadrantChart,
   RadarChart,
   RadialBarChart,
   RadialClock,
   RidgelineChart,
+  RoseChart,
   SankeyChart,
   ScatterChart,
   ScrollyChart,
   SlopeChart,
   SmallMultiples,
   Sparkline,
+  SpiralChart,
   StatCard,
   StatusTracker,
   StreamChart,
@@ -391,6 +662,7 @@ import {
   WaffleChart,
   WaterfallChart,
   WhatIfChart,
+  WordCloud,
   YouDrawIt,
   LineSeries,
   ResizablePanel,
@@ -463,6 +735,17 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "AchievementBadge",
+    covers: ["AchievementBadge"],
+    element: (ref) => <AchievementBadge ref={asRef<HTMLDivElement>(ref)} title="Sample" value={1} goal={3} />,
+  },
+  {
+    name: "ActionSheet",
+    covers: ["ActionSheet"],
+    ref: false,
+    element: (ref) => <ActionSheet ref={asRef<HTMLDivElement>(ref)} title="Photo" actions={[{ id: "a", label: "Share" }]} />,
+  },
+  {
     name: "ActivityFeed",
     covers: ["ActivityFeed"],
     element: (ref) => (
@@ -473,6 +756,11 @@ export const fixtures: Fixture[] = [
         events={[{ id: "a", actor: { id: "u", name: "Ana" }, action: "changed status", changes: [{ field: "Status", from: "Todo", to: "Done" }], at: 0 }]}
       />
     ),
+  },
+  {
+    name: "AddToCalendar",
+    covers: ["AddToCalendar"],
+    element: (ref) => <AddToCalendar ref={asRef<HTMLDivElement>(ref)} event={{ title: "Launch", start: "2026-12-09T15:00:00Z" }} />,
   },
   {
     name: "AddressInput",
@@ -610,6 +898,11 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "DurationInput",
+    covers: ["DurationInput"],
+    element: (ref) => <DurationInput ref={asRef<HTMLDivElement>(ref)} defaultValue={900} />,
+  },
+  {
     name: "DynamicIsland",
     covers: ["DynamicIsland", "DynamicIslandView"],
     element: (ref) => (
@@ -624,14 +917,67 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "EditLock",
+    covers: ["EditLock"],
+    element: (ref) => <EditLock ref={asRef<HTMLDivElement>(ref)} holder={{ name: "Maya Chen", since: 0 }} />,
+  },
+  {
+    name: "EditorTabs",
+    covers: ["EditorTabs"],
+    element: (ref) => <EditorTabs ref={asRef<HTMLDivElement>(ref)} tabs={[{ id: "a", title: "index.ts" }]}>Panel</EditorTabs>,
+  },
+  {
+    name: "ElasticSlider",
+    covers: ["ElasticSlider"],
+    element: (ref) => <ElasticSlider ref={asRef<HTMLDivElement>(ref)} label="Volume" defaultValue={40} />,
+  },
+  {
+    name: "EmojiPicker",
+    covers: ["EmojiPicker"],
+    element: (ref) => <EmojiPicker ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
     name: "EmptyState",
     covers: ["EmptyState"],
     element: (ref) => <EmptyState ref={asRef<HTMLDivElement>(ref)} title="Sample" />,
   },
   {
+    name: "EqualizerBars",
+    covers: ["EqualizerBars"],
+    element: (ref) => <EqualizerBars ref={asRef<HTMLElement>(ref)} />,
+  },
+  {
+    name: "ErrorSummary",
+    covers: ["ErrorSummary"],
+    element: (ref) => <ErrorSummary ref={asRef<HTMLDivElement>(ref)} errors={[{ id: "f-email", message: "Enter an email" }]} />,
+  },
+  {
+    name: "EventCalendar",
+    covers: ["EventCalendar"],
+    element: (ref) => <EventCalendar ref={asRef<HTMLDivElement>(ref)} events={[{ id: "a", title: "Sample", date: "2026-03-10" }]} defaultMonth="2026-03" today="2026-03-12" />,
+  },
+  {
     name: "ExpandableSearch",
     covers: ["ExpandableSearch"],
     element: (ref) => <ExpandableSearch ref={asRef<HTMLDivElement>(ref)} suggestions={["Sample"]} />,
+  },
+  {
+    name: "ExportDialog",
+    covers: ["ExportDialog"],
+    ref: false,
+    element: (ref) => (
+      <ExportDialog ref={asRef<HTMLDivElement>(ref)} columns={[{ id: "name", label: "Name" }]} onExport={() => {}} />
+    ),
+  },
+  {
+    name: "ExtendedFab",
+    covers: ["ExtendedFab"],
+    element: (ref) => <ExtendedFab ref={asRef<HTMLButtonElement>(ref)} icon={<span />} label="Compose" placement="inline" />,
+  },
+  {
+    name: "FeatureFlags",
+    covers: ["FeatureFlags"],
+    element: (ref) => <FeatureFlags ref={asRef<HTMLDivElement>(ref)} environments={[{ id: "dev", label: "Dev" }]} defaultFlags={[{ key: "a", name: "Alpha", enabled: { dev: true }, rollout: 50 }]} />,
   },
   {
     name: "FeedbackWidget",
@@ -642,6 +988,11 @@ export const fixtures: Fixture[] = [
     name: "FileDropzone",
     covers: ["FileDropzone"],
     element: (ref) => <FileDropzone ref={asRef<HTMLDivElement>(ref)} accept="image/*" files={[{ id: "a", name: "a.png", size: 1024, status: "done" }]} />,
+  },
+  {
+    name: "FileTypeIcon",
+    covers: ["FileTypeIcon"],
+    element: (ref) => <FileTypeIcon ref={asRef<SVGSVGElement>(ref)} type="report.pdf" />,
   },
   {
     name: "FilterBar",
@@ -655,6 +1006,11 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "FloatingLabelInput",
+    covers: ["FloatingLabelInput"],
+    element: (ref) => <FloatingLabelInput ref={asRef<HTMLInputElement>(ref)} label="Email" />,
+  },
+  {
     name: "FormField",
     covers: ["FormField"],
     element: (ref) => (
@@ -662,6 +1018,26 @@ export const fixtures: Fixture[] = [
         {(control) => <Input {...control} />}
       </FormField>
     ),
+  },
+  {
+    name: "FormProgress",
+    covers: ["FormProgress"],
+    element: (ref) => <FormProgress ref={asRef<HTMLDivElement>(ref)} fields={[{ id: "f-name", label: "Name", complete: true }, { id: "f-email", label: "Email", complete: false }]} />,
+  },
+  {
+    name: "GlowInput",
+    covers: ["GlowInput"],
+    element: (ref) => <GlowInput ref={asRef<HTMLInputElement>(ref)} aria-label="Sample" />,
+  },
+  {
+    name: "GradientAvatar",
+    covers: ["GradientAvatar"],
+    element: (ref) => <GradientAvatar ref={asRef<HTMLSpanElement>(ref)} name="Ada Lovelace" />,
+  },
+  {
+    name: "HeroVideoDialog",
+    covers: ["HeroVideoDialog"],
+    element: (ref) => <HeroVideoDialog ref={asRef<HTMLDivElement>(ref)} src="/intro.mp4" title="Sample" />,
   },
   {
     name: "HistogramRange",
@@ -676,6 +1052,11 @@ export const fixtures: Fixture[] = [
         Sample
       </HoldToConfirm>
     ),
+  },
+  {
+    name: "HotkeyRecorder",
+    covers: ["HotkeyRecorder"],
+    element: (ref) => <HotkeyRecorder ref={asRef<HTMLDivElement>(ref)} label="Open search" defaultValue="mod+k" platform="other" />,
   },
   {
     name: "HoverCard",
@@ -702,9 +1083,24 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "PriceTag",
+    covers: ["PriceTag"],
+    element: (ref) => <PriceTag ref={asRef<HTMLSpanElement>(ref)} amount={16} compareAt={20} period="month" />,
+  },
+  {
     name: "PricingEstimator",
     covers: ["PricingEstimator"],
     element: (ref) => <PricingEstimator ref={asRef<HTMLDivElement>(ref)} tiers={[{ upTo: 100, unitPrice: 0 }, { upTo: null, unitPrice: 1 }]} />,
+  },
+  {
+    name: "PrizeWheel",
+    covers: ["PrizeWheel"],
+    element: (ref) => <PrizeWheel ref={asRef<HTMLDivElement>(ref)} segments={[{ label: "A" }, { label: "B" }]} />,
+  },
+  {
+    name: "ProfileCard",
+    covers: ["ProfileCard"],
+    element: (ref) => <ProfileCard ref={asRef<HTMLElement>(ref)} name="Ana Souza" subtitle="Designer" />,
   },
   {
     name: "Tabs",
@@ -744,6 +1140,21 @@ export const fixtures: Fixture[] = [
     element: (ref) => <TagInput ref={asRef<HTMLDivElement>(ref)} listLabel="Tags" inputProps={{ "aria-label": "Add tag" }} defaultValue={["react"]} />,
   },
   {
+    name: "TaskTray",
+    covers: ["TaskTray"],
+    element: (ref) => <TaskTray ref={asRef<HTMLDivElement>(ref)} position="inline" tasks={[{ id: "1", title: "report.pdf", status: "running", progress: 40 }]} />,
+  },
+  {
+    name: "TeamClocks",
+    covers: ["TeamClocks"],
+    element: (ref) => <TeamClocks ref={asRef<HTMLDivElement>(ref)} people={[{ name: "Ana Ruiz", timeZone: "Europe/Madrid" }, { name: "Ken Ito", timeZone: "Asia/Tokyo" }]} />,
+  },
+  {
+    name: "TermsAcceptance",
+    covers: ["TermsAcceptance"],
+    element: (ref) => <TermsAcceptance ref={asRef<HTMLDivElement>(ref)} sections={[{ id: "a", title: "Use", content: "Be kind." }]} />,
+  },
+  {
     name: "TestResults",
     covers: ["TestResults"],
     element: (ref) => (
@@ -759,6 +1170,21 @@ export const fixtures: Fixture[] = [
     element: (ref) => (
       <ThemeToggle ref={asRef<HTMLButtonElement>(ref)} storageKey={null} applyToDocument={false} transition="none" />
     ),
+  },
+  {
+    name: "TimeInput",
+    covers: ["TimeInput"],
+    element: (ref) => <TimeInput ref={asRef<HTMLDivElement>(ref)} defaultValue="09:30" />,
+  },
+  {
+    name: "TimeRangePicker",
+    covers: ["TimeRangePicker"],
+    element: (ref) => <TimeRangePicker ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "TimeTracker",
+    covers: ["TimeTracker"],
+    element: (ref) => <TimeTracker ref={asRef<HTMLDivElement>(ref)} projects={["Design", "Build"]} defaultTask="Review" />,
   },
   {
     name: "Timeline",
@@ -799,6 +1225,21 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "ToggleTile",
+    covers: ["ToggleTile"],
+    element: (ref) => <ToggleTile ref={asRef<HTMLDivElement>(ref)} label="Wi-Fi" />,
+  },
+  {
+    name: "Toggletip",
+    covers: ["Toggletip"],
+    element: (ref) => <Toggletip ref={asRef<HTMLButtonElement>(ref)} content="Billed on the 1st of each month." />,
+  },
+  {
+    name: "ToolApproval",
+    covers: ["ToolApproval"],
+    element: (ref) => <ToolApproval ref={asRef<HTMLDivElement>(ref)} tool="send_email" args={{ to: "a@b.co" }} />,
+  },
+  {
     name: "ToolCallCard",
     covers: ["ToolCallCard"],
     element: (ref) => <ToolCallCard ref={asRef<HTMLElement>(ref)} name="search" status="success" input={{ q: "a" }} output="ok" />,
@@ -813,9 +1254,64 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "TraceViewer",
+    covers: ["TraceViewer"],
+    element: (ref) => <TraceViewer ref={asRef<HTMLDivElement>(ref)} spans={[{ id: "a", name: "Sample", start: 0, end: 10 }]} />,
+  },
+  {
+    name: "TransferList",
+    covers: ["TransferList"],
+    element: (ref) => <TransferList ref={asRef<HTMLDivElement>(ref)} items={[{ value: "a", label: "Alpha" }, { value: "b", label: "Beta" }]} defaultValue={["b"]} />,
+  },
+  {
+    name: "TreeSelect",
+    covers: ["TreeSelect"],
+    element: (ref) => <TreeSelect ref={asRef<HTMLDivElement>(ref)} multiple defaultValue={["a1"]} nodes={[{ value: "a", label: "Group", children: [{ value: "a1", label: "One" }, { value: "a2", label: "Two" }] }]} />,
+  },
+  {
     name: "TreeView",
     covers: ["TreeView"],
     element: (ref) => <TreeView ref={asRef<HTMLDivElement>(ref)} label="Files" items={[{ id: "a", label: "a", children: [{ id: "b", label: "b" }] }]} defaultExpanded={["a"]} />,
+  },
+  {
+    name: "TruncateMiddle",
+    covers: ["TruncateMiddle"],
+    element: (ref) => <TruncateMiddle ref={asRef<HTMLSpanElement>(ref)} text="quarterly-report-final-version-3.pdf" maxChars={22} />,
+  },
+  {
+    name: "TypeToConfirm",
+    covers: ["TypeToConfirm"],
+    element: (ref) => <TypeToConfirm ref={asRef<HTMLDivElement>(ref)} resourceName="Sample" />,
+  },
+  {
+    name: "TypingIndicator",
+    covers: ["TypingIndicator"],
+    element: (ref) => <TypingIndicator ref={asRef<HTMLDivElement>(ref)} users={[{ id: "a", name: "Ana" }]} />,
+  },
+  {
+    name: "UndoToaster",
+    covers: ["UndoToaster"],
+    element: (ref) => <UndoToaster ref={asRef<HTMLElement>(ref)} scope="fixture" />,
+  },
+  {
+    name: "UnitInput",
+    covers: ["UnitInput"],
+    element: (ref) => <UnitInput ref={asRef<HTMLInputElement>(ref)} aria-label="Height" defaultValue={180} />,
+  },
+  {
+    name: "UnsavedChangesBar",
+    covers: ["UnsavedChangesBar"],
+    element: (ref) => <UnsavedChangesBar ref={asRef<HTMLDivElement>(ref)} changes={2} position="inline" onSave={() => undefined} />,
+  },
+  {
+    name: "UpgradeCard",
+    covers: ["UpgradeCard"],
+    element: (ref) => <UpgradeCard ref={asRef<HTMLDivElement>(ref)} usage={{ used: 8, limit: 10, label: "Storage" }} />,
+  },
+  {
+    name: "UploadQueue",
+    covers: ["UploadQueue"],
+    element: (ref) => <UploadQueue ref={asRef<HTMLDivElement>(ref)} items={[{ id: "a", name: "sample.pdf", size: 2048, status: "done" }]} />,
   },
   {
     name: "UsageMeter",
@@ -839,6 +1335,26 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "VersionHistory",
+    covers: ["VersionHistory"],
+    element: (ref) => <VersionHistory ref={asRef<HTMLDivElement>(ref)} versions={[{ id: "v1", date: 0, author: { name: "Ada" } }]} />,
+  },
+  {
+    name: "VideoChapters",
+    covers: ["VideoChapters"],
+    element: (ref) => <VideoChapters ref={asRef<HTMLDivElement>(ref)} src="/clip.mp4" duration={120} chapters={[{ start: 0, title: "Intro" }, { start: 45, title: "Setup" }]} />,
+  },
+  {
+    name: "Watermark",
+    covers: ["Watermark"],
+    element: (ref) => <Watermark ref={asRef<HTMLDivElement>(ref)} text={["Draft", "Review copy"]}>Sample</Watermark>,
+  },
+  {
+    name: "WaveformPlayer",
+    covers: ["WaveformPlayer"],
+    element: (ref) => <WaveformPlayer ref={asRef<HTMLDivElement>(ref)} src="/clip.mp3" duration={42} peaks={[0.2, 0.8, 0.5, 1, 0.3]} animate={false} />,
+  },
+  {
     name: "WeekScheduler",
     covers: ["WeekScheduler"],
     element: (ref) => (
@@ -848,6 +1364,21 @@ export const fixtures: Fixture[] = [
         defaultEvents={[{ id: "a", title: "Standup", start: new Date(2026, 9, 21, 9, 30), end: new Date(2026, 9, 21, 10) }]}
       />
     ),
+  },
+  {
+    name: "WeekdayPicker",
+    covers: ["WeekdayPicker"],
+    element: (ref) => <WeekdayPicker ref={asRef<HTMLDivElement>(ref)} defaultValue={[1, 3, 5]} />,
+  },
+  {
+    name: "WhatsNew",
+    covers: ["WhatsNew"],
+    element: (ref) => <WhatsNew ref={asRef<HTMLDivElement>(ref)} entries={[{ id: "a", title: "Sample", tag: "new" }]} />,
+  },
+  {
+    name: "WhatsNewList",
+    covers: ["WhatsNewList"],
+    element: (ref) => <WhatsNewList ref={asRef<HTMLDivElement>(ref)} entries={[{ id: "a", title: "Sample", date: "Nov 12" }]} />,
   },
   {
     name: "WheelPicker",
@@ -862,6 +1393,61 @@ export const fixtures: Fixture[] = [
         Body
       </Alert>
     ),
+  },
+  {
+    name: "AllocationBar",
+    covers: ["AllocationBar"],
+    element: (ref) => <AllocationBar ref={asRef<HTMLDivElement>(ref)} segments={[{ id: "a", label: "Ads" }, { id: "b", label: "Email" }]} defaultValue={[60, 40]} />,
+  },
+  {
+    name: "AmountPicker",
+    covers: ["AmountPicker"],
+    element: (ref) => <AmountPicker ref={asRef<HTMLDivElement>(ref)} presets={[5, 10]} />,
+  },
+  {
+    name: "AnnouncementBar",
+    covers: ["AnnouncementBar"],
+    element: (ref) => (
+      <AnnouncementBar
+        ref={asRef<HTMLDivElement>(ref)}
+        storageKey="fixture-announcement"
+        messages={[
+          { id: "a", content: "Version 2 is out", badge: "New", href: "#" },
+          { id: "b", content: "Free shipping this week" },
+        ]}
+      />
+    ),
+  },
+  {
+    name: "ApiKeyManager",
+    covers: ["ApiKeyManager"],
+    element: (ref) => (
+      <ApiKeyManager
+        ref={asRef<HTMLElement>(ref)}
+        now={Date.UTC(2026, 0, 31)}
+        keys={[{ id: "k1", name: "CI deploys", prefix: "sk_live_", last4: "3f9a", createdAt: "2026-01-02T00:00:00Z", lastUsedAt: "2026-01-30T00:00:00Z" }]}
+      />
+    ),
+  },
+  {
+    name: "ApprovalChain",
+    covers: ["ApprovalChain"],
+    element: (ref) => <ApprovalChain ref={asRef<HTMLDivElement>(ref)} steps={[{ id: "a", name: "Ana", status: "approved" }, { id: "b", name: "Finance", status: "pending" }]} />,
+  },
+  {
+    name: "AssigneePicker",
+    covers: ["AssigneePicker"],
+    element: (ref) => <AssigneePicker ref={asRef<HTMLButtonElement>(ref)} people={[{ id: "ana", name: "Ana Souza" }]} defaultValue="ana" />,
+  },
+  {
+    name: "AttachmentList",
+    covers: ["AttachmentList"],
+    element: (ref) => <AttachmentList ref={asRef<HTMLDivElement>(ref)} attachments={[{ id: "a", name: "notes.pdf", size: 1200 }]} />,
+  },
+  {
+    name: "AvailabilityEditor",
+    covers: ["AvailabilityEditor"],
+    element: (ref) => <AvailabilityEditor ref={asRef<HTMLDivElement>(ref)} timezone="Europe/Berlin" hourCycle={24} defaultValue={{ mon: [{ start: "09:00", end: "17:00" }] }} />,
   },
   {
     name: "Avatar",
@@ -880,12 +1466,56 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "AvatarUpload",
+    covers: ["AvatarUpload"],
+    element: (ref) => <AvatarUpload ref={asRef<HTMLDivElement>(ref)} name="Rae Lin" />,
+  },
+  {
+    name: "BackToTop",
+    covers: ["BackToTop"],
+    element: (ref) => <BackToTop ref={asRef<HTMLButtonElement>(ref)} />,
+  },
+  {
     name: "Badge",
     covers: ["Badge"],
     element: (ref) => (
       <Badge ref={asRef<HTMLSpanElement>(ref)} tone="success" dot pulse>
         Live
       </Badge>
+    ),
+  },
+  {
+    name: "BadgeGroup",
+    covers: ["BadgeGroup"],
+    element: (ref) => <BadgeGroup ref={asRef<HTMLDivElement>(ref)} badge="New">Sample</BadgeGroup>,
+  },
+  {
+    name: "BentoGrid",
+    covers: ["BentoGrid", "BentoCard"],
+    element: (ref) => (
+      <BentoGrid ref={asRef<HTMLDivElement>(ref)}>
+        <BentoCard title="Analytics" description="Live metrics" href="#" />
+      </BentoGrid>
+    ),
+  },
+  {
+    name: "BoardingPass",
+    covers: ["BoardingPass"],
+    element: (ref) => <BoardingPass ref={asRef<HTMLElement>(ref)} from={{ code: "LIS" }} to={{ code: "CPH" }} passenger="Sample" flight="NW 1" />,
+  },
+  {
+    name: "BottomNav",
+    covers: ["BottomNav"],
+    element: (ref) => <BottomNav ref={asRef<HTMLElement>(ref)} position="static" items={[{ id: "a", label: "Home", icon: "H" }, { id: "b", label: "Inbox", icon: "I", badge: 2 }]} />,
+  },
+  {
+    name: "BottomSheet",
+    covers: ["BottomSheet"],
+    ref: false,
+    element: (ref) => (
+      <BottomSheet ref={asRef<HTMLDivElement>(ref)} title="Filters">
+        Sample
+      </BottomSheet>
     ),
   },
   {
@@ -906,6 +1536,11 @@ export const fixtures: Fixture[] = [
     element: (ref) => <BulkActionBar ref={asRef<HTMLDivElement>(ref)} position="static" count={2} total={5} onSelectAll={() => {}} onClear={() => {}} actions={[{ id: "a", label: "Archive", onClick: () => {} }]} />,
   },
   {
+    name: "BulkEditForm",
+    covers: ["BulkEditForm"],
+    element: (ref) => <BulkEditForm ref={asRef<HTMLDivElement>(ref)} rows={[{ a: "x" }, { a: "y" }]} fields={[{ id: "a", label: "Name" }]} onApply={() => {}} />,
+  },
+  {
     name: "Button",
     covers: ["Button"],
     element: (ref) => (
@@ -922,6 +1557,11 @@ export const fixtures: Fixture[] = [
         <a href="#docs">Docs</a>
       </Button>
     ),
+  },
+  {
+    name: "ByteSizeInput",
+    covers: ["ByteSizeInput"],
+    element: (ref) => <ByteSizeInput ref={asRef<HTMLDivElement>(ref)} defaultValue={1610612736} max={2147483648} />,
   },
   {
     name: "Calendar",
@@ -941,6 +1581,11 @@ export const fixtures: Fixture[] = [
         <CardFooter>Footer</CardFooter>
       </Card>
     ),
+  },
+  {
+    name: "CardNav",
+    covers: ["CardNav"],
+    element: (ref) => <CardNav ref={asRef<HTMLElement>(ref)} groups={[{ title: "Product", links: [{ label: "Pricing", href: "#pricing" }] }]} />,
   },
   {
     name: "CardStack",
@@ -967,6 +1612,21 @@ export const fixtures: Fixture[] = [
         <CarouselDots />
       </Carousel>
     ),
+  },
+  {
+    name: "CartStepper",
+    covers: ["CartStepper"],
+    element: (ref) => <CartStepper ref={asRef<HTMLDivElement>(ref)} itemLabel="Apples" defaultValue={2} />,
+  },
+  {
+    name: "Cascader",
+    covers: ["Cascader"],
+    element: (ref) => <Cascader ref={asRef<HTMLDivElement>(ref)} options={[{ value: "eu", label: "Europe", children: [{ value: "pt", label: "Portugal" }] }]} defaultValue={["eu", "pt"]} />,
+  },
+  {
+    name: "CharCounter",
+    covers: ["CharCounter"],
+    element: (ref) => <CharCounter ref={asRef<HTMLSpanElement>(ref)} count={12} max={280} />,
   },
   {
     name: "ChatMessage",
@@ -1016,11 +1676,21 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "ChoiceCards",
+    covers: ["ChoiceCards"],
+    element: (ref) => <ChoiceCards ref={asRef<HTMLDivElement>(ref)} aria-label="Plan" options={[{ value: "a", label: "Starter" }, { value: "b", label: "Pro" }]} defaultValue={["a"]} />,
+  },
+  {
     name: "ClarifyingQuestions",
     covers: ["ClarifyingQuestions"],
     element: (ref) => (
       <ClarifyingQuestions ref={asRef<HTMLElement>(ref)} questions={[{ id: "q", prompt: "Which plan?", options: [{ value: "a", label: "Starter" }, { value: "b", label: "Pro" }] }]} />
     ),
+  },
+  {
+    name: "ClayButton",
+    covers: ["ClayButton"],
+    element: (ref) => <ClayButton ref={asRef<HTMLButtonElement>(ref)}>Sample</ClayButton>,
   },
   {
     name: "CodeBlockTabs",
@@ -1040,9 +1710,28 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "CollapsingHeader",
+    covers: ["CollapsingHeader"],
+    element: (ref) => <CollapsingHeader ref={asRef<HTMLElement>(ref)} title="Inbox" subtitle="3 unread" />,
+  },
+  {
     name: "ColorPicker",
     covers: ["ColorPicker"],
     element: (ref) => <ColorPicker ref={asRef<HTMLDivElement>(ref)} defaultValue="#22c55e" swatches={["#22c55e", "#0ea5e9"]} showAlpha />,
+  },
+  {
+    name: "ColumnManager",
+    covers: ["ColumnManager"],
+    element: (ref) => (
+      <ColumnManager
+        ref={asRef<HTMLDivElement>(ref)}
+        inline
+        columns={[
+          { id: "name", label: "Name", required: true },
+          { id: "email", label: "Email" },
+        ]}
+      />
+    ),
   },
   {
     name: "Combobox",
@@ -1080,6 +1769,11 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "CommandOutput",
+    covers: ["CommandOutput"],
+    element: (ref) => <CommandOutput ref={asRef<HTMLDivElement>(ref)} blocks={[{ command: "echo Sample", output: "Sample", exitCode: 0 }]} />,
+  },
+  {
     name: "CommentsThread",
     covers: ["CommentsThread"],
     element: (ref) => (
@@ -1090,6 +1784,16 @@ export const fixtures: Fixture[] = [
         now={60_000}
       />
     ),
+  },
+  {
+    name: "ConflictResolver",
+    covers: ["ConflictResolver"],
+    element: (ref) => <ConflictResolver ref={asRef<HTMLDivElement>(ref)} fields={[{ key: "t", label: "Title", mine: "A", theirs: "B" }]} />,
+  },
+  {
+    name: "ConnectionStatus",
+    covers: ["ConnectionStatus"],
+    element: (ref) => <ConnectionStatus ref={asRef<HTMLDivElement>(ref)} position="inline" online={false} pending={2} />,
   },
   {
     name: "ConsentBanner",
@@ -1116,6 +1820,11 @@ export const fixtures: Fixture[] = [
     element: (ref) => <ContextMeter ref={asRef<HTMLDivElement>(ref)} defaultOpen used={1000} max={8000} />,
   },
   {
+    name: "ConversationList",
+    covers: ["ConversationList"],
+    element: (ref) => <ConversationList ref={asRef<HTMLDivElement>(ref)} conversations={[{ id: "a", name: "Ada Lee", preview: "See you then", time: "9:41", unread: 2, pinned: true }, { id: "b", name: "Sam Ortiz", typing: true, time: "Tue" }]} />,
+  },
+  {
     name: "CopyButton",
     covers: ["CopyButton"],
     element: (ref) => <CopyButton ref={asRef<HTMLButtonElement>(ref)} value="npm i changelui" />,
@@ -1126,9 +1835,29 @@ export const fixtures: Fixture[] = [
     element: (ref) => <CopyButton ref={asRef<HTMLButtonElement>(ref)} value={() => "x"} showLabel />,
   },
   {
+    name: "CountBadge",
+    covers: ["CountBadge"],
+    element: (ref) => <CountBadge ref={asRef<HTMLSpanElement>(ref)} count={4} />,
+  },
+  {
+    name: "Countdown",
+    covers: ["Countdown"],
+    element: (ref) => <Countdown ref={asRef<HTMLDivElement>(ref)} to="2030-01-01T00:00:00Z" />,
+  },
+  {
+    name: "CouponTicket",
+    covers: ["CouponTicket"],
+    element: (ref) => <CouponTicket ref={asRef<HTMLDivElement>(ref)} code="SAMPLE10" discount="10%" title="Sample" />,
+  },
+  {
     name: "CronEditor",
     covers: ["CronEditor"],
     element: (ref) => <CronEditor ref={asRef<HTMLDivElement>(ref)} defaultValue="0 9 * * 1-5" />,
+  },
+  {
+    name: "CsvMapper",
+    covers: ["CsvMapper"],
+    element: (ref) => <CsvMapper ref={asRef<HTMLDivElement>(ref)} columns={["Email"]} fields={[{ key: "email", label: "Email" }]} />,
   },
   {
     name: "CurrencyInput",
@@ -1139,6 +1868,31 @@ export const fixtures: Fixture[] = [
     name: "DatePicker",
     covers: ["DatePicker"],
     element: (ref) => <DatePicker ref={asRef<HTMLInputElement>(ref)} aria-label="Date" defaultValue="2024-03-09" />,
+  },
+  {
+    name: "DateStepper",
+    covers: ["DateStepper"],
+    element: (ref) => <DateStepper ref={asRef<HTMLDivElement>(ref)} today="2026-11-16" />,
+  },
+  {
+    name: "DateTile",
+    covers: ["DateTile"],
+    element: (ref) => <DateTile ref={asRef<HTMLTimeElement>(ref)} date="2026-03-14" relative={false} />,
+  },
+  {
+    name: "DeliveryEstimate",
+    covers: ["DeliveryEstimate"],
+    element: (ref) => <DeliveryEstimate ref={asRef<HTMLDivElement>(ref)} cutoff="2026-12-01T18:00:00Z" arrival="Tomorrow" />,
+  },
+  {
+    name: "DensityToggle",
+    covers: ["DensityToggle"],
+    element: (ref) => <DensityToggle ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "DescriptionList",
+    covers: ["DescriptionList"],
+    element: (ref) => <DescriptionList ref={asRef<HTMLDListElement>(ref)} items={[{ term: "Order", value: "#1042" }]} />,
   },
   {
     name: "DeviceFrame",
@@ -1165,6 +1919,20 @@ export const fixtures: Fixture[] = [
     element: (ref) => <ImageCropper ref={asRef<HTMLDivElement>(ref)} src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="Sample" />,
   },
   {
+    name: "IndexScrubber",
+    covers: ["IndexScrubber"],
+    element: (ref) => <IndexScrubber ref={asRef<HTMLDivElement>(ref)} onSelect={() => {}} />,
+  },
+  {
+    name: "InfiniteList",
+    covers: ["InfiniteList"],
+    element: (ref) => (
+      <InfiniteList ref={asRef<HTMLDivElement>(ref)} hasMore={false}>
+        <li>Sample</li>
+      </InfiniteList>
+    ),
+  },
+  {
     name: "InlineCitation",
     covers: ["InlineCitation"],
     element: (ref) => <InlineCitation ref={asRef<HTMLAnchorElement>(ref)} index={1} source={{ title: "Sample", url: "https://example.com" }} />,
@@ -1175,6 +1943,11 @@ export const fixtures: Fixture[] = [
     element: (ref) => <Sources ref={asRef<HTMLDivElement>(ref)} sources={[{ title: "Sample", url: "https://example.com" }]} />,
   },
   {
+    name: "InlineConfirm",
+    covers: ["InlineConfirm"],
+    element: (ref) => <InlineConfirm ref={asRef<HTMLDivElement>(ref)}>Delete</InlineConfirm>,
+  },
+  {
     name: "InlineEdit",
     covers: ["InlineEdit"],
     element: (ref) => <InlineEdit ref={asRef<HTMLDivElement>(ref)} label="Name" defaultValue="Sample" />,
@@ -1183,6 +1956,21 @@ export const fixtures: Fixture[] = [
     name: "Kbd",
     covers: ["Kbd"],
     element: (ref) => <Kbd ref={asRef<HTMLElement>(ref)}>K</Kbd>,
+  },
+  {
+    name: "KeyValueEditor",
+    covers: ["KeyValueEditor"],
+    element: (ref) => <KeyValueEditor ref={asRef<HTMLDivElement>(ref)} defaultValue={[{ id: "r1", key: "API_URL", value: "https://example.com" }]} />,
+  },
+  {
+    name: "KeycapButton",
+    covers: ["KeycapButton"],
+    element: (ref) => <KeycapButton ref={asRef<HTMLButtonElement>(ref)} keys="mod+k">Search</KeycapButton>,
+  },
+  {
+    name: "LabelPicker",
+    covers: ["LabelPicker"],
+    element: (ref) => <LabelPicker ref={asRef<HTMLDivElement>(ref)} options={[{ id: "bug", name: "bug", color: "var(--pui-danger)" }]} />,
   },
   {
     name: "Lightbox",
@@ -1201,6 +1989,30 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "LikertScale",
+    covers: ["LikertScale"],
+    element: (ref) => <LikertScale ref={asRef<HTMLFieldSetElement>(ref)} legend="Survey" statements={[{ id: "a", label: "Easy to use" }]} />,
+  },
+  {
+    name: "LineItemsEditor",
+    covers: ["LineItemsEditor"],
+    element: (ref) => <LineItemsEditor ref={asRef<HTMLDivElement>(ref)} defaultItems={[{ id: "1", description: "Design", quantity: 2, price: 100 }]} />,
+  },
+  {
+    name: "LinkPreview",
+    covers: ["LinkPreview"],
+    element: (ref) => (
+      <LinkPreview ref={asRef<HTMLAnchorElement>(ref)} href="https://example.com/post" meta={{ title: "Post" }}>
+        Sample
+      </LinkPreview>
+    ),
+  },
+  {
+    name: "LocalePicker",
+    covers: ["LocalePicker"],
+    element: (ref) => <LocalePicker ref={asRef<HTMLDivElement>(ref)} locales={["en-US", "de-DE"]} />,
+  },
+  {
     name: "LogViewer",
     covers: ["LogViewer"],
     element: (ref) => <LogViewer ref={asRef<HTMLElement>(ref)} title="Build" lines={[{ id: 1, time: 0, level: "info", message: "Starting build" }]} />,
@@ -1211,9 +2023,66 @@ export const fixtures: Fixture[] = [
     element: (ref) => <MarkdownEditor ref={asRef<HTMLDivElement>(ref)} defaultValue="Some **bold** text" />,
   },
   {
+    name: "MasonryGrid",
+    covers: ["MasonryGrid"],
+    element: (ref) => (
+      <MasonryGrid ref={asRef<HTMLDivElement>(ref)} aria-label="Photos">
+        <div key="a">One</div>
+        <div key="b">Two</div>
+      </MasonryGrid>
+    ),
+  },
+  {
+    name: "MatchHighlight",
+    covers: ["MatchHighlight"],
+    element: (ref) => <MatchHighlight ref={asRef<HTMLSpanElement>(ref)} text="Design system tokens" query="sys" />,
+  },
+  {
+    name: "MeetingCard",
+    covers: ["MeetingCard"],
+    element: (ref) => <MeetingCard ref={asRef<HTMLElement>(ref)} title="Sync" start={0} end={60_000} />,
+  },
+  {
+    name: "MentionInput",
+    covers: ["MentionInput"],
+    element: (ref) => (
+      <MentionInput
+        ref={asRef<HTMLTextAreaElement>(ref)}
+        aria-label="Comment"
+        defaultValue="Ping @[Ada Lovelace](ada)"
+        triggers={{ "@": { label: "People", items: [{ id: "ada", label: "Ada Lovelace" }] } }}
+      />
+    ),
+  },
+  {
+    name: "MenuToggle",
+    covers: ["MenuToggle"],
+    element: (ref) => <MenuToggle ref={asRef<HTMLButtonElement>(ref)} />,
+  },
+  {
+    name: "Menubar",
+    covers: ["Menubar"],
+    element: (ref) => <Menubar ref={asRef<HTMLDivElement>(ref)} menus={[{ label: "File", items: [{ label: "New" }] }]} />,
+  },
+  {
+    name: "MessageList",
+    covers: ["MessageList"],
+    element: (ref) => <MessageList ref={asRef<HTMLDivElement>(ref)} messages={[{ id: "1", from: "Ada", subject: "Sample", time: "9:41" }]} />,
+  },
+  {
     name: "ModelSelector",
     covers: ["ModelSelector"],
     element: (ref) => <ModelSelector ref={asRef<HTMLInputElement>(ref)} aria-label="Model" models={[{ id: "m", name: "Model", provider: "Lab" }]} />,
+  },
+  {
+    name: "MonthPicker",
+    covers: ["MonthPicker"],
+    element: (ref) => <MonthPicker ref={asRef<HTMLDivElement>(ref)} defaultYear={2025} defaultValue="2025-03" />,
+  },
+  {
+    name: "MoodSlider",
+    covers: ["MoodSlider"],
+    element: (ref) => <MoodSlider ref={asRef<HTMLDivElement>(ref)} defaultValue={3} />,
   },
   {
     name: "MorphingDialog",
@@ -1250,6 +2119,11 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "NaturalDateInput",
+    covers: ["NaturalDateInput"],
+    element: (ref) => <NaturalDateInput ref={asRef<HTMLDivElement>(ref)} defaultValue="2026-12-24" />,
+  },
+  {
     name: "NavigationMenu",
     covers: [
       "NavigationMenu",
@@ -1278,6 +2152,11 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "NavigationRail",
+    covers: ["NavigationRail"],
+    element: (ref) => <NavigationRail ref={asRef<HTMLElement>(ref)} items={[{ id: "a", label: "Home", icon: "H" }, { id: "b", label: "Inbox", icon: "I", badge: 3 }]} />,
+  },
+  {
     name: "NotificationCenter",
     covers: ["NotificationCenter"],
     element: (ref) => <NotificationCenter ref={asRef<HTMLDivElement>(ref)} defaultOpen items={[{ id: "a", title: "Sample", time: 0 }]} now={0} />,
@@ -1286,6 +2165,11 @@ export const fixtures: Fixture[] = [
     name: "NotificationList",
     covers: ["NotificationList"],
     element: (ref) => <NotificationList ref={asRef<HTMLDivElement>(ref)} items={[{ id: "a", title: "Sample", time: 0 }]} now={0} />,
+  },
+  {
+    name: "NpsSurvey",
+    covers: ["NpsSurvey"],
+    element: (ref) => <NpsSurvey ref={asRef<HTMLDivElement>(ref)} />,
   },
   {
     name: "NumberInput",
@@ -1298,9 +2182,48 @@ export const fixtures: Fixture[] = [
     element: (ref) => <OnboardingChecklist ref={asRef<HTMLElement>(ref)} steps={[{ id: "a", title: "Sample", done: true }, { id: "b", title: "Next" }]} />,
   },
   {
+    name: "OptimisticList",
+    covers: ["OptimisticList"],
+    element: (ref) => (
+      <OptimisticList
+        ref={asRef<HTMLDivElement>(ref)}
+        label="Tasks"
+        defaultItems={[{ id: "1", text: "Write the brief", done: true }]}
+        onCreate={async (text) => ({ id: text, text })}
+        onUpdate={async () => undefined}
+        onDelete={async () => undefined}
+      />
+    ),
+  },
+  {
+    name: "OrderSummary",
+    covers: ["OrderSummary"],
+    element: (ref) => <OrderSummary ref={asRef<HTMLDivElement>(ref)} items={[{ id: "a", name: "Mug", price: 12, quantity: 1 }]} />,
+  },
+  {
+    name: "OrderTracker",
+    covers: ["OrderTracker"],
+    element: (ref) => <OrderTracker ref={asRef<HTMLDivElement>(ref)} current={2} />,
+  },
+  {
     name: "OtpInput",
     covers: ["OtpInput"],
     element: (ref) => <OtpInput ref={asRef<HTMLDivElement>(ref)} defaultValue="12" />,
+  },
+  {
+    name: "OverflowToolbar",
+    covers: ["OverflowToolbar"],
+    element: (ref) => <OverflowToolbar ref={asRef<HTMLDivElement>(ref)} actions={[{ id: "a", label: "Alpha" }, { id: "b", label: "Beta" }]} />,
+  },
+  {
+    name: "PageDots",
+    covers: ["PageDots"],
+    element: (ref) => <PageDots ref={asRef<HTMLDivElement>(ref)} count={12} defaultValue={5} />,
+  },
+  {
+    name: "PageHeader",
+    covers: ["PageHeader"],
+    element: (ref) => <PageHeader ref={asRef<HTMLElement>(ref)} title="Projects" />,
   },
   {
     name: "Pagination",
@@ -1308,9 +2231,36 @@ export const fixtures: Fixture[] = [
     element: (ref) => <Pagination ref={asRef<HTMLElement>(ref)} count={12} defaultPage={5} />,
   },
   {
+    name: "PanZoom",
+    covers: ["PanZoom"],
+    element: (ref) => <PanZoom ref={asRef<HTMLDivElement>(ref)}>Sample</PanZoom>,
+  },
+  {
+    name: "PasswordGenerator",
+    covers: ["PasswordGenerator"],
+    element: (ref) => <PasswordGenerator ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
     name: "PasswordInput",
     covers: ["PasswordInput"],
     element: (ref) => <PasswordInput ref={asRef<HTMLInputElement>(ref)} aria-label="Password" strength />,
+  },
+  {
+    name: "PathInput",
+    covers: ["PathInput"],
+    element: (ref) => (
+      <PathInput ref={asRef<HTMLDivElement>(ref)} folders={[{ name: "Docs" }]} defaultValue={["Docs"]} />
+    ),
+  },
+  {
+    name: "PaymentCardInput",
+    covers: ["PaymentCardInput"],
+    element: (ref) => <PaymentCardInput ref={asRef<HTMLDivElement>(ref)} defaultValue={{ number: "4242424242424242", expiry: "12/30" }} />,
+  },
+  {
+    name: "PaymentMethodPicker",
+    covers: ["PaymentMethodPicker"],
+    element: (ref) => <PaymentMethodPicker ref={asRef<HTMLDivElement>(ref)} methods={[{ id: "v", brand: "visa", last4: "4242" }]} />,
   },
   {
     name: "PermissionMatrix",
@@ -1321,6 +2271,21 @@ export const fixtures: Fixture[] = [
     name: "PhoneInput",
     covers: ["PhoneInput"],
     element: (ref) => <PhoneInput ref={asRef<HTMLInputElement>(ref)} aria-label="Phone" defaultValue="+14155550132" />,
+  },
+  {
+    name: "PillNav",
+    covers: ["PillNav"],
+    element: (ref) => <PillNav ref={asRef<HTMLElement>(ref)} items={[{ value: "a", label: "One" }, { value: "b", label: "Two" }]} />,
+  },
+  {
+    name: "PinPad",
+    covers: ["PinPad"],
+    element: (ref) => <PinPad ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "Poll",
+    covers: ["Poll"],
+    element: (ref) => <Poll ref={asRef<HTMLDivElement>(ref)} question="Sample?" options={[{ id: "a", label: "A", votes: 2 }, { id: "b", label: "B" }]} />,
   },
   {
     name: "Progress",
@@ -1338,6 +2303,16 @@ export const fixtures: Fixture[] = [
     element: (ref) => <CircularProgress ref={asRef<HTMLDivElement>(ref)} value={60} showValue />,
   },
   {
+    name: "ProgressCircle",
+    covers: ["ProgressCircle"],
+    element: (ref) => <ProgressCircle ref={asRef<HTMLDivElement>(ref)} value={64} />,
+  },
+  {
+    name: "ProgressiveImage",
+    covers: ["ProgressiveImage"],
+    element: (ref) => <ProgressiveImage ref={asRef<HTMLDivElement>(ref)} alt="Mountain lake" width={800} height={600} color="#8aa" />,
+  },
+  {
     name: "PromptInput",
     covers: ["PromptInput"],
     element: (ref) => <PromptInput ref={asRef<HTMLFormElement>(ref)} defaultValue="Sample" />,
@@ -1348,9 +2323,48 @@ export const fixtures: Fixture[] = [
     element: (ref) => <PromptQueue ref={asRef<HTMLElement>(ref)} running items={[{ id: "1", text: "Also add tests" }]} onItemsChange={() => {}} />,
   },
   {
+    name: "PromptSuggestions",
+    covers: ["PromptSuggestions"],
+    element: (ref) => <PromptSuggestions ref={asRef<HTMLDivElement>(ref)} groups={[{ id: "write", label: "Write", suggestions: ["Draft an email about [topic]"] }]} />,
+  },
+  {
+    name: "PullToRefresh",
+    covers: ["PullToRefresh", "PullToRefreshTrigger"],
+    element: (ref) => (
+      <PullToRefresh ref={asRef<HTMLDivElement>(ref)} onRefresh={() => {}}>
+        <PullToRefreshTrigger />
+      </PullToRefresh>
+    ),
+  },
+  {
+    name: "QueryBuilder",
+    covers: ["QueryBuilder"],
+    element: (ref) => <QueryBuilder ref={asRef<HTMLDivElement>(ref)} fields={[{ name: "a", label: "Alpha" }]} defaultValue={{ id: "root", combinator: "and", rules: [{ id: "r", field: "a", operator: "eq", value: "x" }] }} />,
+  },
+  {
     name: "RippleButton",
     covers: ["RippleButton"],
     element: (ref) => <RippleButton ref={asRef<HTMLButtonElement>(ref)}>Ripple</RippleButton>,
+  },
+  {
+    name: "RotaryKnob",
+    covers: ["RotaryKnob"],
+    element: (ref) => <RotaryKnob ref={asRef<HTMLDivElement>(ref)} label="Sample" defaultValue={40} />,
+  },
+  {
+    name: "SaveStatus",
+    covers: ["SaveStatus"],
+    element: (ref) => <SaveStatus ref={asRef<HTMLDivElement>(ref)} state="saving" />,
+  },
+  {
+    name: "SavedViews",
+    covers: ["SavedViews"],
+    element: (ref) => <SavedViews ref={asRef<HTMLDivElement>(ref)} views={[{ id: "a", name: "Sample" }]} />,
+  },
+  {
+    name: "ScopeSwitcher",
+    covers: ["ScopeSwitcher"],
+    element: (ref) => <ScopeSwitcher ref={asRef<HTMLElement>(ref)} levels={[{ label: "Team", options: [{ id: "a", name: "Acme" }] }, { label: "Project", options: [{ id: "web", name: "Web" }] }]} />,
   },
   {
     name: "ScrollArea",
@@ -1358,14 +2372,57 @@ export const fixtures: Fixture[] = [
     element: (ref) => <ScrollArea ref={asRef<HTMLDivElement>(ref)} label="List">Sample</ScrollArea>,
   },
   {
+    name: "ScrollFade",
+    covers: ["ScrollFade"],
+    element: (ref) => (
+      <ScrollFade ref={asRef<HTMLDivElement>(ref)} label="Tags">
+        Sample
+      </ScrollFade>
+    ),
+  },
+  {
     name: "ScrubInput",
     covers: ["ScrubInput"],
     element: (ref) => <ScrubInput ref={asRef<HTMLDivElement>(ref)} label="Width" defaultValue={24} unit="px" />,
   },
   {
+    name: "SeatPicker",
+    covers: ["SeatPicker"],
+    element: (ref) => (
+      <SeatPicker
+        ref={asRef<HTMLDivElement>(ref)}
+        tiers={[{ id: "std", label: "Standard", price: 40 }]}
+        rows={[
+          { label: "A", seats: [{ id: "A1" }, null, { id: "A2", taken: true }] },
+          { label: "B", seats: [{ id: "B1", accessible: true }, null, { id: "B2" }] },
+        ]}
+      />
+    ),
+  },
+  {
+    name: "SecretField",
+    covers: ["SecretField"],
+    element: (ref) => <SecretField ref={asRef<HTMLDivElement>(ref)} label="API key" value="sk_test_123456" />,
+  },
+  {
     name: "Separator",
     covers: ["Separator"],
     element: (ref) => <Separator ref={asRef<HTMLDivElement>(ref)} label="OR" decorative={false} />,
+  },
+  {
+    name: "SessionTimeout",
+    covers: ["SessionTimeout"],
+    element: (ref) => <SessionTimeout ref={asRef<HTMLDivElement>(ref)} variant="inline" channel={null} />,
+  },
+  {
+    name: "SettingsList",
+    covers: ["SettingsList"],
+    element: (ref) => <SettingsList ref={asRef<HTMLDivElement>(ref)} sections={[{ id: "g", rows: [{ id: "r", type: "value", label: "Version", value: "1.0" }] }]} />,
+  },
+  {
+    name: "ShareAccess",
+    covers: ["ShareAccess"],
+    element: (ref) => <ShareAccess ref={asRef<HTMLDivElement>(ref)} link="https://example.com/s/abc" />,
   },
   {
     name: "ShareButton",
@@ -1415,6 +2472,11 @@ export const fixtures: Fixture[] = [
     element: (ref) => <Skeleton ref={asRef<HTMLDivElement>(ref)} shape="text" lines={3} />,
   },
   {
+    name: "SketchLoader",
+    covers: ["SketchLoader"],
+    element: (ref) => <SketchLoader ref={asRef<HTMLDivElement>(ref)} value={0.4} stages={["Reading", "Drafting"]} />,
+  },
+  {
     name: "SlideToConfirm",
     covers: ["SlideToConfirm"],
     element: (ref) => <SlideToConfirm ref={asRef<HTMLDivElement>(ref)} onConfirm={() => {}} />,
@@ -1423,6 +2485,11 @@ export const fixtures: Fixture[] = [
     name: "Spinner",
     covers: ["Spinner"],
     element: (ref) => <Spinner ref={asRef<HTMLSpanElement>(ref)} variant="dots" />,
+  },
+  {
+    name: "SplitButton",
+    covers: ["SplitButton"],
+    element: (ref) => <SplitButton ref={asRef<HTMLDivElement>(ref)} options={[{ value: "a", label: "Sample" }]} />,
   },
   {
     name: "SpotlightTour",
@@ -1436,9 +2503,24 @@ export const fixtures: Fixture[] = [
     element: (ref) => <StackTrace ref={asRef<HTMLElement>(ref)} trace={"Error: boom\n    at run (src/app.ts:1:2)"} />,
   },
   {
+    name: "StaggeredMenu",
+    covers: ["StaggeredMenu"],
+    element: (ref) => <StaggeredMenu ref={asRef<HTMLDivElement>(ref)} items={[{ label: "Work", href: "#work" }]} />,
+  },
+  {
     name: "StatusButton",
     covers: ["StatusButton"],
     element: (ref) => <StatusButton ref={asRef<HTMLButtonElement>(ref)}>Sample</StatusButton>,
+  },
+  {
+    name: "StatusPicker",
+    covers: ["StatusPicker"],
+    element: (ref) => <StatusPicker ref={asRef<HTMLDivElement>(ref)} defaultValue="in-progress" />,
+  },
+  {
+    name: "StepUpAuth",
+    covers: ["StepUpAuth"],
+    element: (ref) => <StepUpAuth ref={asRef<HTMLDivElement>(ref)} onVerify={() => true} />,
   },
   {
     name: "Stepper",
@@ -1451,9 +2533,38 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "StickyCta",
+    covers: ["StickyCta"],
+    element: (ref) => (
+      <StickyCta ref={asRef<HTMLDivElement>(ref)} open>
+        Sample
+      </StickyCta>
+    ),
+  },
+  {
+    name: "StickyNotes",
+    covers: ["StickyNotes"],
+    element: (ref) => <StickyNotes ref={asRef<HTMLDivElement>(ref)} defaultNotes={[{ id: "a", text: "Sample", x: 0, y: 0 }]} />,
+  },
+  {
+    name: "StockIndicator",
+    covers: ["StockIndicator"],
+    element: (ref) => <StockIndicator ref={asRef<HTMLDivElement>(ref)} quantity={3} />,
+  },
+  {
+    name: "StoreHours",
+    covers: ["StoreHours"],
+    element: (ref) => <StoreHours ref={asRef<HTMLDivElement>(ref)} hours={[{ day: 1, open: "09:00", close: "17:00" }]} />,
+  },
+  {
     name: "StoryViewer",
     covers: ["StoryViewer"],
     element: (ref) => <StoryViewer ref={asRef<HTMLDivElement>(ref)} autoPlay={false} stories={[{ id: "a", label: "Sample", content: "Sample" }]} />,
+  },
+  {
+    name: "StreakCounter",
+    covers: ["StreakCounter"],
+    element: (ref) => <StreakCounter ref={asRef<HTMLDivElement>(ref)} days={["2026-01-01", "2026-01-02"]} today="2026-01-02" freezes={1} />,
   },
   {
     name: "SubagentList",
@@ -1463,11 +2574,26 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "SwatchFan",
+    covers: ["SwatchFan"],
+    element: (ref) => <SwatchFan ref={asRef<HTMLDivElement>(ref)} aria-label="Sample" swatches={[{ value: "a", label: "Sample", colors: ["currentColor"] }]} />,
+  },
+  {
+    name: "SwipeActions",
+    covers: ["SwipeActions"],
+    element: (ref) => <SwipeActions ref={asRef<HTMLDivElement>(ref)} trailing={[{ id: "archive", label: "Archive" }]}>Sample</SwipeActions>,
+  },
+  {
     name: "Checkbox",
     covers: ["Checkbox"],
     element: (ref) => (
       <Checkbox ref={asRef<HTMLButtonElement>(ref)} aria-label="Accept" defaultChecked="indeterminate" name="accept" />
     ),
+  },
+  {
+    name: "Checkpoint",
+    covers: ["Checkpoint"],
+    element: (ref) => <Checkpoint ref={asRef<HTMLDivElement>(ref)} label="Before refactor" changes={{ messages: 2 }} />,
   },
   {
     name: "Input",
@@ -1491,6 +2617,36 @@ export const fixtures: Fixture[] = [
         </InputGroupAddon>
       </InputGroup>
     ),
+  },
+  {
+    name: "IntegrationCard",
+    covers: ["IntegrationCard"],
+    element: (ref) => <IntegrationCard ref={asRef<HTMLElement>(ref)} name="Calendar" description="Sync events" scopes={["Read events"]} />,
+  },
+  {
+    name: "InterestPicker",
+    covers: ["InterestPicker"],
+    element: (ref) => <InterestPicker ref={asRef<HTMLDivElement>(ref)} options={[{ id: "a", label: "A", related: [{ id: "a1", label: "A1" }] }, { id: "b", label: "B" }]} />,
+  },
+  {
+    name: "IntroCarousel",
+    covers: ["IntroCarousel"],
+    element: (ref) => <IntroCarousel ref={asRef<HTMLElement>(ref)} slides={[{ title: "Welcome" }]} />,
+  },
+  {
+    name: "InviteMembers",
+    covers: ["InviteMembers"],
+    element: (ref) => <InviteMembers ref={asRef<HTMLDivElement>(ref)} defaultValue="ana@example.com" />,
+  },
+  {
+    name: "InvoiceList",
+    covers: ["InvoiceList"],
+    element: (ref) => <InvoiceList ref={asRef<HTMLDivElement>(ref)} invoices={[{ id: "a", number: "INV-1", date: "2024-01-01", amount: 10, status: "paid" }]} />,
+  },
+  {
+    name: "IpAllowlist",
+    covers: ["IpAllowlist"],
+    element: (ref) => <IpAllowlist ref={asRef<HTMLDivElement>(ref)} defaultValue={[{ id: "a", cidr: "203.0.113.0/24" }]} />,
   },
   {
     name: "JsonViewer",
@@ -1545,9 +2701,50 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "ReadAlong",
+    covers: ["ReadAlong"],
+    element: (ref) => <ReadAlong ref={asRef<HTMLDivElement>(ref)} time={1} cues={[{ start: 0, end: 3, text: "Welcome to the show." }]} />,
+  },
+  {
+    name: "ReadMore",
+    covers: ["ReadMore"],
+    element: (ref) => <ReadMore ref={asRef<HTMLDivElement>(ref)}>Sample</ReadMore>,
+  },
+  {
     name: "Reasoning",
     covers: ["Reasoning"],
     element: (ref) => <Reasoning ref={asRef<HTMLDivElement>(ref)} duration={3} defaultOpen>Sample</Reasoning>,
+  },
+  {
+    name: "RecentSearches",
+    covers: ["RecentSearches"],
+    element: (ref) => <RecentSearches ref={asRef<HTMLDivElement>(ref)} defaultRecent={["shoes"]} />,
+  },
+  {
+    name: "RecoveryCodes",
+    covers: ["RecoveryCodes"],
+    element: (ref) => <RecoveryCodes ref={asRef<HTMLDivElement>(ref)} codes={["a1b2-c3d4", "e5f6-g7h8"]} />,
+  },
+  {
+    name: "RefreshIndicator",
+    covers: ["RefreshIndicator"],
+    element: (ref) => <RefreshIndicator ref={asRef<HTMLDivElement>(ref)} lastUpdated={0} onRefresh={() => undefined} />,
+  },
+  {
+    name: "RelativeTime",
+    covers: ["RelativeTime"],
+    element: (ref) => <RelativeTime ref={asRef<HTMLTimeElement>(ref)} date="2026-01-01T10:00:00Z" now={Date.parse("2026-01-01T10:05:00Z")} />,
+  },
+  {
+    name: "RenameDialog",
+    covers: ["RenameDialog"],
+    ref: false,
+    element: (ref) => <RenameDialog ref={asRef<HTMLDivElement>(ref)} value="notes.txt" onSubmit={() => undefined} />,
+  },
+  {
+    name: "ResendCode",
+    covers: ["ResendCode"],
+    element: (ref) => <ResendCode ref={asRef<HTMLDivElement>(ref)} onResend={() => undefined} />,
   },
   {
     name: "ResizablePanels",
@@ -1559,6 +2756,21 @@ export const fixtures: Fixture[] = [
         <ResizablePanel>Right</ResizablePanel>
       </ResizablePanels>
     ),
+  },
+  {
+    name: "RetroWindow",
+    covers: ["RetroWindow"],
+    element: (ref) => <RetroWindow ref={asRef<HTMLElement>(ref)} title="Sample">Sample</RetroWindow>,
+  },
+  {
+    name: "RetryNotice",
+    covers: ["RetryNotice"],
+    element: (ref) => <RetryNotice ref={asRef<HTMLDivElement>(ref)} autoRetry={false} onRetry={() => undefined} />,
+  },
+  {
+    name: "ReturnRequest",
+    covers: ["ReturnRequest"],
+    element: (ref) => <ReturnRequest ref={asRef<HTMLFormElement>(ref)} items={[{ id: "a", name: "Shirt", price: 20, quantity: 1 }]} reasons={["Too small"]} />,
   },
   {
     name: "ReviewSummary",
@@ -1605,6 +2817,15 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "SelectionToolbar",
+    covers: ["SelectionToolbar"],
+    element: (ref) => (
+      <SelectionToolbar ref={asRef<HTMLDivElement>(ref)} actions={[{ id: "quote", label: "Quote", onSelect: () => {} }]}>
+        Sample
+      </SelectionToolbar>
+    ),
+  },
+  {
     name: "Slider",
     covers: ["Slider"],
     element: (ref) => (
@@ -1632,6 +2853,36 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "SlugInput",
+    covers: ["SlugInput"],
+    element: (ref) => <SlugInput ref={asRef<HTMLDivElement>(ref)} source="Hello world" />,
+  },
+  {
+    name: "SnoozePicker",
+    covers: ["SnoozePicker"],
+    element: (ref) => <SnoozePicker ref={asRef<HTMLDivElement>(ref)} now={new Date(2026, 10, 11, 10, 0)} />,
+  },
+  {
+    name: "SocialPost",
+    covers: ["SocialPost"],
+    element: (ref) => <SocialPost ref={asRef<HTMLElement>(ref)} author={{ name: "Sample" }} text="Sample post" />,
+  },
+  {
+    name: "SocialProof",
+    covers: ["SocialProof"],
+    element: (ref) => <SocialProof ref={asRef<HTMLDivElement>(ref)} people={[{ name: "Ana" }]} count={120} />,
+  },
+  {
+    name: "SocialSignIn",
+    covers: ["SocialSignIn"],
+    element: (ref) => <SocialSignIn ref={asRef<HTMLDivElement>(ref)} providers={[{ id: "a", label: "Alpha" }]} />,
+  },
+  {
+    name: "SortBuilder",
+    covers: ["SortBuilder"],
+    element: (ref) => <SortBuilder ref={asRef<HTMLDivElement>(ref)} columns={[{ id: "a", label: "Name" }, { id: "b", label: "Date", kind: "date" }]} defaultValue={[{ id: "a", desc: false }]} />,
+  },
+  {
     name: "SortableList",
     covers: ["SortableList", "SortableItem", "SortableHandle"],
     element: (ref) => (
@@ -1644,6 +2895,11 @@ export const fixtures: Fixture[] = [
         ))}
       </SortableList>
     ),
+  },
+  {
+    name: "SpeedDial",
+    covers: ["SpeedDial"],
+    element: (ref) => <SpeedDial ref={asRef<HTMLDivElement>(ref)} actions={[{ id: "note", label: "New note", icon: <span>N</span> }]} />,
   },
   {
     name: "Switch",
@@ -1675,6 +2931,11 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "TableOfContents",
+    covers: ["TableOfContents"],
+    element: (ref) => <TableOfContents ref={asRef<HTMLElement>(ref)} items={[{ id: "intro", label: "Intro" }]} />,
+  },
+  {
     name: "Textarea",
     covers: ["Textarea"],
     element: (ref) => (
@@ -1693,14 +2954,44 @@ export const fixtures: Fixture[] = [
     element: (ref) => <CircularText ref={asRef<HTMLSpanElement>(ref)} text="Sample ring" />,
   },
   {
+    name: "DotMatrixText",
+    covers: ["DotMatrixText"],
+    element: (ref) => <DotMatrixText ref={asRef<HTMLElement>(ref)}>Sample</DotMatrixText>,
+  },
+  {
+    name: "EchoText",
+    covers: ["EchoText"],
+    element: (ref) => <EchoText ref={asRef<HTMLElement>(ref)}>Sample</EchoText>,
+  },
+  {
+    name: "ExtrudeText",
+    covers: ["ExtrudeText"],
+    element: (ref) => <ExtrudeText ref={asRef<HTMLElement>(ref)}>Sample</ExtrudeText>,
+  },
+  {
+    name: "FallingText",
+    covers: ["FallingText"],
+    element: (ref) => <FallingText ref={asRef<HTMLElement>(ref)}>Sample</FallingText>,
+  },
+  {
     name: "FancyUnderline",
     covers: ["FancyUnderline"],
     element: (ref) => <FancyUnderline ref={asRef<HTMLElement>(ref)} href="#sample">Sample</FancyUnderline>,
   },
   {
+    name: "FillText",
+    covers: ["FillText"],
+    element: (ref) => <FillText ref={asRef<HTMLElement>(ref)} value={40}>Sample</FillText>,
+  },
+  {
     name: "FlipCounter",
     covers: ["FlipCounter"],
     element: (ref) => <FlipCounter ref={asRef<HTMLSpanElement>(ref)} value="12:45" />,
+  },
+  {
+    name: "FuzzyText",
+    covers: ["FuzzyText"],
+    element: (ref) => <FuzzyText ref={asRef<HTMLElement>(ref)}>Sample</FuzzyText>,
   },
   {
     name: "GlitchText",
@@ -1717,6 +3008,11 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "HandAnnotation",
+    covers: ["HandAnnotation"],
+    element: (ref) => <HandAnnotation ref={asRef<HTMLElement>(ref)}>Sample</HandAnnotation>,
+  },
+  {
     name: "Highlighter",
     covers: ["Highlighter"],
     element: (ref) => <Highlighter ref={asRef<HTMLElement>(ref)}>important</Highlighter>,
@@ -1731,14 +3027,44 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "InkWriteText",
+    covers: ["InkWriteText"],
+    element: (ref) => <InkWriteText ref={asRef<HTMLElement>(ref)}>Sample</InkWriteText>,
+  },
+  {
+    name: "JellyText",
+    covers: ["JellyText"],
+    element: (ref) => <JellyText ref={asRef<HTMLElement>(ref)}>Sample</JellyText>,
+  },
+  {
+    name: "LetterSwap",
+    covers: ["LetterSwap"],
+    element: (ref) => <LetterSwap ref={asRef<HTMLElement>(ref)}>Sample</LetterSwap>,
+  },
+  {
     name: "MorphingText",
     covers: ["MorphingText"],
     element: (ref) => <MorphingText ref={asRef<HTMLElement>(ref)} words={["Sample", "Words"]} />,
   },
   {
+    name: "NeonText",
+    covers: ["NeonText"],
+    element: (ref) => <NeonText ref={asRef<HTMLElement>(ref)}>Open late</NeonText>,
+  },
+  {
     name: "NumberTicker",
     covers: ["NumberTicker"],
     element: (ref) => <NumberTicker ref={asRef<HTMLElement>(ref)} value={1234.5} decimals={1} />,
+  },
+  {
+    name: "OutlineText",
+    covers: ["OutlineText"],
+    element: (ref) => <OutlineText ref={asRef<HTMLElement>(ref)}>Sample</OutlineText>,
+  },
+  {
+    name: "RansomText",
+    covers: ["RansomText"],
+    element: (ref) => <RansomText ref={asRef<HTMLElement>(ref)}>Sample</RansomText>,
   },
   {
     name: "RollingNumber",
@@ -1761,6 +3087,11 @@ export const fixtures: Fixture[] = [
     element: (ref) => <ScrollVelocityText ref={asRef<HTMLDivElement>(ref)} rows={["Sample row"]} />,
   },
   {
+    name: "SlicedText",
+    covers: ["SlicedText"],
+    element: (ref) => <SlicedText ref={asRef<HTMLElement>(ref)}>Sample</SlicedText>,
+  },
+  {
     name: "SparklesText",
     covers: ["SparklesText"],
     element: (ref) => <SparklesText ref={asRef<HTMLElement>(ref)}>Sample</SparklesText>,
@@ -1771,6 +3102,21 @@ export const fixtures: Fixture[] = [
     element: (ref) => <SplitText ref={asRef<HTMLElement>(ref)}>Sample</SplitText>,
   },
   {
+    name: "SpoilerText",
+    covers: ["SpoilerText"],
+    element: (ref) => <SpoilerText ref={asRef<HTMLElement>(ref)}>Sample</SpoilerText>,
+  },
+  {
+    name: "StretchText",
+    covers: ["StretchText"],
+    element: (ref) => <StretchText ref={asRef<HTMLElement>(ref)}>Sample</StretchText>,
+  },
+  {
+    name: "StrikeSwap",
+    covers: ["StrikeSwap"],
+    element: (ref) => <StrikeSwap ref={asRef<HTMLElement>(ref)} from="$99" to="$49" />,
+  },
+  {
     name: "Terminal",
     covers: ["Terminal"],
     element: (ref) => (
@@ -1779,6 +3125,16 @@ export const fixtures: Fixture[] = [
         <TerminalLine tone="success">ok</TerminalLine>
       </Terminal>
     ),
+  },
+  {
+    name: "TextMask",
+    covers: ["TextMask"],
+    element: (ref) => <TextMask ref={asRef<HTMLElement>(ref)}>Sample</TextMask>,
+  },
+  {
+    name: "TextPath",
+    covers: ["TextPath"],
+    element: (ref) => <TextPath ref={asRef<HTMLDivElement>(ref)}>Sample</TextPath>,
   },
   {
     name: "TextReveal",
@@ -1793,6 +3149,16 @@ export const fixtures: Fixture[] = [
     name: "TextShimmer",
     covers: ["TextShimmer"],
     element: (ref) => <TextShimmer ref={asRef<HTMLElement>(ref)}>Generating</TextShimmer>,
+  },
+  {
+    name: "TrueFocus",
+    covers: ["TrueFocus"],
+    element: (ref) => <TrueFocus ref={asRef<HTMLElement>(ref)}>Sample</TrueFocus>,
+  },
+  {
+    name: "TypeSpecimen",
+    covers: ["TypeSpecimen"],
+    element: (ref) => <TypeSpecimen ref={asRef<HTMLElement>(ref)} name="Sample" />,
   },
   {
     name: "TypingText",
@@ -1816,6 +3182,15 @@ export const fixtures: Fixture[] = [
   },
   // effects
   {
+    name: "AmbientGlow",
+    covers: ["AmbientGlow"],
+    element: (ref) => (
+      <AmbientGlow ref={asRef<HTMLDivElement>(ref)}>
+        <img src="/cover.jpg" alt="Cover" />
+      </AmbientGlow>
+    ),
+  },
+  {
     name: "AnimatedBeam",
     covers: ["AnimatedBeam"],
     ref: false,
@@ -1832,6 +3207,21 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "ApprovalStamp",
+    covers: ["ApprovalStamp"],
+    element: (ref) => <ApprovalStamp ref={asRef<HTMLDivElement>(ref)}>Sample</ApprovalStamp>,
+  },
+  {
+    name: "AsciiImage",
+    covers: ["AsciiImage"],
+    element: (ref) => <AsciiImage ref={asRef<HTMLDivElement>(ref)} alt="Glowing orb" />,
+  },
+  {
+    name: "BookCover",
+    covers: ["BookCover"],
+    element: (ref) => <BookCover ref={asRef<HTMLElement>(ref)} title="Sample" />,
+  },
+  {
     name: "BorderBeam",
     covers: ["BorderBeam"],
     element: (ref) => (
@@ -1841,9 +3231,24 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "CardSpread",
+    covers: ["CardSpread"],
+    element: (ref) => <CardSpread ref={asRef<HTMLUListElement>(ref)} items={[{ title: "One" }, { title: "Two" }]} />,
+  },
+  {
+    name: "ChromaGrid",
+    covers: ["ChromaGrid"],
+    element: (ref) => <ChromaGrid ref={asRef<HTMLDivElement>(ref)} items={[{ title: "One" }, { title: "Two" }]} />,
+  },
+  {
     name: "ClickSpark",
     covers: ["ClickSpark"],
     element: (ref) => <ClickSpark ref={asRef<HTMLDivElement>(ref)}>Sample</ClickSpark>,
+  },
+  {
+    name: "CommentPins",
+    covers: ["CommentPins"],
+    element: (ref) => <CommentPins ref={asRef<HTMLDivElement>(ref)}>Sample</CommentPins>,
   },
   {
     name: "Confetti",
@@ -1851,9 +3256,44 @@ export const fixtures: Fixture[] = [
     element: (ref) => <Confetti ref={asRef<HTMLDivElement>(ref)}>Sample</Confetti>,
   },
   {
+    name: "CoverFlow",
+    covers: ["CoverFlow"],
+    element: (ref) => <CoverFlow ref={asRef<HTMLDivElement>(ref)} items={[{ title: "One" }, { title: "Two" }]} />,
+  },
+  {
+    name: "Crosshair",
+    covers: ["Crosshair"],
+    element: (ref) => <Crosshair ref={asRef<HTMLDivElement>(ref)}>Sample</Crosshair>,
+  },
+  {
+    name: "CrtScreen",
+    covers: ["CrtScreen"],
+    element: (ref) => <CrtScreen ref={asRef<HTMLDivElement>(ref)}>Sample</CrtScreen>,
+  },
+  {
+    name: "CubeCarousel",
+    covers: ["CubeCarousel"],
+    element: (ref) => (
+      <CubeCarousel ref={asRef<HTMLDivElement>(ref)}>
+        <p>One</p>
+        <p>Two</p>
+      </CubeCarousel>
+    ),
+  },
+  {
+    name: "CursorLabel",
+    covers: ["CursorLabel"],
+    element: (ref) => <CursorLabel ref={asRef<HTMLDivElement>(ref)}>Sample</CursorLabel>,
+  },
+  {
     name: "CursorTrail",
     covers: ["CursorTrail"],
     element: (ref) => <CursorTrail ref={asRef<HTMLDivElement>(ref)}>Sample</CursorTrail>,
+  },
+  {
+    name: "CurtainReveal",
+    covers: ["CurtainReveal"],
+    element: (ref) => <CurtainReveal ref={asRef<HTMLDivElement>(ref)}>Sample</CurtainReveal>,
   },
   {
     name: "DirectionAwareCard",
@@ -1877,6 +3317,21 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "ElasticDivider",
+    covers: ["ElasticDivider"],
+    element: (ref) => <ElasticDivider ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "ElectricBorder",
+    covers: ["ElectricBorder"],
+    element: (ref) => <ElectricBorder ref={asRef<HTMLDivElement>(ref)}>Sample</ElectricBorder>,
+  },
+  {
+    name: "EnvelopeReveal",
+    covers: ["EnvelopeReveal"],
+    element: (ref) => <EnvelopeReveal ref={asRef<HTMLDivElement>(ref)}>Sample</EnvelopeReveal>,
+  },
+  {
     name: "ExpandingCards",
     covers: ["ExpandingCards"],
     element: (ref) => (
@@ -1884,14 +3339,68 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "ExplodedLayers",
+    covers: ["ExplodedLayers"],
+    element: (ref) => <ExplodedLayers ref={asRef<HTMLDivElement>(ref)} layers={[{ id: "a", label: "Base", content: <span>Base</span> }]} />,
+  },
+  {
     name: "FlipCard",
     covers: ["FlipCard"],
     element: (ref) => <FlipCard ref={asRef<HTMLDivElement>(ref)}>Sample</FlipCard>,
   },
   {
+    name: "Flipbook",
+    covers: ["Flipbook"],
+    element: (ref) => <Flipbook ref={asRef<HTMLDivElement>(ref)} pages={["One", "Two", "Three"]} />,
+  },
+  {
+    name: "FloatingReactions",
+    covers: ["FloatingReactions"],
+    element: (ref) => <FloatingReactions ref={asRef<HTMLDivElement>(ref)} reactions={[{ id: "a", emoji: "A", label: "Sample" }]} />,
+  },
+  {
+    name: "FlowingMenu",
+    covers: ["FlowingMenu"],
+    element: (ref) => <FlowingMenu ref={asRef<HTMLElement>(ref)} items={[{ label: "One", href: "#one" }]} />,
+  },
+  {
+    name: "FlyToCart",
+    covers: ["FlyToCart", "FlyTarget"],
+    element: (ref) => (
+      <FlyToCart ref={asRef<HTMLDivElement>(ref)}>
+        <FlyTarget count={1}>Sample</FlyTarget>
+      </FlyToCart>
+    ),
+  },
+  {
+    name: "FocusCards",
+    covers: ["FocusCards"],
+    element: (ref) => <FocusCards ref={asRef<HTMLUListElement>(ref)} items={[{ title: "Sample" }]} />,
+  },
+  {
+    name: "FolderPreview",
+    covers: ["FolderPreview"],
+    element: (ref) => <FolderPreview ref={asRef<HTMLButtonElement>(ref)} label="Brand assets" meta="12 files" items={["Logo.svg"]} />,
+  },
+  {
+    name: "GlareHover",
+    covers: ["GlareHover"],
+    element: (ref) => <GlareHover ref={asRef<HTMLDivElement>(ref)}>Sample</GlareHover>,
+  },
+  {
+    name: "GlassIcons",
+    covers: ["GlassIcons"],
+    element: (ref) => <GlassIcons ref={asRef<HTMLUListElement>(ref)} items={[{ icon: "A", label: "One" }]} />,
+  },
+  {
     name: "GooeyButton",
     covers: ["GooeyButton"],
     element: (ref) => <GooeyButton ref={asRef<HTMLButtonElement>(ref)}>Sample</GooeyButton>,
+  },
+  {
+    name: "GradualBlur",
+    covers: ["GradualBlur"],
+    element: (ref) => <GradualBlur ref={asRef<HTMLDivElement>(ref)} />,
   },
   {
     name: "HoloCard",
@@ -1930,9 +3439,29 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "InstantPhoto",
+    covers: ["InstantPhoto"],
+    element: (ref) => <InstantPhoto ref={asRef<HTMLDivElement>(ref)} alt="Sample" caption="Sample" />,
+  },
+  {
+    name: "LanyardBadge",
+    covers: ["LanyardBadge"],
+    element: (ref) => <LanyardBadge ref={asRef<HTMLDivElement>(ref)}>Sample</LanyardBadge>,
+  },
+  {
     name: "Lens",
     covers: ["Lens"],
     element: (ref) => <Lens ref={asRef<HTMLDivElement>(ref)}>Sample</Lens>,
+  },
+  {
+    name: "LiquidGlass",
+    covers: ["LiquidGlass"],
+    element: (ref) => <LiquidGlass ref={asRef<HTMLDivElement>(ref)}>Sample</LiquidGlass>,
+  },
+  {
+    name: "LogoSwap",
+    covers: ["LogoSwap"],
+    element: (ref) => <LogoSwap ref={asRef<HTMLDivElement>(ref)} logos={[{ name: "Acme" }]} />,
   },
   {
     name: "Magnetic",
@@ -1969,6 +3498,11 @@ export const fixtures: Fixture[] = [
     element: (ref) => <PageTransition ref={asRef<HTMLDivElement>(ref)} routeKey="/">Sample</PageTransition>,
   },
   {
+    name: "PaperFold",
+    covers: ["PaperFold"],
+    element: (ref) => <PaperFold ref={asRef<HTMLDivElement>(ref)}>Sample</PaperFold>,
+  },
+  {
     name: "Parallax",
     covers: ["Parallax", "ParallaxLayer"],
     element: (ref) => (
@@ -1994,9 +3528,19 @@ export const fixtures: Fixture[] = [
     element: (ref) => <PerspectiveWall ref={asRef<HTMLDivElement>(ref)} items={["Sample"]} />,
   },
   {
+    name: "PhotoPile",
+    covers: ["PhotoPile"],
+    element: (ref) => <PhotoPile ref={asRef<HTMLDivElement>(ref)} photos={[{ src: "a.png", alt: "One" }]} />,
+  },
+  {
     name: "PixelReveal",
     covers: ["PixelReveal"],
     element: (ref) => <PixelReveal ref={asRef<HTMLDivElement>(ref)}>Sample</PixelReveal>,
+  },
+  {
+    name: "PixelTrail",
+    covers: ["PixelTrail"],
+    element: (ref) => <PixelTrail ref={asRef<HTMLDivElement>(ref)}>Sample</PixelTrail>,
   },
   {
     name: "PresenceCursors",
@@ -2022,6 +3566,11 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "ReceiptPrinter",
+    covers: ["ReceiptPrinter"],
+    element: (ref) => <ReceiptPrinter ref={asRef<HTMLDivElement>(ref)}>Sample</ReceiptPrinter>,
+  },
+  {
     name: "Reveal",
     covers: ["Reveal"],
     element: (ref) => (
@@ -2029,6 +3578,11 @@ export const fixtures: Fixture[] = [
         Content
       </Reveal>
     ),
+  },
+  {
+    name: "RingCarousel",
+    covers: ["RingCarousel"],
+    element: (ref) => <RingCarousel ref={asRef<HTMLDivElement>(ref)} items={[{ title: "A" }, { title: "B" }, { title: "C" }]} />,
   },
   {
     name: "ScratchReveal",
@@ -2051,6 +3605,11 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "SelectionFrame",
+    covers: ["SelectionFrame"],
+    element: (ref) => <SelectionFrame ref={asRef<HTMLDivElement>(ref)}>Sample</SelectionFrame>,
+  },
+  {
     name: "ShineBorder",
     covers: ["ShineBorder"],
     element: (ref) => (
@@ -2058,6 +3617,14 @@ export const fixtures: Fixture[] = [
         <ShineBorder ref={asRef<HTMLDivElement>(ref)} borderWidth={2} />
       </div>
     ),
+  },
+  {
+    name: "ShuffleGrid",
+    covers: ["ShuffleGrid"],
+    element: (ref) => <ShuffleGrid ref={asRef<HTMLDivElement>(ref)}>
+        <span>A</span>
+        <span>B</span>
+      </ShuffleGrid>,
   },
   {
     name: "SmoothCursor",
@@ -2109,9 +3676,34 @@ export const fixtures: Fixture[] = [
     ),
   },
   {
+    name: "SuccessCheck",
+    covers: ["SuccessCheck"],
+    element: (ref) => <SuccessCheck ref={asRef<HTMLDivElement>(ref)} title="Sample" />,
+  },
+  {
+    name: "TargetCursor",
+    covers: ["TargetCursor"],
+    element: (ref) => <TargetCursor ref={asRef<HTMLDivElement>(ref)}>Sample</TargetCursor>,
+  },
+  {
+    name: "TestimonialStack",
+    covers: ["TestimonialStack"],
+    element: (ref) => <TestimonialStack ref={asRef<HTMLElement>(ref)} items={[{ quote: "Great", name: "Ana Diaz" }]} />,
+  },
+  {
     name: "TiltCard",
     covers: ["TiltCard"],
     element: (ref) => <TiltCard ref={asRef<HTMLDivElement>(ref)}>Tilt</TiltCard>,
+  },
+  {
+    name: "TiltMarquee",
+    covers: ["TiltMarquee"],
+    element: (ref) => <TiltMarquee ref={asRef<HTMLDivElement>(ref)} rows={[["One", "Two"]]} />,
+  },
+  {
+    name: "VinylPlayer",
+    covers: ["VinylPlayer"],
+    element: (ref) => <VinylPlayer ref={asRef<HTMLDivElement>(ref)} title="Sample" artist="Band" duration={180} />,
   },
   {
     name: "VoiceOrb",
@@ -2137,6 +3729,26 @@ export const fixtures: Fixture[] = [
     element: (ref) => <Beams ref={asRef<HTMLDivElement>(ref)} />,
   },
   {
+    name: "Bokeh",
+    covers: ["Bokeh"],
+    element: (ref) => <Bokeh ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "CandyStripes",
+    covers: ["CandyStripes"],
+    element: (ref) => <CandyStripes ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "CloudDrift",
+    covers: ["CloudDrift"],
+    element: (ref) => <CloudDrift ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "DitherBackground",
+    covers: ["DitherBackground"],
+    element: (ref) => <DitherBackground ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
     name: "DotField",
     covers: ["DotField"],
     element: (ref) => <DotField ref={asRef<HTMLDivElement>(ref)} />,
@@ -2155,6 +3767,21 @@ export const fixtures: Fixture[] = [
     name: "FlowField",
     covers: ["FlowField"],
     element: (ref) => <FlowField ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "FlutedGlass",
+    covers: ["FlutedGlass"],
+    element: (ref) => <FlutedGlass ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "GinghamPattern",
+    covers: ["GinghamPattern"],
+    element: (ref) => <GinghamPattern ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "GradientBlinds",
+    covers: ["GradientBlinds"],
+    element: (ref) => <GradientBlinds ref={asRef<HTMLDivElement>(ref)} />,
   },
   {
     name: "GradientMesh",
@@ -2181,9 +3808,24 @@ export const fixtures: Fixture[] = [
     element: (ref) => <Halftone ref={asRef<HTMLDivElement>(ref)} />,
   },
   {
+    name: "HexGrid",
+    covers: ["HexGrid"],
+    element: (ref) => <HexGrid ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "IsometricGrid",
+    covers: ["IsometricGrid"],
+    element: (ref) => <IsometricGrid ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
     name: "LavaLamp",
     covers: ["LavaLamp"],
     element: (ref) => <LavaLamp ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "LetterGlitch",
+    covers: ["LetterGlitch"],
+    element: (ref) => <LetterGlitch ref={asRef<HTMLDivElement>(ref)} />,
   },
   {
     name: "LightRays",
@@ -2191,9 +3833,19 @@ export const fixtures: Fixture[] = [
     element: (ref) => <LightRays ref={asRef<HTMLDivElement>(ref)} />,
   },
   {
+    name: "MagnetLines",
+    covers: ["MagnetLines"],
+    element: (ref) => <MagnetLines ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
     name: "MatrixRain",
     covers: ["MatrixRain"],
     element: (ref) => <MatrixRain ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "MemphisPattern",
+    covers: ["MemphisPattern"],
+    element: (ref) => <MemphisPattern ref={asRef<HTMLDivElement>(ref)} />,
   },
   {
     name: "Meteors",
@@ -2211,9 +3863,19 @@ export const fixtures: Fixture[] = [
     element: (ref) => <Particles ref={asRef<HTMLDivElement>(ref)} quantity={10} />,
   },
   {
+    name: "PlasmaBackground",
+    covers: ["PlasmaBackground"],
+    element: (ref) => <PlasmaBackground ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
     name: "RetroGrid",
     covers: ["RetroGrid"],
     element: (ref) => <RetroGrid ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "RetroSunburst",
+    covers: ["RetroSunburst"],
+    element: (ref) => <RetroSunburst ref={asRef<HTMLDivElement>(ref)} />,
   },
   {
     name: "Ripple",
@@ -2221,9 +3883,24 @@ export const fixtures: Fixture[] = [
     element: (ref) => <Ripple ref={asRef<HTMLDivElement>(ref)} count={3} />,
   },
   {
+    name: "ShapeDivider",
+    covers: ["ShapeDivider"],
+    element: (ref) => <ShapeDivider ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "SilkThreads",
+    covers: ["SilkThreads"],
+    element: (ref) => <SilkThreads ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
     name: "Starfield",
     covers: ["Starfield"],
     element: (ref) => <Starfield ref={asRef<HTMLDivElement>(ref)} />,
+  },
+  {
+    name: "TerrazzoPattern",
+    covers: ["TerrazzoPattern"],
+    element: (ref) => <TerrazzoPattern ref={asRef<HTMLDivElement>(ref)} />,
   },
   {
     name: "Topography",
@@ -2279,6 +3956,11 @@ export const fixtures: Fixture[] = [
     name: "BumpChart",
     covers: ["BumpChart"],
     element: (ref) => <BumpChart ref={asRef<HTMLElement>(ref)} data={[{ p: 2024, t: "A", v: 3 }, { p: 2024, t: "B", v: 5 }, { p: 2025, t: "A", v: 6 }, { p: 2025, t: "B", v: 4 }]} x="p" series="t" value="v" />,
+  },
+  {
+    name: "ButterflyChart",
+    covers: ["ButterflyChart"],
+    element: (ref) => <ButterflyChart ref={asRef<HTMLElement>(ref)} data={[{ label: "A", left: 3, right: 5 }, { label: "B", left: 4, right: 2 }]} />,
   },
   {
     name: "CalendarHeatmap",
@@ -2388,6 +4070,16 @@ export const fixtures: Fixture[] = [
     element: (ref) => <LiveChart ref={asRef<HTMLElement>(ref)} data={[{ t: 0, value: 3 }, { t: 1000, value: 5 }, { t: 2000, value: 4 }]} />,
   },
   {
+    name: "LollipopChart",
+    covers: ["LollipopChart"],
+    element: (ref) => <LollipopChart ref={asRef<HTMLElement>(ref)} data={[{ label: "A", value: 3 }, { label: "B", value: 5 }]} />,
+  },
+  {
+    name: "MarimekkoChart",
+    covers: ["MarimekkoChart"],
+    element: (ref) => <MarimekkoChart ref={asRef<HTMLElement>(ref)} data={[{ label: "A", values: { x: 3, y: 5 } }, { label: "B", values: { x: 4, y: 8 } }]} />,
+  },
+  {
     name: "MorphChart",
     covers: ["MorphChart"],
     element: (ref) => <MorphChart ref={asRef<HTMLElement>(ref)} data={CHART_ROWS} label="m" value="a" />,
@@ -2403,9 +4095,19 @@ export const fixtures: Fixture[] = [
     element: (ref) => <ParallelCoordinates ref={asRef<HTMLElement>(ref)} data={[{ a: 1, b: 4 }, { a: 3, b: 2 }]} dimensions={[{ key: "a" }, { key: "b" }]} />,
   },
   {
+    name: "PictogramChart",
+    covers: ["PictogramChart"],
+    element: (ref) => <PictogramChart ref={asRef<HTMLElement>(ref)} data={[{ label: "A", value: 3 }, { label: "B", value: 1.5 }]} />,
+  },
+  {
     name: "PieChart",
     covers: ["PieChart"],
     element: (ref) => <PieChart ref={asRef<HTMLElement>(ref)} data={CHART_ROWS} value="a" label="m" />,
+  },
+  {
+    name: "QuadrantChart",
+    covers: ["QuadrantChart"],
+    element: (ref) => <QuadrantChart ref={asRef<HTMLElement>(ref)} data={[{ label: "A", x: 2, y: 8 }, { label: "B", x: 7, y: 3 }]} />,
   },
   {
     name: "RadarChart",
@@ -2426,6 +4128,11 @@ export const fixtures: Fixture[] = [
     name: "RidgelineChart",
     covers: ["RidgelineChart"],
     element: (ref) => <RidgelineChart ref={asRef<HTMLElement>(ref)} data={[{ g: "A", v: 3 }, { g: "A", v: 5 }, { g: "B", v: 8 }, { g: "B", v: 6 }]} group="g" value="v" />,
+  },
+  {
+    name: "RoseChart",
+    covers: ["RoseChart"],
+    element: (ref) => <RoseChart ref={asRef<HTMLElement>(ref)} data={[{ label: "A", value: 3 }, { label: "B", value: 5 }]} />,
   },
   {
     name: "SankeyChart",
@@ -2456,6 +4163,11 @@ export const fixtures: Fixture[] = [
     name: "Sparkline",
     covers: ["Sparkline"],
     element: (ref) => <Sparkline ref={asRef<HTMLElement>(ref)} data={[3, 5, 4, 8]} />,
+  },
+  {
+    name: "SpiralChart",
+    covers: ["SpiralChart"],
+    element: (ref) => <SpiralChart ref={asRef<HTMLElement>(ref)} data={[3, 5, 4, 8, 2, 6, 7, 1].map((value, i) => ({ label: `P${i}`, value }))} />,
   },
   {
     name: "StatCard",
@@ -2498,6 +4210,11 @@ export const fixtures: Fixture[] = [
     element: (ref) => <WhatIfChart ref={asRef<HTMLElement>(ref)} data={CHART_ROWS} x="m" y="a" editableFrom={2} />,
   },
   {
+    name: "WordCloud",
+    covers: ["WordCloud"],
+    element: (ref) => <WordCloud ref={asRef<HTMLElement>(ref)} data={[{ text: "fast", value: 8 }, { text: "easy", value: 5 }]} />,
+  },
+  {
     name: "YouDrawIt",
     covers: ["YouDrawIt"],
     element: (ref) => <YouDrawIt ref={asRef<HTMLElement>(ref)} data={CHART_ROWS} x="m" y="a" revealFrom={2} />,
@@ -2531,6 +4248,7 @@ export const hookProbes: Record<string, () => unknown> = {
     const ref = useRef<HTMLElement>(null);
     return useElementSize(ref);
   },
+  useFlyToCart: () => useFlyToCart(),
   useFocusTrap: () => {
     const ref = useRef<HTMLElement>(null);
     useFocusTrap(ref);
@@ -2546,5 +4264,6 @@ export const hookProbes: Record<string, () => unknown> = {
   useScrollDirection: () => useScrollDirection(),
   useScrollVelocity: () => useScrollVelocity(),
   useToast: () => useToast(),
+  useUndo: () => useUndo(),
   useViewTransition: () => useViewTransition(),
 };

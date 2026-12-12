@@ -512,6 +512,14 @@ export function PlayIcon(props: IconProps) {
     </Icon>
   );
 }
+export function PauseIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <rect x="6" y="4" width="4" height="16" rx="1" />
+      <rect x="14" y="4" width="4" height="16" rx="1" />
+    </Icon>
+  );
+}
 export function CircleDashedIcon(props: IconProps) {
   return (
     <Icon {...props}>
@@ -523,6 +531,41 @@ export function CircleDashedIcon(props: IconProps) {
       <path d="M6.4 20.29a9.95 9.95 0 0 1-2.69-2.7" />
       <path d="M2.18 13.9a9.93 9.93 0 0 1 0-3.8" />
       <path d="M3.71 6.4a9.95 9.95 0 0 1 2.7-2.69" />
+    </Icon>
+  );
+}
+export function SnowflakeIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M12 2v20" />
+      <path d="m4.93 7 14.14 10" />
+      <path d="m4.93 17 14.14-10" />
+      <path d="m9 4 3 2 3-2" />
+      <path d="m9 20 3-2 3 2" />
+      <path d="m3.5 10.5 3.4-.6-1-3.2" />
+      <path d="m20.5 13.5-3.4.6 1 3.2" />
+      <path d="m3.5 13.5 3.4.6-1 3.2" />
+      <path d="m20.5 10.5-3.4-.6 1-3.2" />
+    </Icon>
+  );
+}
+
+export function EyeIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0" />
+      <circle cx="12" cy="12" r="3" />
+    </Icon>
+  );
+}
+
+export function EyeOffIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M10.73 5.08A10.7 10.7 0 0 1 21.94 11.65a1 1 0 0 1 0 .7 10.8 10.8 0 0 1-1.44 2.49" />
+      <path d="M14.08 14.16a3 3 0 0 1-4.24-4.24" />
+      <path d="M17.48 17.5a10.75 10.75 0 0 1-15.42-5.15 1 1 0 0 1 0-.7 10.75 10.75 0 0 1 4.45-5.14" />
+      <path d="m2 2 20 20" />
     </Icon>
   );
 }

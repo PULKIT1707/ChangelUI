@@ -144,7 +144,15 @@ export function useDataTween(
     const reset = engine.key !== resetKey;
     engine.key = resetKey;
     if (!enabled || reset || !engine.retarget(target)) {
-      output.set(engine.jump(target));
+      const next = engine.jump(target);
+      output.set(next);
+      // React runs every layout cleanup of a component before its new layout effects, so values
+      // derived with useTransform (a series' drawn `d`) are unsubscribed at this moment and miss the
+      // jump (a resize would leave the path at its old width). Publish it again once the commit has
+      // finished and they listen again; a tween that started meanwhile wins.
+      queueMicrotask(() => {
+        if (output.get() === next) output.set(Float64Array.from(next));
+      });
       return;
     }
     const controls = animate(0, 1, { ...transition, onUpdate: (t) => output.set(engine.at(t)) });

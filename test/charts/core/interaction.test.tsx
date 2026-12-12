@@ -1,7 +1,7 @@
 // The React interaction state model (charts-roadmap 4): chart store, selectors, controlled keys,
 // keyboard map, zoom math, sync groups, sizing and the motion policy / data tween.
 import { act, render, renderHook, screen, waitFor } from "@testing-library/react";
-import { MotionConfig, type MotionValue } from "motion/react";
+import { MotionConfig, useTransform, type MotionValue } from "motion/react";
 import { useRef } from "react";
 import { renderToString } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
@@ -422,5 +422,21 @@ describe("chart motion", () => {
     expect([...(latest?.get() ?? [])]).toEqual([0, 0]);
     rerender({ target: c, enabled: true });
     expect([...(latest?.get() ?? [])]).toEqual([1, 2, 3]);
+  });
+
+  it("useDataTween jumps reach values derived with useTransform (a resize never leaves a stale path)", async () => {
+    let derived: MotionValue<number> | undefined;
+    const a = new Float64Array([0, 589]);
+    const b = new Float64Array([0, 423]);
+    const { rerender } = renderHook(
+      ({ target, resetKey }: { target: Float64Array; resetKey: string }) => {
+        const tween = useDataTween(target, { enabled: true, resetKey });
+        derived = useTransform(tween, (g) => g[1] ?? 0);
+      },
+      { initialProps: { target: a, resetKey: "640" } },
+    );
+    expect(derived?.get()).toBe(589);
+    rerender({ target: b, resetKey: "474" });
+    await waitFor(() => expect(derived?.get()).toBe(423));
   });
 });

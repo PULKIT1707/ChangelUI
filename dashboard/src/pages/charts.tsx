@@ -10,7 +10,7 @@ import { CHART_CATALOG, CHART_INTENTS, intentInfo, type ChartIntent } from "../l
 import { CATEGORY_BLURBS } from "../lib/tags";
 import { registry } from "../registry";
 import type { RegistryEntry } from "../registry/types";
-import { chartsHref, homeHref, itemHref, navigate } from "../router";
+import { chartsHref, homeHref, itemHref, navigate, playgroundHref } from "../router";
 
 export interface ChartsPageProps {
   /** The chooser intent from `#/charts?intent=`, or null for every chart. */
@@ -281,6 +281,15 @@ export function ChartsPage({ intent }: ChartsPageProps) {
             <p className="mt-3 max-w-xl text-pretty text-pui-muted-foreground sm:text-lg">
               {CATEGORY_BLURBS.charts} Start from what you want to show, and the chooser points you to the right chart.
             </p>
+            <a
+              href={playgroundHref()}
+              className="mt-5 inline-flex h-9 items-center gap-2 rounded-pui-md border border-pui-border bg-pui-surface px-3.5 text-sm font-medium shadow-pui-sm transition-colors hover:border-pui-ring/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pui-ring"
+            >
+              <svg aria-hidden="true" viewBox="0 0 16 16" className="size-4 text-pui-primary-text" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round">
+                <path d="M2.5 13.5h11M4 11l2.5-3 2.5 2 3-5" />
+              </svg>
+              Try your own data in the playground
+            </a>
             <dl className="mt-6 flex flex-wrap gap-3 text-sm">
               <div className="flex items-center gap-2 rounded-pui-full border border-pui-border bg-pui-surface px-3 py-1.5">
                 <span aria-hidden="true" className="relative flex size-2">

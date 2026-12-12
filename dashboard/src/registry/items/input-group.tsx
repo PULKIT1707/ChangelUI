@@ -147,7 +147,7 @@ function ComposerDemo() {
 
 /** Secrets: masked by default, reveal and copy without leaving the field. */
 function ApiKeyDemo() {
-  const key = "sk_live_51Hx9QeL2vN8rTz4kWm7";
+  const key = "demo_key_51Hx9QeL2vN8rTz4kWm7";
   const [shown, setShown] = useState(false);
   const [copied, setCopied] = useState(false);
   useEffect(() => {
