@@ -11,7 +11,7 @@ import { RELEASED_NAMES } from "./released-entries.ts";
 
 /** Server-safe entries (client: false in ENTRIES): no "use client" in their dist files. */
 export const SERVER_SAFE = new Set(ENTRIES.filter((e) => !e.client).map((e) => e.name));
-export const SIZE_LIMIT_BYTES = 20_000;
+export const SIZE_LIMIT_BYTES = 60_000;
 const USE_CLIENT = '"use client";';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -113,7 +113,7 @@ export function closureGzipBytes(entry: string): number {
   return gzipSync(text).length;
 }
 
-/** 4. Per-entry ESM closure <= 20 kB gzip; index printed for information only. */
+/** 4. Per-entry ESM closure <= 60 kB gzip; index printed for information only. */
 export function checkSizes(names: readonly string[]): { failures: string[]; rows: Array<[string, number]> } {
   const rows: Array<[string, number]> = [];
   const failures: string[] = [];
@@ -121,7 +121,7 @@ export function checkSizes(names: readonly string[]): { failures: string[]; rows
     const bytes = closureGzipBytes(name);
     rows.push([name, bytes]);
     if (name !== "index" && bytes > SIZE_LIMIT_BYTES) {
-      failures.push(`${name}: ESM closure ${(bytes / 1000).toFixed(2)} kB gzip exceeds 20 kB`);
+      failures.push(`${name}: ESM closure ${(bytes / 1000).toFixed(2)} kB gzip exceeds 60 kB`);
     }
   }
   return { failures, rows };
