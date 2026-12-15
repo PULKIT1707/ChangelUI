@@ -1,4 +1,4 @@
-import { Badge, cn, Input, Kbd } from "changelui";
+import { cn, Input, Kbd } from "changelui";
 import { springs } from "@pui-src/lib/motion";
 import { usePrefersReducedMotion } from "@pui-src/lib/use-reduced-motion";
 import { AnimatePresence, LayoutGroup, motion } from "motion/react";
@@ -178,6 +178,24 @@ function SearchIcon() {
   );
 }
 
+const ICON_PATHS: Record<string, string> = {
+  start: "M3 8.5 8 4l5 4.5M4.5 7.5V13h7V7.5",
+  components: "M3 3h4v4H3zM9 3h4v4H9zM3 9h4v4H3zM9 9h4v4H9z",
+  text: "M3 4h10M8 4v9M5.5 13h5",
+  effects: "M8 2.5v2M8 11.5v2M2.5 8h2M11.5 8h2M4.2 4.2l1.4 1.4M10.4 10.4l1.4 1.4M4.2 11.8l1.4-1.4M10.4 5.6l1.4-1.4",
+  backgrounds: "M2.5 3.5h11v9h-11zM2.5 10l3.5-3 3 2.5 2-1.5 2.5 2",
+  charts: "M3 13V8M6.5 13V4M10 13V9.5M13.5 13V6",
+  hooks: "M6 4 2.5 8 6 12M10 4l3.5 4-3.5 4",
+};
+
+function GroupIcon({ group }: { group: string }) {
+  return (
+    <svg viewBox="0 0 16 16" aria-hidden="true" className="size-3.5 shrink-0" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round">
+      <path d={ICON_PATHS[group] ?? ICON_PATHS.components} />
+    </svg>
+  );
+}
+
 function Chevron({ open, reduced }: { open: boolean; reduced: boolean }) {
   return (
     <motion.svg
@@ -316,7 +334,7 @@ export function NavContent({ route, layoutGroup, onNavigate, filterShortcut = fa
           </p>
         </div>
 
-        <div ref={listRef} className="flex flex-col gap-4">
+        <div ref={listRef} className="flex flex-col gap-3">
           {groups.length === 0 ? (
             <p className="px-3 py-6 text-center text-sm text-pui-muted-foreground">
               Nothing matches “{query.trim()}”.
@@ -337,10 +355,15 @@ export function NavContent({ route, layoutGroup, onNavigate, filterShortcut = fa
                       aria-controls={panelId}
                       disabled={filtering}
                       onClick={() => toggle(group.key)}
-                      className="flex w-full items-center gap-1.5 rounded-pui-md px-2 py-1 text-left text-xs font-semibold uppercase tracking-wide text-pui-muted-foreground transition-colors hover:text-pui-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pui-ring disabled:cursor-default disabled:hover:text-pui-muted-foreground"
+                      className="group/head flex w-full items-center gap-2 rounded-pui-md px-2 py-1.5 text-left text-[13px] font-semibold text-pui-foreground transition-colors hover:bg-pui-muted/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pui-ring disabled:cursor-default disabled:hover:bg-transparent"
                     >
-                      <Chevron open={open} reduced={reduced} />
-                      <span className="truncate">{group.label}</span>
+                      <span className="grid size-6 shrink-0 place-items-center rounded-pui-md border border-pui-border bg-pui-muted/50 text-pui-muted-foreground transition-colors group-hover/head:text-pui-foreground">
+                        <GroupIcon group={group.key} />
+                      </span>
+                      <span className="flex-1 truncate">{group.label}</span>
+                      <span className="text-pui-muted-foreground">
+                        <Chevron open={open} reduced={reduced} />
+                      </span>
                     </button>
                   </h2>
                   {group.href !== undefined && group.count !== undefined ? (
@@ -351,7 +374,7 @@ export function NavContent({ route, layoutGroup, onNavigate, filterShortcut = fa
                       aria-label={`All ${group.label.toLowerCase()}, ${group.count} items`}
                       title={`All ${group.label.toLowerCase()}`}
                       className={cn(
-                        "shrink-0 rounded-pui-full px-2 py-0.5 text-xs tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pui-ring",
+                        "shrink-0 rounded-pui-full border border-pui-border px-2 py-0.5 text-[11px] font-medium tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pui-ring",
                         categoryActive
                           ? "bg-pui-primary text-pui-primary-foreground"
                           : "text-pui-muted-foreground hover:bg-pui-muted hover:text-pui-foreground",
@@ -372,12 +395,11 @@ export function NavContent({ route, layoutGroup, onNavigate, filterShortcut = fa
                       transition={transition}
                       className="overflow-hidden"
                     >
-                      <div className="flex flex-col gap-2 pt-1">
+                      <div className="ml-[19px] mt-1 flex flex-col gap-2 border-l border-pui-border pl-2">
                         {group.sections.map((section, sectionIndex) => (
                           <div key={section.label ?? `all-${sectionIndex}`}>
                             {section.label !== null ? (
-                              <h3 className="flex items-center gap-2 px-3 pb-0.5 pt-1 text-xs font-medium text-pui-muted-foreground">
-                                <span aria-hidden="true" className="h-px w-2 bg-pui-border" />
+                              <h3 className="px-2.5 pb-1 pt-1.5 text-[10.5px] font-semibold uppercase tracking-[0.08em] text-pui-muted-foreground/70">
                                 {section.label}
                               </h3>
                             ) : null}
@@ -392,8 +414,10 @@ export function NavContent({ route, layoutGroup, onNavigate, filterShortcut = fa
                                       aria-current={current ? "page" : undefined}
                                       onClick={onNavigate}
                                       className={cn(
-                                        "relative isolate flex items-center justify-between gap-2 rounded-pui-md px-3 py-1.5 text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pui-ring",
-                                        current ? "font-medium text-pui-foreground" : "text-pui-muted-foreground hover:text-pui-foreground",
+                                        "relative isolate flex items-center justify-between gap-2 rounded-pui-md px-2.5 py-[5px] text-[13px] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pui-ring",
+                                        current
+                                          ? "font-medium text-pui-primary-text"
+                                          : "text-pui-muted-foreground hover:bg-pui-muted/50 hover:text-pui-foreground",
                                       )}
                                     >
                                       {current ? (
@@ -401,17 +425,20 @@ export function NavContent({ route, layoutGroup, onNavigate, filterShortcut = fa
                                           layoutId="sidebar-active"
                                           transition={reduced ? { duration: 0 } : springs.snappy}
                                           aria-hidden="true"
-                                          className="absolute inset-0 -z-10 rounded-pui-md bg-pui-muted"
-                                        />
+                                          className="absolute inset-0 -z-10 rounded-pui-md bg-pui-primary/10 ring-1 ring-inset ring-pui-primary/20"
+                                        >
+                                          <span className="absolute -left-[9px] top-1/2 h-4 w-0.5 -translate-y-1/2 rounded-full bg-pui-primary" />
+                                        </motion.span>
                                       ) : null}
                                       <span className="flex min-w-0 items-center gap-1.5">
                                         {link.accent ? <SparkleIcon className="size-3.5 shrink-0 text-pui-primary-text" /> : null}
                                         <span className="truncate">{link.label}</span>
                                       </span>
                                       {link.isNew ? (
-                                        <Badge tone="primary" size="sm">
-                                          New
-                                        </Badge>
+                                        <span title="New" className="flex shrink-0 items-center">
+                                          <span aria-hidden="true" className="size-1.5 rounded-full bg-pui-primary shadow-[0_0_6px] shadow-pui-primary/60" />
+                                          <span className="sr-only">New</span>
+                                        </span>
                                       ) : null}
                                     </a>
                                   </li>
