@@ -1,5 +1,9 @@
 # ChangelUI (`changelui`)
 
+[![npm version](https://img.shields.io/npm/v/changelui.svg)](https://www.npmjs.com/package/changelui)
+[![npm downloads](https://img.shields.io/npm/dm/changelui.svg)](https://www.npmjs.com/package/changelui)
+[![license](https://img.shields.io/npm/l/changelui.svg)](./LICENSE)
+
 Small, accessible React components and effects built with TypeScript, Tailwind CSS v4 and Motion.
 65 items in five groups: 33 components, 8 text effects, 11 motion effects, 6 backgrounds, and
 7 hooks/utilities. Every item has its own subpath, so you import only what you use.
@@ -14,9 +18,40 @@ See [CHANGELOG.md](./CHANGELOG.md) for the full catalog.
 
 ## Install
 
+ChangelUI is published on npm as [`changelui`](https://www.npmjs.com/package/changelui). Install it
+with its peer dependencies using your package manager:
+
 ```sh
 npm install changelui motion react react-dom
 ```
+
+```sh
+pnpm add changelui motion react react-dom
+```
+
+```sh
+yarn add changelui motion react react-dom
+```
+
+```sh
+bun add changelui motion react react-dom
+```
+
+If your app already has React and Motion, `npm install changelui` is enough.
+
+### Quick start
+
+```tsx
+import "changelui/styles.css";
+import { Button } from "changelui/button";
+
+export default function App() {
+  return <Button>Hello ChangelUI</Button>;
+}
+```
+
+See [Styling](#styling-pick-one-of-three-modes) for the CSS setup that matches your app (Tailwind v4,
+no Tailwind, or copy and paste).
 
 | Peer        | Range                                        |
 | ----------- | -------------------------------------------- |
@@ -322,7 +357,8 @@ by a qualified person before you rely on them.
 
 ## Use it in your other projects
 
-Other apps on your machine can use this folder directly, without publishing to npm. Apps load the
+For normal use, install from npm (see [Install](#install)). To try unreleased changes, other apps
+on your machine can use this folder directly. Apps load the
 built `dist/`, so build it first. No install method builds it for you (there is no `prepare`
 script):
 

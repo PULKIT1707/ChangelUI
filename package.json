@@ -1,6 +1,6 @@
 {
   "name": "changelui",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "ChangelUI: small, import-friendly React components and effects (TypeScript, Tailwind CSS, Motion)",
   "type": "module",
   "license": "MIT",
